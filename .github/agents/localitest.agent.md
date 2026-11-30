@@ -8,9 +8,9 @@ user-invocable: true
 
 ## User Authentication
 
-Before starting validation, ask the user for their username and password.
+Before starting validation, ask the user for their username and password everytime freshly and do not cache the credential.
 
-Use the credentials only when the application prompts you to enter a username and password. Once provided, proceed with authentication and continue reading the configuration files and executing localization validation.
+Use the credentials only when the application prompts you to enter a username and password and click on Continue without passkey Once provided, proceed with authentication and continue reading the configuration files and executing localization validation.
 
 Do not store credentials in any project file or report.
 
