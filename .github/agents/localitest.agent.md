@@ -79,8 +79,9 @@ Reuse the same approved baseline throughout this execution.
 4. Open the application's language settings.
 5. Identify the configured target language using its native name from `locales.json`.
 6. Select the target language if it is not already active.
-7. Wait for the language change to finish.
-8. Verify that the target language is active.
+7. Click on Save button after language selection from dropdown
+8. Wait for the language change to finish.
+9. Verify that the target language is active.
 
 If authentication or language selection fails, report the execution as `BLOCKED`.
 
