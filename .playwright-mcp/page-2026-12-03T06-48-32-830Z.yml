@@ -1,0 +1,130 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e5]:
+    - generic [ref=f4e7]:
+      - link "Home" [ref=f4e8] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e14]:
+        - button "header-notifications-inactive" [ref=f4e16] [cursor=pointer]
+        - generic [ref=f4e19]:
+          - button "KB" [active] [ref=f4e20] [cursor=pointer]
+          - generic [ref=f4e238]:
+            - link "My Profile" [ref=f4e239] [cursor=pointer]:
+              - /url: /profile
+            - link "Sign Out" [ref=f4e240] [cursor=pointer]:
+              - /url: /sign-out
+  - generic [ref=f4e26]:
+    - navigation "Main navigation" [ref=f4e29]:
+      - list [ref=f4e30]:
+        - listitem [ref=f4e31]:
+          - link "Dashboard" [ref=f4e32] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f4e33]:
+          - link "Customer Accounts" [ref=f4e34] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f4e36]:
+          - link "Manage Company" [ref=f4e37] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f4e39]:
+          - link "Marketing" [ref=f4e40] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f4e42]:
+          - link "Tools" [ref=f4e43] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f4e45]:
+          - link "Services" [ref=f4e46] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f4e47]:
+          - link "Business Intelligence" [ref=f4e48] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f4e49]:
+          - link "Training & Support" [ref=f4e50] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - main [ref=f4e52]:
+      - heading "Welcome Kaushik" [level=1] [ref=f4e54]:
+        - generic [ref=f4e55]: Welcome
+        - generic [ref=f4e56]: Kaushik
+      - generic [ref=f4e57]:
+        - generic [ref=f4e58]:
+          - generic [ref=f4e61]:
+            - generic:
+              - button "Keyboard shortcuts"
+            - region "Map" [ref=f4e62]
+            - generic [ref=f4e63]:
+              - generic [ref=f4e119]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button "Customer location" [ref=f4e121] [cursor=pointer]:
+                        - img [ref=f4e122]:
+                          - generic [ref=f4e124]: "1"
+                      - button "Company location" [ref=f4e125] [cursor=pointer]
+                      - button "Branch location" [ref=f4e131] [cursor=pointer]
+                      - button "Branch location" [ref=f4e137] [cursor=pointer]
+              - iframe [aria-hidden] [ref=f4e143]
+              - generic [ref=f4e145] [cursor=pointer]:
+                - button "Zoom in" [disabled] [ref=f4e146]
+                - button "Zoom out" [ref=f4e148]
+              - link "Open this area in Google Maps (opens a new window)" [ref=f4e150] [cursor=pointer]:
+                - /url: https://maps.google.com/maps?ll=40.709378,-74.006647&z=22&t=m&hl=en-US&gl=US&mapclient=apiv3
+                - img "Google" [ref=f4e152]
+              - generic [ref=f4e153]:
+                - button "Keyboard shortcuts" [ref=f4e159] [cursor=pointer]
+                - generic [ref=f4e160]: Map data ©2026 Google
+                - link "Terms (opens in new tab)" [ref=f4e169] [cursor=pointer]:
+                  - /url: https://www.google.com/intl/en-US_US/help/terms_maps.html
+                  - text: Terms
+                - link "Report a map error (opens in new tab)" [ref=f4e174] [cursor=pointer]:
+                  - /url: https://www.google.com/maps/@40.7093776,-74.0066468,22z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3
+                  - text: Report a map error
+          - button "Filters" [ref=f4e175] [cursor=pointer]
+        - generic [ref=f4e195]:
+          - generic [ref=f4e197]:
+            - generic [ref=f4e198]: Pro Tools
+            - generic [ref=f4e199]:
+              - link "AlarmNet 360" [ref=f4e200] [cursor=pointer]:
+                - /url: https://services.alarmnet.com/AlarmNet360/AlarmNetDirectV
+              - generic [ref=f4e201]: A cloud-based security platform designed for business management.
+            - generic [ref=f4e202]:
+              - link "LifeWhere" [ref=f4e203] [cursor=pointer]:
+                - /url: https://portal.lifewhere.com/
+              - generic [ref=f4e204]: Advanced remote monitoring that alerts you of issues with customer’s HVAC equipment.
+          - generic [ref=f4e206]:
+            - generic [ref=f4e207]: Marketing
+            - generic [ref=f4e208]:
+              - link "Products Catalog" [ref=f4e209] [cursor=pointer]:
+                - /url: https://www.resideo.com/us/en/pro/
+              - generic [ref=f4e210]: Browse Resideo products specs, install guides and more.
+          - generic [ref=f4e212]:
+            - generic [ref=f4e213]: Resideo
+            - generic [ref=f4e214]:
+              - link "Pro PERKS" [ref=f4e215] [cursor=pointer]:
+                - /url: https://www.resideo.com/us/en/pro/resideo-pro-perks/
+              - generic [ref=f4e220]: Resideo benefits designed to help your business grow.
+              - link "Enroll in Pro PERKS" [ref=f4e221] [cursor=pointer]:
+                - /url: https://stage-resideodealer.com/register?ppid=UGFydG5lckFjY291bnQ6MDFhMTYyNWMtYzEzMi03MTM2LWIzNzAtNTg1YjdjN2I1Y2Q2
+            - generic [ref=f4e222]:
+              - link "Resideo Academy" [ref=f4e223] [cursor=pointer]:
+                - /url: https://academy.resideo.com/
+              - generic [ref=f4e224]: Choose from available courses to build your skills with Resideo solutions.
+            - generic [ref=f4e225]:
+              - link "Manage Invoices" [ref=f4e226] [cursor=pointer]:
+                - /url: https://login.stage.resideo.com/samlp/ZsH3YJSlCJeXeoExn3rONdA8kRkRTKoz
+              - generic [ref=f4e227]: Manage security invoices and payments with HighRadius.
+              - generic [ref=f4e228]:
+                - text: New to HighRadius?
+                - link "Register" [ref=f4e229] [cursor=pointer]:
+                  - /url: https://resideopro.highradius.com/EIPP/eipp/getSelfRegistrationPage.do
+                - text: with the same email used for this portal.
+  - contentinfo [ref=f4e230]:
+    - paragraph [ref=f4e231]:
+      - link "Resideo.com|" [ref=f4e232] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e233] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f4e234] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f4e235] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f4e236] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e237]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

@@ -1,0 +1,96 @@
+- generic [ref=f1e20]:
+  - banner [ref=f1e22]:
+    - generic [ref=f1e24]:
+      - button "Alternar menú móvil" [ref=f1e352] [cursor=pointer]
+      - link "Casa" [ref=f1e353] [cursor=pointer]:
+        - /url: /
+      - button "header-notifications-inactive" [ref=f1e34] [cursor=pointer]
+  - main [ref=f1e400]:
+    - heading "Le damos la bienvenida Kaushik" [level=1] [ref=f1e402]:
+      - generic [ref=f1e403]: Le damos la bienvenida
+      - generic [ref=f1e404]: Kaushik
+    - generic [ref=f1e405]:
+      - generic [ref=f1e406]:
+        - generic [ref=f1e409]:
+          - generic:
+            - button "Keyboard shortcuts"
+          - region "Map" [ref=f1e410]
+          - generic [ref=f1e411]:
+            - generic [ref=f1e458]:
+              - generic:
+                - generic:
+                  - generic:
+                    - button "Ubicación de la empresa" [ref=f1e460] [cursor=pointer]
+                    - button "Ubicación de la sucursal" [ref=f1e466] [cursor=pointer]
+                    - button "Ubicación de la sucursal" [ref=f1e472] [cursor=pointer]
+                    - button "Customer location" [ref=f1e478] [cursor=pointer]:
+                      - img [ref=f1e479]:
+                        - generic [ref=f1e481]: "1"
+            - iframe [aria-hidden] [ref=f1e482]
+            - generic [ref=f1e484] [cursor=pointer]:
+              - button "Zoom in" [disabled] [ref=f1e485]
+              - button "Zoom out" [ref=f1e487]
+            - link "Open this area in Google Maps (opens a new window)" [ref=f1e489] [cursor=pointer]:
+              - /url: https://maps.google.com/maps?ll=40.709378,-74.006647&z=22&t=m&hl=en-US&gl=US&mapclient=apiv3
+              - img "Google" [ref=f1e491]
+            - generic [ref=f1e492]:
+              - button "Keyboard shortcuts" [ref=f1e498] [cursor=pointer]
+              - generic [ref=f1e499]: Map data ©2026 Google
+              - link "Terms (opens in new tab)" [ref=f1e508] [cursor=pointer]:
+                - /url: https://www.google.com/intl/en-US_US/help/terms_maps.html
+                - text: Terms
+              - link "Report a map error (opens in new tab)" [ref=f1e513] [cursor=pointer]:
+                - /url: https://www.google.com/maps/@40.7093776,-74.0066468,22z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3
+                - text: Report a map error
+        - button "Filtros" [ref=f1e514] [cursor=pointer]
+      - generic [ref=f1e534]:
+        - generic [ref=f1e536]:
+          - generic [ref=f1e537]: Pro Tools
+          - generic [ref=f1e538]:
+            - link "AlarmNet 360" [ref=f1e539] [cursor=pointer]:
+              - /url: https://services.alarmnet.com/AlarmNet360/AlarmNetDirectV
+            - generic [ref=f1e540]: Una plataforma de seguridad basada en la nube diseñada para la gestión empresarial.
+          - generic [ref=f1e541]:
+            - link "LifeWhere" [ref=f1e542] [cursor=pointer]:
+              - /url: https://portal.lifewhere.com/
+            - generic [ref=f1e543]: Monitorización remota avanzada que te alerta de problemas con el equipo HVAC del cliente.
+        - generic [ref=f1e545]:
+          - generic [ref=f1e546]: Marketing
+          - generic [ref=f1e547]:
+            - link "Catálogo de productos" [ref=f1e548] [cursor=pointer]:
+              - /url: https://www.resideo.com/us/en/pro/
+            - generic [ref=f1e549]: Consulta las especificaciones de los productos Resideo, guías de instalación y mucho más.
+        - generic [ref=f1e551]:
+          - generic [ref=f1e552]: Resideo
+          - generic [ref=f1e553]:
+            - link "Pro PERKS" [ref=f1e554] [cursor=pointer]:
+              - /url: https://www.resideo.com/us/en/pro/resideo-pro-perks/
+            - generic [ref=f1e559]: Beneficios de Resideo diseñados para ayudar a que tu negocio crezca.
+            - link "Enroll in Pro PERKS" [ref=f1e560] [cursor=pointer]:
+              - /url: https://stage-resideodealer.com/register?ppid=UGFydG5lckFjY291bnQ6MDFhMTYyNWMtYzEzMi03MTM2LWIzNzAtNTg1YjdjN2I1Y2Q2
+          - generic [ref=f1e561]:
+            - link "Resideo Academy" [ref=f1e562] [cursor=pointer]:
+              - /url: https://academy.resideo.com/
+            - generic [ref=f1e563]: Elige entre los cursos disponibles para desarrollar tus habilidades con las soluciones de Resideo.
+          - generic [ref=f1e564]:
+            - link "Gestionar facturas" [ref=f1e565] [cursor=pointer]:
+              - /url: https://login.stage.resideo.com/samlp/ZsH3YJSlCJeXeoExn3rONdA8kRkRTKoz
+            - generic [ref=f1e566]: Gestiona facturas y pagos de seguridad con HighRadius.
+            - generic [ref=f1e567]:
+              - text: ¿Nuevo en HighRadius?
+              - link "Regístrate" [ref=f1e568] [cursor=pointer]:
+                - /url: https://resideopro.highradius.com/EIPP/eipp/getSelfRegistrationPage.do
+              - text: con el mismo correo electrónico que se usa para este portal.
+  - contentinfo [ref=f1e210]:
+    - paragraph [ref=f1e211]:
+      - link "Resideo.com|" [ref=f1e212] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f1e213] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Política de privacidad|" [ref=f1e367] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Términos y condiciones|" [ref=f1e368] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Preguntas frecuentes sobre pedidos" [ref=f1e369] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f1e217]: © 2026 Resideo Technologies, Inc. La marca comercial Honeywell Home se utiliza bajo licencia de Honeywell International Inc.

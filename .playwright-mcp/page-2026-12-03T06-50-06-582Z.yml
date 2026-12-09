@@ -1,0 +1,133 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e5]:
+    - generic [ref=f4e7]:
+      - link "Casa" [ref=f4e371] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e14]:
+        - button "header-notifications-inactive" [ref=f4e16] [cursor=pointer]
+        - button "KB" [ref=f4e20] [cursor=pointer]
+  - generic [ref=f4e794]:
+    - navigation "Navegación principal" [ref=f4e797]:
+      - list [ref=f4e798]:
+        - listitem [ref=f4e799]:
+          - link "Panel de información" [ref=f4e800] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f4e801]:
+          - link "Cuentas de clientes" [ref=f4e802] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f4e804]:
+          - link "Gestionar empresa" [ref=f4e805] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f4e807]:
+          - link "Márketing" [ref=f4e808] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f4e810]:
+          - link "Tools" [ref=f4e811] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f4e813]:
+          - link "Servicios" [ref=f4e814] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f4e815]:
+          - link "Inteligencia empresarial" [ref=f4e816] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f4e817]:
+          - link "Formación y soporte técnico" [ref=f4e818] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - main [ref=f4e820]:
+      - navigation [ref=f4e825]:
+        - generic [ref=f4e826]:
+          - link "Panel de información" [ref=f4e827] [cursor=pointer]:
+            - /url: /
+          - link "Servicios" [ref=f4e828] [cursor=pointer]:
+            - /url: /billing/subscription/details
+          - text: Pro IQ™ Analyze
+      - generic [ref=f4e829]:
+        - generic [ref=f4e830]:
+          - heading "Gestionar Pro IQ™ Analyze" [level=1] [ref=f4e831]
+          - generic [ref=f4e832]: Revisa el estado de tu plan de suscripción, la información de pago y el historial de facturación.
+        - generic [ref=f4e833]:
+          - button "Cambiar forma de pago" [ref=f4e834] [cursor=pointer]
+          - button "CAMBIAR SERVICIO" [ref=f4e835] [cursor=pointer]
+      - generic [ref=f4e837]:
+        - heading "Información del servicio" [level=2] [ref=f4e838]
+        - table "Información del servicio" [ref=f4e840]:
+          - rowgroup [ref=f4e847]:
+            - row [ref=f4e848]:
+              - columnheader "Nombre" [ref=f4e849]
+              - columnheader "Estado" [ref=f4e850]
+              - columnheader "Activo desde" [ref=f4e851]
+              - columnheader "Método de pago" [ref=f4e852]
+              - columnheader [ref=f4e853]
+          - rowgroup [ref=f4e854]:
+            - row [ref=f4e855]:
+              - cell "Pro IQ™ Analyze Facturación mensual" [ref=f4e856]:
+                - text: Pro IQ™ Analyze
+                - generic [ref=f4e857]: Facturación mensual
+              - cell "Active" [ref=f4e858]
+              - cell "22 oct 2026" [ref=f4e859]
+              - cell "Visa ****4242" [ref=f4e860]
+              - cell [ref=f4e861]:
+                - button "Cancelar servicio" [ref=f4e862] [cursor=pointer]
+      - generic [ref=f4e864]:
+        - heading "Características del servicio" [level=2] [ref=f4e865]
+        - table [ref=f4e867]:
+          - rowgroup [ref=f4e868]:
+            - row [ref=f4e869]:
+              - columnheader "Características" [ref=f4e870]
+              - columnheader "Coste" [ref=f4e871]
+              - columnheader "Cantidad" [ref=f4e872]
+              - columnheader "Factura estimada" [ref=f4e873]
+          - rowgroup [ref=f4e874]:
+            - row [ref=f4e875]:
+              - cell "Homeowner App Branding" [ref=f4e876]
+              - cell "0,08 US$ Ubicación/mes" [ref=f4e877]
+              - cell "1" [ref=f4e878]
+              - cell "0,08 US$" [ref=f4e879]
+            - row [ref=f4e880]:
+              - cell "Customer Alerts" [ref=f4e881]
+              - cell "0,16 US$ Ubicación/mes" [ref=f4e882]
+              - cell "0" [ref=f4e883]
+              - cell "0,00 US$" [ref=f4e884]
+        - generic [ref=f4e886]:
+          - generic [ref=f4e887]: "Total estimado:"
+          - generic [ref=f4e888]: 0,08 US$ (+impuestos)
+      - generic [ref=f4e890]:
+        - heading "Historial de facturación" [level=2] [ref=f4e891]
+        - table "Historial de facturación" [ref=f4e893]:
+          - rowgroup [ref=f4e894]:
+            - row [ref=f4e895]:
+              - columnheader "Fecha" [ref=f4e896]
+              - columnheader "Nombre del servicio" [ref=f4e897]
+              - columnheader "Período de servicio" [ref=f4e898]
+              - columnheader "Total" [ref=f4e899]
+              - columnheader "N.º de factura" [ref=f4e900]
+          - rowgroup [ref=f4e901]:
+            - row [ref=f4e902]:
+              - cell "25 nov 2026" [ref=f4e903]
+              - cell "Pro IQ™ Analyze" [ref=f4e904]
+              - cell "22/10/26 - 22/11/26" [ref=f4e905]
+              - cell "0,00 US$" [ref=f4e906]
+              - cell [ref=f4e907]:
+                - link "19050750378138" [ref=f4e908] [cursor=pointer]:
+                  - /url: /billing/invoice/19050750378138?contractId=51304464538
+            - row [ref=f4e909]:
+              - cell "22 oct 2026" [ref=f4e910]
+              - cell "- -" [ref=f4e911]
+              - cell "- -" [ref=f4e912]
+              - cell "0,00 US$" [ref=f4e913]
+              - cell [ref=f4e914]:
+                - link "18988968116378" [ref=f4e915] [cursor=pointer]:
+                  - /url: /billing/invoice/18988968116378?contractId=51304464538
+  - contentinfo [ref=f4e230]:
+    - paragraph [ref=f4e231]:
+      - link "Resideo.com|" [ref=f4e232] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e233] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Política de privacidad|" [ref=f4e396] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Términos y condiciones|" [ref=f4e397] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Preguntas frecuentes sobre pedidos" [ref=f4e398] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e237]: © 2026 Resideo Technologies, Inc. La marca comercial Honeywell Home se utiliza bajo licencia de Honeywell International Inc.

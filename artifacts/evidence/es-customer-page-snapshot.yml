@@ -1,0 +1,139 @@
+- generic [ref=f4e3] [box=0,0,1360,1278]:
+  - banner [ref=f4e5] [box=0,0,1360,64]:
+    - generic [ref=f4e7] [box=0,0,1360,64]:
+      - link "Casa" [ref=f4e371] [cursor=pointer] [box=30,10,321,45]:
+        - /url: /
+      - generic [ref=f4e14] [box=1240,16,90,32]:
+        - button "header-notifications-inactive" [ref=f4e16] [cursor=pointer] [box=1245,16,32,32]
+        - button "KB" [ref=f4e20] [cursor=pointer] [box=1298,16,32,32]
+  - generic [ref=f4e916] [box=0,64,1360,1139]:
+    - navigation "Navegación principal" [ref=f4e919] [box=0,64,280,410]:
+      - list [ref=f4e920] [box=0,79,280,380]:
+        - listitem [ref=f4e921] [box=0,79,280,38]:
+          - link "Panel de información" [ref=f4e922] [cursor=pointer] [box=0,79,280,38]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f4e923] [box=0,117,280,114]:
+          - link "Cuentas de clientes" [ref=f4e924] [cursor=pointer] [box=0,117,280,38]:
+            - /url: /mybusiness/customers/account-lookup
+          - list [ref=f4e1249] [box=0,155,280,76]:
+            - listitem [ref=f4e1250] [box=0,155,280,38]:
+              - link "Búsqueda de cuenta" [ref=f4e1251] [cursor=pointer] [box=0,155,280,38]:
+                - /url: /mybusiness/customers/account-lookup
+            - listitem [ref=f4e1252] [box=0,193,280,38]:
+              - link "Alertas del cliente" [ref=f4e1253] [cursor=pointer] [box=0,193,280,38]:
+                - /url: /mybusiness/alerts/dashboard
+        - listitem [ref=f4e926] [box=0,231,280,38]:
+          - link "Gestionar empresa" [ref=f4e927] [cursor=pointer] [box=0,231,280,38]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f4e938] [box=0,269,280,38]:
+          - link "Márketing" [ref=f4e939] [cursor=pointer] [box=0,269,280,38]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f4e941] [box=0,307,280,38]:
+          - link "Tools" [ref=f4e942] [cursor=pointer] [box=0,307,280,38]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f4e944] [box=0,345,280,38]:
+          - link "Servicios" [ref=f4e945] [cursor=pointer] [box=0,345,280,38]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f4e946] [box=0,383,280,38]:
+          - link "Inteligencia empresarial" [ref=f4e947] [cursor=pointer] [box=0,383,280,38]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f4e948] [box=0,421,280,38]:
+          - link "Formación y soporte técnico" [ref=f4e949] [cursor=pointer] [box=0,421,280,38]:
+            - /url: /mybusiness/training
+    - generic [ref=f4e1304] [box=280,64,1080,1139]:
+      - generic [ref=f4e1306] [box=280,64,1080,104]:
+        - generic [ref=f4e1307] [box=310,69,367,89]:
+          - generic [ref=f4e1308] [box=310,69,367,51]:
+            - button "Volver" [ref=f4e1309] [cursor=pointer] [box=310,84,32,32]
+            - heading "Kaushik Biswas" [level=1] [ref=f4e1312] [box=350,79,226,41]
+          - link "kaushik.biswas+22octcust@resideo.com" [ref=f4e1314] [cursor=pointer] [box=310,130,337,28]:
+            - /url: mailto:kaushik.biswas+22octcust@resideo.com
+        - generic [ref=f4e1317] [box=1193,69,137,59]: Opciones
+      - generic [ref=f4e1326] [box=310,208,292,196]:
+        - generic [ref=f4e1327] [box=310,208,200,44]: Home
+        - generic [ref=f4e1331] [box=310,262,200,142]:
+          - generic [ref=f4e1332] [box=320,272,180,19]: 123 William Street
+          - generic [ref=f4e1333] [box=320,291,200,19]: New York, NY 10038
+          - generic [ref=f4e1334] [box=320,310,180,31]: United States
+          - generic [ref=f4e1335] [box=320,341,180,31]: 40.709378, -74.006647
+          - generic [ref=f4e1336] [cursor=pointer] [box=320,372,129,22]: Test 22 oct stage
+      - generic [ref=f4e1357] [box=280,176,1080,250]:
+        - generic [box=280,176,1080,0]:
+          - button "Keyboard shortcuts" [box=1360,426,0,0]
+        - region "Map" [ref=f4e1358] [box=280,176,1080,250]
+        - generic [ref=f4e1359] [box=280,176,1080,250]:
+          - generic [ref=f4e1393] [box=807,263,26,38]:
+            - img "Ubicación del cliente" [box=807,263,26,38]
+          - iframe [aria-hidden] [ref=f4e1394] [box=280,176,1080,250]
+          - button "Toggle fullscreen view" [ref=f4e1395] [cursor=pointer] [box=1310,186,40,40]
+          - button "Map camera controls" [ref=f4e1397] [cursor=pointer] [box=1310,362,40,40]
+          - link "Open this area in Google Maps (opens a new window)" [ref=f4e1399] [cursor=pointer] [box=285,400,66,26]:
+            - /url: https://maps.google.com/maps?ll=40.709378,-74.006647&z=15&t=m&hl=en-US&gl=US&mapclient=apiv3
+            - img "Google" [ref=f4e1401] [box=285,400,66,26]
+          - generic [ref=f4e1402] [box=996,412,364,14]:
+            - button "Keyboard shortcuts" [ref=f4e1408] [cursor=pointer] [box=1002,413,87,14]
+            - generic [ref=f4e1409] [box=1095,412,125,14]: Map data ©2026 Google
+            - link "Terms (opens in new tab)" [ref=f4e1418] [cursor=pointer] [box=1226,413,29,14]:
+              - /url: https://www.google.com/intl/en-US_US/help/terms_maps.html
+              - text: Terms
+            - link "Report a map error (opens in new tab)" [ref=f4e1423] [cursor=pointer] [box=1267,413,87,14]:
+              - /url: https://www.google.com/maps/@40.7093776,-74.0066468,15z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3
+              - text: Report a map error
+      - generic [ref=f4e1425] [box=312,450,1016,64]:
+        - generic [ref=f4e1431] [box=359,460,790,44]:
+          - generic [ref=f4e1432] [box=359,460,790,24]: Invitación al cliente enviada
+          - generic [ref=f4e1433] [box=359,484,790,20]: Se ha invitado al cliente el 22/10/2026.
+        - button "Reenviar invitación" [ref=f4e1434] [cursor=pointer] [box=1157,466,153,32]
+      - heading "Alertas" [level=2] [ref=f4e1436] [box=312,552,83,32]
+      - generic [ref=f4e1438] [box=312,600,1016,129]:
+        - generic [ref=f4e1439] [box=711,630,218,33]: Consentimiento pendiente
+        - generic [ref=f4e1440] [box=342,663,956,36]: Se envió una solicitud para obtener acceso a los datos de esta ubicación y la aprobación está pendiente. Una vez que el cliente otorgue su consentimiento, las alertas de cliente de Pro-IQ se activarán por completo para esta ubicación.
+      - generic [ref=f4e1441] [box=280,729,1080,88]:
+        - heading "Dispositivos" [level=2] [ref=f4e1442] [box=312,761,138,32]
+        - button "Añadir dispositivo" [ref=f4e1444] [cursor=pointer] [box=1161,753,167,48]
+      - table [ref=f4e1451] [box=312,817,1016,96]:
+        - rowgroup [ref=f4e1452] [box=312,817,1016,44]:
+          - row "Tipo de dispositivo Nombre del dispositivo ID MAC Estado Acceso al cliente" [ref=f4e1453] [box=312,817,1016,44]:
+            - columnheader "Tipo de dispositivo" [ref=f4e1454] [box=312,817,252,44]
+            - columnheader "Nombre del dispositivo" [ref=f4e1455] [box=564,817,215,44]
+            - columnheader "ID MAC" [ref=f4e1456] [box=779,817,168,44]
+            - columnheader "Estado" [ref=f4e1457] [box=946,817,127,44]
+            - columnheader "Acceso al cliente" [ref=f4e1458] [box=1073,817,170,44]
+            - columnheader [ref=f4e1459] [box=1244,817,84,44]
+        - rowgroup [ref=f4e1460] [box=312,861,1016,52]:
+          - row "Termostato ElitePro S1000 - - 5CFCE1BD848A Registrado Invitado Borrar" [ref=f4e1461] [box=312,861,1016,52]:
+            - cell "Termostato ElitePro S1000" [ref=f4e1462] [box=312,861,252,52]
+            - cell "- -" [ref=f4e1464] [box=564,861,215,52]
+            - cell "5CFCE1BD848A" [ref=f4e1465] [box=779,861,168,52]
+            - cell "Registrado" [ref=f4e1466] [box=946,861,127,52]
+            - cell "Invitado" [ref=f4e1467] [box=1073,861,170,52]
+            - cell "Borrar" [ref=f4e1468] [box=1244,861,84,52]:
+              - button "Borrar" [ref=f4e1470] [cursor=pointer] [box=1269,878,39,19]
+      - generic [ref=f4e1472] [box=280,945,1080,88]:
+        - heading "Servicios" [level=2] [ref=f4e1473] [box=312,980,114,26]
+        - button "Añadir servicio" [disabled] [ref=f4e1475] [cursor=pointer] [box=1182,969,146,48]
+      - table [ref=f4e1481] [box=312,1033,1016,44]:
+        - rowgroup [ref=f4e1482] [box=312,1033,1016,44]:
+          - row "Tipo de servicio Dispositivo asociado Estado del servicio Consentimiento del cliente" [ref=f4e1483] [box=312,1033,1016,44]:
+            - columnheader "Tipo de servicio" [ref=f4e1484] [box=312,1033,186,44]
+            - columnheader "Dispositivo asociado" [ref=f4e1485] [box=498,1033,227,44]
+            - columnheader "Estado del servicio" [ref=f4e1486] [box=725,1033,244,44]:
+              - text: Estado del servicio
+              - img [ref=f4e1488] [cursor=pointer] [box=886,1046,16,16]
+            - columnheader "Consentimiento del cliente" [ref=f4e1491] [box=968,1033,310,44]:
+              - text: Consentimiento del cliente
+              - img [ref=f4e1493] [cursor=pointer] [box=1184,1046,16,16]
+            - columnheader [ref=f4e1496] [box=1278,1033,50,44]
+  - contentinfo [ref=f4e230] [box=0,1203,1360,75]:
+    - paragraph [ref=f4e231] [box=299,1219,763,19]:
+      - link "Resideo.com|" [ref=f4e232] [cursor=pointer] [box=315,1220,91,18]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e233] [cursor=pointer] [box=405,1220,137,18]:
+        - /url: https://honeywellhome.com
+      - link "Política de privacidad|" [ref=f4e396] [cursor=pointer] [box=542,1220,138,18]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Términos y condiciones|" [ref=f4e397] [cursor=pointer] [box=680,1220,150,18]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Preguntas frecuentes sobre pedidos" [ref=f4e398] [cursor=pointer] [box=830,1220,216,18]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e237] [box=380,1250,601,18]: © 2026 Resideo Technologies, Inc. La marca comercial Honeywell Home se utiliza bajo licencia de Honeywell International Inc.

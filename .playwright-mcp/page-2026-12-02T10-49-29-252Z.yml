@@ -1,0 +1,100 @@
+- generic [ref=f2e7]:
+  - banner [ref=f2e9]:
+    - generic [ref=f2e11]:
+      - link "Home" [ref=f2e14] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f2e19]:
+        - button "header-notifications-inactive" [ref=f2e21] [cursor=pointer]
+        - button "KB" [ref=f2e284] [cursor=pointer]
+  - generic [ref=f2e26]:
+    - navigation "Main navigation" [ref=f2e290]:
+      - list [ref=f2e291]:
+        - listitem [ref=f2e292]:
+          - link "Dashboard" [ref=f2e293] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f2e294]:
+          - link "Customer Accounts" [ref=f2e295] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f2e297]:
+          - link "Manage Company" [ref=f2e298] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+          - list [ref=f2e321]:
+            - listitem [ref=f2e322]:
+              - link "Company Info" [ref=f2e323] [cursor=pointer]:
+                - /url: /mybusiness/company/contact
+            - listitem [ref=f2e324]:
+              - link "Employees" [ref=f2e325] [cursor=pointer]:
+                - /url: /mybusiness/company/employees
+            - listitem [ref=f2e326]:
+              - link "Integrations" [ref=f2e327] [cursor=pointer]:
+                - /url: /mybusiness/integrations
+            - listitem [ref=f2e328]:
+              - link "Partners" [ref=f2e329] [cursor=pointer]:
+                - /url: /mybusiness/company/partners
+        - listitem [ref=f2e300]:
+          - link "Marketing" [ref=f2e301] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f2e303]:
+          - link "Tools" [ref=f2e304] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f2e306]:
+          - link "Services" [ref=f2e307] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f2e308]:
+          - link "Business Intelligence" [ref=f2e309] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f2e310]:
+          - link "Training & Support" [ref=f2e311] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f2e330]:
+      - generic [ref=f2e332]:
+        - generic [ref=f2e440]:
+          - heading "Branch 2" [level=1] [ref=f2e441]
+          - button "Edit" [ref=f2e442] [cursor=pointer]
+        - generic [ref=f2e445]:
+          - generic [ref=f2e446]:
+            - generic [ref=f2e447]: Address
+            - generic [ref=f2e448]: 123 William Street New York, NY, 10038 US
+          - generic [ref=f2e449]:
+            - generic [ref=f2e450]: Phone
+            - generic [ref=f2e451]: +1 (771) 626-3636
+          - generic [ref=f2e452]:
+            - generic [ref=f2e453]: Brand Profile
+            - generic [ref=f2e454]: Setup Incomplete
+          - generic [ref=f2e455]:
+            - generic [ref=f2e456]: Alerts
+            - generic [ref=f2e457]: Setup Incomplete
+        - list [ref=f2e347]:
+          - listitem "Services" [ref=f2e458]:
+            - link "Services" [ref=f2e460] [cursor=pointer]:
+              - /url: /mybusiness/company/contact/branch/01a17d1b-6e4a-7aee-96a6-302de60fc860
+          - listitem "Employees" [ref=f2e461]:
+            - link "Employees" [ref=f2e463] [cursor=pointer]:
+              - /url: /mybusiness/company/contact/branch/01a17d1b-6e4a-7aee-96a6-302de60fc860/employees
+      - main [ref=f2e354]:
+        - generic [ref=f2e464]:
+          - heading "Services" [level=2] [ref=f2e465]
+          - generic [ref=f2e466]:
+            - generic [ref=f2e467]:
+              - generic [ref=f2e469]:
+                - heading "Brand Profile" [level=3] [ref=f2e470]
+                - paragraph [ref=f2e471]: Customize how your brand appears to customers and set service preferences.
+              - button "Start Setup" [ref=f2e472] [cursor=pointer]
+            - generic [ref=f2e473]:
+              - generic [ref=f2e475]:
+                - heading "Customer Alerts" [level=3] [ref=f2e476]
+                - paragraph [ref=f2e477]: Customize alerts, how service is applied and notifications.
+              - button "Start Setup" [ref=f2e478] [cursor=pointer]
+  - contentinfo [ref=f2e271]:
+    - paragraph [ref=f2e272]:
+      - link "Resideo.com|" [ref=f2e273] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f2e274] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f2e275] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f2e276] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f2e277] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f2e278]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

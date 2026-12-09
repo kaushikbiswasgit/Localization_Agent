@@ -1,0 +1,50 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e5]:
+    - generic [ref=f4e7]:
+      - link "Casa" [ref=f4e371] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e14]:
+        - button "header-notifications-inactive" [ref=f4e16] [cursor=pointer]
+        - button "KB" [ref=f4e20] [cursor=pointer]
+  - generic [ref=f4e794]:
+    - navigation "Navegación principal" [ref=f4e797]:
+      - list [ref=f4e798]:
+        - listitem [ref=f4e799]:
+          - link "Panel de información" [ref=f4e800] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f4e801]:
+          - link "Cuentas de clientes" [ref=f4e802] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f4e804]:
+          - link "Gestionar empresa" [ref=f4e805] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f4e807]:
+          - link "Márketing" [ref=f4e808] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f4e810]:
+          - link "Tools" [ref=f4e811] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f4e813]:
+          - link "Servicios" [ref=f4e814] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f4e815]:
+          - link "Inteligencia empresarial" [ref=f4e816] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f4e817]:
+          - link "Formación y soporte técnico" [ref=f4e818] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - main [ref=f4e820]:
+      - status "Loading page content" [ref=f4e821]
+  - contentinfo [ref=f4e230]:
+    - paragraph [ref=f4e231]:
+      - link "Resideo.com|" [ref=f4e232] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e233] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Política de privacidad|" [ref=f4e396] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Términos y condiciones|" [ref=f4e397] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Preguntas frecuentes sobre pedidos" [ref=f4e398] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e237]: © 2026 Resideo Technologies, Inc. La marca comercial Honeywell Home se utiliza bajo licencia de Honeywell International Inc.

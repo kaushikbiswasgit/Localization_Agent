@@ -1,0 +1,111 @@
+- generic [ref=f17e3]:
+  - banner [ref=f17e5]:
+    - generic [ref=f17e7]:
+      - link "Home" [ref=f17e8] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f17e14]:
+        - button "header-notifications-inactive" [ref=f17e16] [cursor=pointer]
+        - button "KB" [ref=f17e20] [cursor=pointer]
+  - generic [ref=f17e26]:
+    - navigation "Main navigation" [ref=f17e29]:
+      - list [ref=f17e30]:
+        - listitem [ref=f17e31]:
+          - link "Dashboard" [ref=f17e32] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f17e33]:
+          - link "Customer Accounts" [ref=f17e34] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f17e36]:
+          - link "Manage Company" [ref=f17e37] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+          - list [ref=f17e39]:
+            - listitem [ref=f17e40]:
+              - link "Company Info" [ref=f17e41] [cursor=pointer]:
+                - /url: /mybusiness/company/contact
+            - listitem [ref=f17e42]:
+              - link "Employees" [ref=f17e43] [cursor=pointer]:
+                - /url: /mybusiness/company/employees
+            - listitem [ref=f17e44]:
+              - link "Integrations" [ref=f17e45] [cursor=pointer]:
+                - /url: /mybusiness/integrations
+            - listitem [ref=f17e46]:
+              - link "Partners" [ref=f17e47] [cursor=pointer]:
+                - /url: /mybusiness/company/partners
+        - listitem [ref=f17e48]:
+          - link "Marketing" [ref=f17e49] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f17e51]:
+          - link "Tools" [ref=f17e52] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f17e54]:
+          - link "Services" [ref=f17e55] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f17e56]:
+          - link "Business Intelligence" [ref=f17e57] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f17e58]:
+          - link "Training & Support" [ref=f17e59] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f17e61]:
+      - generic [ref=f17e63]:
+        - generic [ref=f17e179]:
+          - heading "New branch" [level=1] [ref=f17e180]
+          - button "Edit" [ref=f17e181] [cursor=pointer]
+        - generic [ref=f17e184]:
+          - generic [ref=f17e185]:
+            - generic [ref=f17e186]: Address
+            - generic [ref=f17e187]: 1234 Long Pond Road Long Pond, PA, 18334 US
+          - generic [ref=f17e188]:
+            - generic [ref=f17e189]: Phone
+            - generic [ref=f17e190]: +1 (771) 736-3636
+          - generic [ref=f17e191]:
+            - generic [ref=f17e192]: Brand Profile
+            - generic [ref=f17e193]: Active
+          - generic [ref=f17e194]:
+            - generic [ref=f17e195]: Alerts
+            - generic [ref=f17e196]: Active
+        - list [ref=f17e78]:
+          - listitem "Employees" [ref=f17e197]:
+            - link "Employees" [ref=f17e199] [cursor=pointer]:
+              - /url: /mybusiness/company/contact/branch/01a1687a-bce4-7aaf-914c-28d9118dc88f
+      - main [ref=f17e85]:
+        - generic [ref=f17e200]:
+          - generic [ref=f17e201]:
+            - heading "Active Employees" [level=2] [ref=f17e202]
+            - button "Manage Employees" [ref=f17e203] [cursor=pointer]
+          - generic [ref=f17e204]:
+            - textbox "Search" [ref=f17e205]
+            - button "Filters" [ref=f17e206] [cursor=pointer]
+          - table [ref=f17e213]:
+            - rowgroup [ref=f17e214]:
+              - row [ref=f17e215]:
+                - columnheader "Name" [ref=f17e216] [cursor=pointer]:
+                  - button "Name" [ref=f17e217]
+                - columnheader "Email" [ref=f17e218]
+                - columnheader "Role" [ref=f17e219]
+                - columnheader "Actions" [ref=f17e220]
+            - rowgroup [ref=f17e225]:
+              - row [ref=f17e226]:
+                - cell [ref=f17e227]:
+                  - link "Biswas, Kaushik" [ref=f17e228] [cursor=pointer]:
+                    - /url: /mybusiness/company/employees/UGFydG5lclVzZXI6MDFhMTYyNWMtYzEzNC03OGM3LTkxYTYtMjEzZTNkNzczMDY4/view
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f17e229]
+                - cell "Owner" [ref=f17e231]
+                - cell "View Edit" [ref=f17e233]:
+                  - generic [ref=f17e234]:
+                    - link "View" [ref=f17e235] [cursor=pointer]:
+                      - /url: /mybusiness/company/employees/UGFydG5lclVzZXI6MDFhMTYyNWMtYzEzNC03OGM3LTkxYTYtMjEzZTNkNzczMDY4/view
+                    - generic [ref=f17e236]: Edit
+  - contentinfo [ref=f17e104]:
+    - paragraph [ref=f17e105]:
+      - link "Resideo.com|" [ref=f17e106] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f17e107] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f17e108] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f17e109] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f17e110] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f17e111]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

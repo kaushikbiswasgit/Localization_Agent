@@ -1,0 +1,100 @@
+- generic [ref=f4e3] [box=0,0,1366,633]:
+  - banner [ref=f4e5] [box=0,0,1366,64]:
+    - generic [ref=f4e7] [box=0,0,1366,64]:
+      - link "Casa" [ref=f4e371] [cursor=pointer] [box=30,10,321,45]:
+        - /url: /
+      - generic [ref=f4e14] [box=1246,16,90,32]:
+        - button "header-notifications-inactive" [ref=f4e16] [cursor=pointer] [box=1251,16,32,32]
+        - button "KB" [ref=f4e20] [cursor=pointer] [box=1304,16,32,32]
+  - generic [ref=f4e916] [box=0,64,1366,494]:
+    - navigation "Navegación principal" [ref=f4e919] [box=0,64,280,486]:
+      - list [ref=f4e920] [box=0,79,280,456]:
+        - listitem [ref=f4e921] [box=0,79,280,38]:
+          - link "Panel de información" [ref=f4e922] [cursor=pointer] [box=0,79,280,38]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f4e923] [box=0,117,280,38]:
+          - link "Cuentas de clientes" [ref=f4e924] [cursor=pointer] [box=0,117,280,38]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f4e926] [box=0,155,280,190]:
+          - link "Gestionar empresa" [ref=f4e927] [cursor=pointer] [box=0,155,280,38]:
+            - /url: /mybusiness/company/contact
+          - list [ref=f4e929] [box=0,193,280,152]:
+            - listitem [ref=f4e930] [box=0,193,280,38]:
+              - link "Información de la empresa" [ref=f4e931] [cursor=pointer] [box=0,193,280,38]:
+                - /url: /mybusiness/company/contact
+            - listitem [ref=f4e932] [box=0,231,280,38]:
+              - link "Empleados" [ref=f4e933] [cursor=pointer] [box=0,231,280,38]:
+                - /url: /mybusiness/company/employees
+            - listitem [ref=f4e934] [box=0,269,280,38]:
+              - link "Integraciones" [ref=f4e935] [cursor=pointer] [box=0,269,280,38]:
+                - /url: /mybusiness/integrations
+            - listitem [ref=f4e936] [box=0,307,280,38]:
+              - link "Socios" [ref=f4e937] [cursor=pointer] [box=0,307,280,38]:
+                - /url: /mybusiness/company/partners
+        - listitem [ref=f4e938] [box=0,345,280,38]:
+          - link "Márketing" [ref=f4e939] [cursor=pointer] [box=0,345,280,38]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f4e941] [box=0,383,280,38]:
+          - link "Tools" [ref=f4e942] [cursor=pointer] [box=0,383,280,38]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f4e944] [box=0,421,280,38]:
+          - link "Servicios" [ref=f4e945] [cursor=pointer] [box=0,421,280,38]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f4e946] [box=0,459,280,38]:
+          - link "Inteligencia empresarial" [ref=f4e947] [cursor=pointer] [box=0,459,280,38]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f4e948] [box=0,497,280,38]:
+          - link "Formación y soporte técnico" [ref=f4e949] [cursor=pointer] [box=0,497,280,38]:
+            - /url: /mybusiness/training
+    - generic [ref=f4e951] [box=280,64,1086,446]:
+      - generic [ref=f4e953] [box=280,64,1086,176]:
+        - generic [ref=f4e1204] [box=296,64,1054,74]:
+          - heading "New branch" [level=1] [ref=f4e1205] [box=296,83,153,36]
+          - button "Editar" [ref=f4e1206] [cursor=pointer] [box=453,85,32,32]
+        - generic [ref=f4e1209] [box=296,138,1054,72]:
+          - generic [ref=f4e1210] [box=296,138,150,56]:
+            - generic [ref=f4e1211] [box=296,138,150,16]: Dirección
+            - generic [ref=f4e1212] [box=296,158,150,36]: 1234 Long Pond Road Long Pond, PA, 18334 US
+          - generic [ref=f4e1213] [box=478,138,150,38]:
+            - generic [ref=f4e1214] [box=478,138,150,16]: Teléfono
+            - generic [ref=f4e1215] [box=478,158,150,18]: +1 (771) 736-3636
+          - generic [ref=f4e1216] [box=660,138,150,40]:
+            - generic [ref=f4e1217] [box=660,138,150,16]: Perfil de la marca
+            - generic [ref=f4e1218] [box=660,158,47,20]: Activa
+          - generic [ref=f4e1219] [box=842,138,150,40]:
+            - generic [ref=f4e1220] [box=842,138,150,16]: Alertas
+            - generic [ref=f4e1221] [box=842,158,47,20]: Activa
+        - list [ref=f4e968] [box=296,210,1054,28]:
+          - listitem "Servicios" [ref=f4e1222] [box=296,210,67,28]:
+            - link "Servicios" [ref=f4e1224] [cursor=pointer] [box=296,211,67,27]:
+              - /url: /mybusiness/company/contact/branch/01a1687a-bce4-7aaf-914c-28d9118dc88f
+          - listitem "Empleados" [ref=f4e1225] [box=393,210,82,28]:
+            - link "Empleados" [ref=f4e1227] [cursor=pointer] [box=393,211,82,27]:
+              - /url: /mybusiness/company/contact/branch/01a1687a-bce4-7aaf-914c-28d9118dc88f/employees
+      - main [ref=f4e975] [box=296,240,1054,270]:
+        - generic [ref=f4e1228] [box=296,240,1054,270]:
+          - heading "Servicios" [level=2] [ref=f4e1229] [box=296,256,1054,64]
+          - generic [ref=f4e1230] [box=296,320,1054,190]:
+            - generic [ref=f4e1231] [box=296,320,800,95]:
+              - generic [ref=f4e1236] [box=353,337,615,61]:
+                - heading "Perfil de la marca" [level=3] [ref=f4e1237] [box=353,337,615,20]
+                - paragraph [ref=f4e1238] [box=353,362,615,36]: Personaliza cómo se muestra tu marca a los clientes y configura las preferencias de servicio.
+              - button "Ver" [ref=f4e1239] [cursor=pointer] [box=983,346,96,42]
+            - generic [ref=f4e1240] [box=296,430,800,80]:
+              - generic [ref=f4e1245] [box=353,448,511,43]:
+                - heading "Alertas para clientes" [level=3] [ref=f4e1246] [box=353,448,511,20]
+                - paragraph [ref=f4e1247] [box=353,473,511,18]: Personaliza las alertas, cómo se aplica el servicio y las notificaciones.
+              - button "Ver" [ref=f4e1248] [cursor=pointer] [box=983,449,96,42]
+  - contentinfo [ref=f4e230] [box=0,558,1366,75]:
+    - paragraph [ref=f4e231] [box=302,574,763,19]:
+      - link "Resideo.com|" [ref=f4e232] [cursor=pointer] [box=318,575,91,18]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e233] [cursor=pointer] [box=408,575,137,18]:
+        - /url: https://honeywellhome.com
+      - link "Política de privacidad|" [ref=f4e396] [cursor=pointer] [box=545,575,138,18]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Términos y condiciones|" [ref=f4e397] [cursor=pointer] [box=683,575,150,18]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Preguntas frecuentes sobre pedidos" [ref=f4e398] [cursor=pointer] [box=833,575,216,18]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e237] [box=383,605,601,18]: © 2026 Resideo Technologies, Inc. La marca comercial Honeywell Home se utiliza bajo licencia de Honeywell International Inc.

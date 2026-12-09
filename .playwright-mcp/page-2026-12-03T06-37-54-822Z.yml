@@ -1,0 +1,37 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e5]:
+    - generic [ref=f4e7]:
+      - button "Alternar menú móvil" [ref=f4e415] [cursor=pointer]
+      - link "Casa" [ref=f4e416] [cursor=pointer]:
+        - /url: /
+      - button "header-notifications-inactive" [ref=f4e17] [cursor=pointer]
+  - generic [ref=f4e465]:
+    - generic [ref=f4e466]:
+      - generic [ref=f4e467]:
+        - heading "Inteligencia empresarial" [level=1] [ref=f4e469]
+        - generic [ref=f4e473]:
+          - log [ref=f4e475]
+          - generic [ref=f4e478]:
+            - button "Borrar Todas las ramas" [ref=f4e479]:
+              - generic [ref=f4e480]:
+                - generic [ref=f4e481]: Todas las ramas
+                - generic [aria-hidden] [ref=f4e482] [cursor=pointer]
+            - combobox [ref=f4e485]
+      - generic [ref=f4e491]:
+        - button "Clientes Pro-IQ" [ref=f4e492] [cursor=pointer]
+        - button "Nueva construcción" [ref=f4e493] [cursor=pointer]
+        - button "Instalaciones de empleados" [ref=f4e494] [cursor=pointer]
+    - main [ref=f4e495]
+  - contentinfo [ref=f4e267]:
+    - paragraph [ref=f4e268]:
+      - link "Resideo.com|" [ref=f4e269] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e270] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Política de privacidad|" [ref=f4e433] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Términos y condiciones|" [ref=f4e434] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Preguntas frecuentes sobre pedidos" [ref=f4e435] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e274]: © 2026 Resideo Technologies, Inc. La marca comercial Honeywell Home se utiliza bajo licencia de Honeywell International Inc.

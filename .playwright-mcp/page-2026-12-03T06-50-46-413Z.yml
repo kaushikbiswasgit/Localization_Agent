@@ -1,0 +1,92 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e5]:
+    - generic [ref=f4e7]:
+      - link "Casa" [ref=f4e371] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e14]:
+        - button "header-notifications-inactive" [ref=f4e16] [cursor=pointer]
+        - button "KB" [ref=f4e20] [cursor=pointer]
+  - generic [ref=f4e916]:
+    - navigation "Navegación principal" [ref=f4e919]:
+      - list [ref=f4e920]:
+        - listitem [ref=f4e921]:
+          - link "Panel de información" [ref=f4e922] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f4e923]:
+          - link "Cuentas de clientes" [active] [ref=f4e924] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+          - list [ref=f4e1249]:
+            - listitem [ref=f4e1250]:
+              - link "Búsqueda de cuenta" [ref=f4e1251] [cursor=pointer]:
+                - /url: /mybusiness/customers/account-lookup
+            - listitem [ref=f4e1252]:
+              - link "Alertas del cliente" [ref=f4e1253] [cursor=pointer]:
+                - /url: /mybusiness/alerts/dashboard
+        - listitem [ref=f4e926]:
+          - link "Gestionar empresa" [ref=f4e927] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f4e938]:
+          - link "Márketing" [ref=f4e939] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f4e941]:
+          - link "Tools" [ref=f4e942] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f4e944]:
+          - link "Servicios" [ref=f4e945] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f4e946]:
+          - link "Inteligencia empresarial" [ref=f4e947] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f4e948]:
+          - link "Formación y soporte técnico" [ref=f4e949] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f4e1254]:
+      - generic [ref=f4e1255]:
+        - generic [ref=f4e1256]:
+          - heading "Búsqueda de cuenta" [level=1] [ref=f4e1257]
+          - button "Añadir cliente" [ref=f4e1259] [cursor=pointer]
+        - list [ref=f4e1261]:
+          - listitem "Clientes" [ref=f4e1262]:
+            - link "Clientes" [ref=f4e1264] [cursor=pointer]:
+              - /url: /mybusiness/customers/account-lookup
+          - listitem "Empresas" [ref=f4e1265]:
+            - link "Empresas" [ref=f4e1267] [cursor=pointer]:
+              - /url: /mybusiness/customers/account-lookup/companies
+      - generic [ref=f4e1268]:
+        - generic [ref=f4e1269]:
+          - generic [ref=f4e1273]:
+            - textbox "Buscar" [ref=f4e1274]
+            - button "Buscar" [ref=f4e1275] [cursor=pointer]
+          - table [ref=f4e1280]:
+            - rowgroup [ref=f4e1281]:
+              - row [ref=f4e1282]:
+                - columnheader "Nombre" [ref=f4e1283] [cursor=pointer]:
+                  - button "Nombre" [ref=f4e1284]
+                - columnheader "Dirección de correo electrónico" [ref=f4e1285] [cursor=pointer]:
+                  - button "Dirección de correo electrónico" [ref=f4e1286]
+                - columnheader "Teléfono" [ref=f4e1287] [cursor=pointer]:
+                  - button "Teléfono" [ref=f4e1288]
+                - columnheader "Tipo de cliente" [ref=f4e1289] [cursor=pointer]:
+                  - button "Tipo de cliente" [ref=f4e1290]
+            - rowgroup [ref=f4e1291]:
+              - row [ref=f4e1292]:
+                - cell [ref=f4e1293]:
+                  - link "Biswas, Kaushik" [ref=f4e1295] [cursor=pointer]:
+                    - /url: /mybusiness/customers/account-lookup/UGFydG5lckN1c3RvbWVyOjAxYTE2MjZiLTFhMTYtN2NkZi1iZGE5LTI5MGQ5M2ZjYzI4Yg==
+                - cell "kaushik.biswas+22octcust@resideo.com" [ref=f4e1296]
+                - cell "- -" [ref=f4e1298]
+                - cell "Residencial" [ref=f4e1300]
+        - generic [ref=f4e1302]: Showing 1 - 1 Items
+  - contentinfo [ref=f4e230]:
+    - paragraph [ref=f4e231]:
+      - link "Resideo.com|" [ref=f4e232] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e233] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Política de privacidad|" [ref=f4e396] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Términos y condiciones|" [ref=f4e397] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Preguntas frecuentes sobre pedidos" [ref=f4e398] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e237]: © 2026 Resideo Technologies, Inc. La marca comercial Honeywell Home se utiliza bajo licencia de Honeywell International Inc.

@@ -1,0 +1,756 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Resideo Connect French localization report</title><style>
+:root{--ink:#17212b;--muted:#566677;--line:#d8dfe7;--blue:#145b83}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f9;color:var(--ink);font:14px/1.5 "Segoe UI",Arial,sans-serif}
+main{max-width:1240px;margin:24px auto;padding:0 20px 48px}
+header,section{background:#fff;border:1px solid var(--line);border-radius:10px;margin:0 0 18px;padding:20px 24px}
+h1{margin:0 0 6px;font-size:26px}h2{margin:0 0 12px;font-size:19px}h3{margin:16px 0 8px;font-size:15px}
+p{margin:5px 0}.muted{color:var(--muted)}code{overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
+.metric{background:#f5f8fb;border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.metric b{display:block;font-size:22px}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:13px}
+th,td{padding:7px 9px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f5f8fb;position:sticky;top:0}
+td.fr{font-weight:600}
+.tbl{overflow-x:auto}
+.badge{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12px;font-weight:700;white-space:nowrap}
+.ok{background:#e3f4ea;color:#14633c}.ok2{background:#e6f0f7;color:#145b83}
+.bad{background:#fde6e6;color:#9c2020}.warn{background:#fff1d6;color:#7a5200}
+.dyn{background:#eceff3;color:#4b5a69}.unv{background:#eceff3;color:#4b5a69;border:1px dashed #9aa7b5}
+tr.r-bad td{background:#fff6f6}tr.r-warn td{background:#fffaf0}
+.sev{font-weight:700}.sev-CRITICAL,.sev-HIGH{color:#9c2020}.sev-MEDIUM{color:#a35a00}.sev-LOW{color:#145b83}.sev-INFO{color:#566677}
+.finding{border-left:4px solid var(--blue);background:#f8fafc;padding:10px 14px;margin:10px 0}
+.finding.MEDIUM{border-color:#c77700}.finding.HIGH,.finding.CRITICAL{border-color:#b32424}
+.finding.INFO{border-color:#8795a4}
+details{border:1px solid var(--line);border-radius:8px;margin:10px 0;padding:6px 14px}
+summary{cursor:pointer;font-weight:700;padding:6px 0}
+.thumbs{display:flex;flex-wrap:wrap;gap:12px}.thumbs figure{margin:0;max-width:340px}
+.thumbs img{max-width:100%;border:1px solid var(--line);border-radius:6px;background:#fff}
+.thumbs figcaption{font-size:12px;color:var(--muted)}
+.status{display:inline-block;padding:3px 12px;border-radius:999px;font-weight:700}
+.status.FAILED{background:#fde6e6;color:#9c2020}.status.PASSED{background:#e3f4ea;color:#14633c}
+.status.PARTIALLY_COMPLETED{background:#fff1d6;color:#7a5200}
+</style></head><body><main>
+<header><h1>Resideo Connect &mdash; French (fr) localization test</h1>
+<p><b>Overall execution status:</b> <span class="status FAILED">FAILED</span></p>
+<p class="muted">Report generated 2026-12-08 21:00 India Standard Time (UTC+0530). Authentication was completed manually by the user; no credentials were requested, read or stored.</p>
+<div class="grid">
+<div class="metric"><b>7 / 7</b>configured screens reached</div>
+<div class="metric"><b>273</b>approved baseline elements</div>
+<div class="metric"><b>242</b>matched to the live UI</div>
+<div class="metric"><b>237</b>validated (text compared)</div>
+<div class="metric"><b>203</b>translated or validly identical</div>
+<div class="metric"><b>23</b>not translated / mixed / wrong meaning</div>
+<div class="metric"><b>11</b>need human review</div>
+<div class="metric"><b>5</b>dynamic values (not compared)</div>
+<div class="metric"><b>31</b>unverified</div>
+<div class="metric"><b>12</b>confirmed defects</div>
+</div></header>
+<section><h2>How to read this report</h2><ul>
+<li><span class="badge ok">Translated</span> &mdash; The French text is a correct translation of the English source.</li>
+<li><span class="badge ok2">Same in French (valid)</span> &mdash; The French text is identical to the English text but is a valid French word, brand or technical term.</li>
+<li><span class="badge bad">NOT translated</span> &mdash; The text is still in English (not translated).</li>
+<li><span class="badge bad">Mixed language</span> &mdash; English and French are mixed in the same string.</li>
+<li><span class="badge bad">Wrong meaning</span> &mdash; The text is French but its meaning differs from the English source.</li>
+<li><span class="badge warn">Needs human review</span> &mdash; Meaning, wording or term choice is uncertain; a human reviewer should decide. Not counted as a defect.</li>
+<li><span class="badge dyn">Dynamic value</span> &mdash; Value is dynamic account data (counts, dates); only formatting was checked where noted.</li>
+<li><span class="badge unv">Unverified</span> &mdash; Could not be compared: the element is not displayed in the current account state, has no text, or was not inspected. Not assumed to be a defect.</li>
+</ul><p class="muted">The <b>English source</b> column is the approved baseline text and therefore also the meaning of the French text. Where the French wording changes or blurs the meaning, the Notes column explains it.</p></section>
+<section><h2>Execution summary</h2>
+<table><tbody>
+<tr><th style="width:190px">Application</th><td>Resideo Connect (https://pro.stage.resideo.com/)</td></tr>
+<tr><th style="width:190px">Source language</th><td>English (en)</td></tr>
+<tr><th style="width:190px">Target language</th><td>French (fr), native name: Français, direction: LTR</td></tr>
+<tr><th style="width:190px">Language setup</th><td>Profile &rarr; Settings &rarr; Language set to "Français" and saved; the page title and navigation switched to French.</td></tr>
+<tr><th style="width:190px">Authentication</th><td>Previous browser session was signed out first; the user then authenticated manually on the Resideo sign-in screen.</td></tr>
+<tr><th style="width:190px">Testing scope</th><td>Business Intelligence - ProIQ Customers &rarr; Branches Complete Setup Page &rarr; Branches Incomplete Setup Page &rarr; Company Page &rarr; Customer Page &rarr; Manage Service &rarr; Dashboard</td></tr>
+<tr><th style="width:190px">Baseline</th><td>Seven per-screen files in <code>artifacts/baseline/</code>; each has baselineStatus APPROVED, source language en and matches the application name and URL.</td></tr>
+<tr><th style="width:190px">Execution date</th><td>2026-12-08</td></tr>
+<tr><th style="width:190px">RTL checks</th><td>Not applicable (locale direction is LTR).</td></tr>
+</tbody></table></section>
+<section><h2>Coverage</h2><div class="tbl"><table><thead><tr><th>Screen</th><th>Baseline elements</th><th>Matched</th><th>Validated</th><th>Translated</th><th>Same (valid)</th><th>Not translated / mixed / wrong meaning</th><th>Human review</th><th>Dynamic</th><th>Unverified</th><th>Extra text observed</th></tr></thead><tbody>
+<tr><td>Business Intelligence - ProIQ Customers</td><td>49</td><td>48</td><td>43</td><td>34</td><td>4</td><td>2</td><td>3</td><td>5</td><td>1</td><td>0</td></tr>
+<tr><td>Branches Complete Setup Page</td><td>31</td><td>31</td><td>31</td><td>21</td><td>6</td><td>2</td><td>2</td><td>0</td><td>0</td><td>3</td></tr>
+<tr><td>Branches Incomplete Setup Page</td><td>29</td><td>29</td><td>29</td><td>19</td><td>6</td><td>2</td><td>2</td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td>Company Page</td><td>33</td><td>33</td><td>33</td><td>25</td><td>4</td><td>3</td><td>1</td><td>0</td><td>0</td><td>3</td></tr>
+<tr><td>Customer Page</td><td>35</td><td>23</td><td>23</td><td>16</td><td>5</td><td>2</td><td>0</td><td>0</td><td>12</td><td>12</td></tr>
+<tr><td>Manage Service</td><td>38</td><td>38</td><td>38</td><td>28</td><td>7</td><td>2</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>Dashboard</td><td>58</td><td>40</td><td>40</td><td>20</td><td>8</td><td>10</td><td>2</td><td>0</td><td>18</td><td>10</td></tr>
+<tr><th>Total</th><th>273</th><th>242</th><th>237</th><th>163</th><th>40</th><th>23</th><th>11</th><th>5</th><th>31</th><th>31</th></tr>
+</tbody></table></div>
+<p>Screens configured: 7. Screens reached and tested: 7. Screens not tested: 0. Profile / Settings was used only to set the language and is not counted as a tested screen.</p>
+<p class="muted"><b>Elements captured</b> = matched baseline elements plus 31 additional text items observed outside the baseline (273 in total). <b>Unverified</b> elements are listed per screen with the reason.</p></section>
+<section><h2>Validation results by screen</h2><p class="muted">Language, semantic meaning and formatting results for every baseline element. Rows shaded red are not translated; amber rows need human review.</p>
+<details open><summary>Business Intelligence - ProIQ Customers &mdash; 49 baseline elements</summary>
+<p class="muted">Baseline: <code>english-baseline-businessintelligenceproiqcustomers.json</code></p>
+<div class="tbl"><table><thead><tr><th>#</th><th>Element</th><th>English source (meaning)</th><th>French (actual)</th><th>Result</th><th>Notes</th></tr></thead><tbody>
+<tr class=""><td>1</td><td>Home<br><span class="muted">link</span></td><td>Home</td><td class="fr">Accueil</td><td><span class="badge ok">Translated</span></td><td>Accessible name (aria-label).</td></tr>
+<tr class="r-bad"><td>2</td><td>Notifications<br><span class="muted">button</span></td><td>(no visible text) accessible name: header-notifications-inactive</td><td class="fr">header-notifications-inactive</td><td><span class="badge bad">NOT translated</span></td><td>No visible text; accessible name is a raw technical key, identical to the English baseline.</td></tr>
+<tr class=""><td>3</td><td>Dashboard<br><span class="muted">link</span></td><td>Dashboard</td><td class="fr">Tableau de bord</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>4</td><td>Customer Accounts<br><span class="muted">link</span></td><td>Customer Accounts</td><td class="fr">Comptes client</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>5</td><td>Manage Company<br><span class="muted">link</span></td><td>Manage Company</td><td class="fr">Gérer la société</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>6</td><td>Marketing<br><span class="muted">link</span></td><td>Marketing</td><td class="fr">Marketing</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate.</td></tr>
+<tr class="r-bad"><td>7</td><td>Tools<br><span class="muted">link</span></td><td>Tools</td><td class="fr">Tools</td><td><span class="badge bad">NOT translated</span></td><td>Left in English.</td></tr>
+<tr class=""><td>8</td><td>Services<br><span class="muted">link</span></td><td>Services</td><td class="fr">Services</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate.</td></tr>
+<tr class="r-warn"><td>9</td><td>Business Intelligence<br><span class="muted">link</span></td><td>Business Intelligence</td><td class="fr">Business Intelligence</td><td><span class="badge warn">Needs human review</span></td><td>Identical to English; confirm whether the English term is an approved product term (alternative: Informatique décisionnelle).</td></tr>
+<tr class=""><td>10</td><td>Training &amp; Support<br><span class="muted">link</span></td><td>Training &amp; Support</td><td class="fr">Formation et assistance</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class="r-warn"><td>11</td><td>Business Intelligence heading<br><span class="muted">heading</span></td><td>Business Intelligence</td><td class="fr">Business Intelligence</td><td><span class="badge warn">Needs human review</span></td><td>Identical to English; confirm approved term.</td></tr>
+<tr class=""><td>12</td><td>Branch filter<br><span class="muted">button</span></td><td>All Branches</td><td class="fr">Toutes les agences</td><td><span class="badge ok">Translated</span></td><td>Accessible name: &#x27;Effacer Toutes les agences&#x27; (Clear All Branches).</td></tr>
+<tr class=""><td>13</td><td>Branch selector<br><span class="muted">combobox</span></td><td>(no text)</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Control has no text or label in the baseline; not independently inspected.</td></tr>
+<tr class=""><td>14</td><td>Pro-IQ Customers tab<br><span class="muted">button</span></td><td>Pro-IQ Customers</td><td class="fr">Clients Pro-IQ</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>15</td><td>New Construction tab<br><span class="muted">button</span></td><td>New Construction</td><td class="fr">Nouvelle construction</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>16</td><td>Employee Installs tab<br><span class="muted">button</span></td><td>Employee Installs</td><td class="fr">Installations des employés</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>17</td><td>Pro-IQ Customer Insights heading<br><span class="muted">heading</span></td><td>Pro-IQ Customer Insights</td><td class="fr">Informations sur les clients Pro-IQ</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class="r-warn"><td>18</td><td>Timeframe label<br><span class="muted">label</span></td><td>Timeframe</td><td class="fr">Délai</td><td><span class="badge warn">Needs human review</span></td><td>&#x27;Délai&#x27; normally means deadline / lead time; &#x27;Période&#x27; would express &#x27;timeframe&#x27; more precisely.</td></tr>
+<tr class=""><td>19</td><td>Displayed timeframe<br><span class="muted">text</span></td><td>Nov 25 – Dec 2, 2026</td><td class="fr">1 déc. – 8 déc. 2026</td><td><span class="badge ok">Translated</span></td><td>Dynamic date range differs from baseline; French date format (day-month, abbreviated month) is correct.</td></tr>
+<tr class=""><td>20</td><td>Service Summary heading<br><span class="muted">heading</span></td><td>Service Summary</td><td class="fr">Récapitulatif de services</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>21</td><td>Time Period label<br><span class="muted">paragraph</span></td><td>Time Period</td><td class="fr">Période</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>22</td><td>Service Summary timeframe<br><span class="muted">combobox</span></td><td>Last 7 Days</td><td class="fr">7 derniers jours</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>23</td><td>Locations with Brand Profile Services metric<br><span class="muted">metric</span></td><td>0</td><td class="fr">0</td><td><span class="badge dyn">Dynamic value</span></td><td>Dynamic numeric value.</td></tr>
+<tr class=""><td>24</td><td>Locations with Brand Profile Services<br><span class="muted">heading</span></td><td>Locations with Brand Profile Services</td><td class="fr">Emplacements disposant de services de Profil de marque</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>25</td><td>Brand Profile Services trend<br><span class="muted">text</span></td><td>- - % in Last 7 Days</td><td class="fr">- - % Dans les 7 derniers jours</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>26</td><td>Locations with Customer Alerts Services metric<br><span class="muted">metric</span></td><td>0</td><td class="fr">0</td><td><span class="badge dyn">Dynamic value</span></td><td>Dynamic numeric value.</td></tr>
+<tr class=""><td>27</td><td>Locations with Customer Alerts Services<br><span class="muted">heading</span></td><td>Locations with Customer Alerts Services</td><td class="fr">Emplacements avec services d’alertes clients</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>28</td><td>Customer Alerts Services trend<br><span class="muted">text</span></td><td>- - % in Last 7 Days</td><td class="fr">- - % Dans les 7 derniers jours</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>29</td><td>Customer Location Summary heading<br><span class="muted">heading</span></td><td>Customer Location Summary</td><td class="fr">Synthèse des emplacements clients</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>30</td><td>Device registration breakdown<br><span class="muted">heading</span></td><td>device registration breakdown</td><td class="fr">RÉPARTITION DES ENREGISTREMENTS D&#x27;APPAREILS</td><td><span class="badge ok">Translated</span></td><td>Uses &#x27;appareils&#x27; (devices) while neighbouring labels use &#x27;périphériques&#x27; (peripherals).</td></tr>
+<tr class=""><td>31</td><td>No Data Available<br><span class="muted">text</span></td><td>No Data Available</td><td class="fr">Pas de données disponibles</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>32</td><td>Locations with Registered Devices legend<br><span class="muted">legend</span></td><td>Locations with Registered Devices</td><td class="fr">Emplacements avec périphériques enregistrés</td><td><span class="badge ok">Translated</span></td><td>Accessible name is &#x27;Emplacements avec périphériques enregistrés legend icon&#x27; – the words &#x27;legend icon&#x27; remain English.</td></tr>
+<tr class=""><td>33</td><td>Locations with Unregistered Devices legend<br><span class="muted">legend</span></td><td>Locations with Unregistered Devices</td><td class="fr">Emplacements avec des périphériques non enregistrés</td><td><span class="badge ok">Translated</span></td><td>Accessible name ends with the English words &#x27;legend icon&#x27;.</td></tr>
+<tr class=""><td>34</td><td>Locations with Unregistered Devices metric<br><span class="muted">metric</span></td><td>0</td><td class="fr">0</td><td><span class="badge dyn">Dynamic value</span></td><td>Dynamic numeric value.</td></tr>
+<tr class=""><td>35</td><td>Locations with Unregistered Devices<br><span class="muted">heading</span></td><td>Locations with Unregistered Devices</td><td class="fr">Emplacements avec des périphériques non enregistrés</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>36</td><td>Unregistered Devices trend<br><span class="muted">text</span></td><td>- - % in Last 7 Days</td><td class="fr">- - % Dans les 7 derniers jours</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>37</td><td>View List<br><span class="muted">button</span></td><td>View List</td><td class="fr">Voir la liste</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>38</td><td>Locations with Registered Devices metric<br><span class="muted">metric</span></td><td>0</td><td class="fr">0</td><td><span class="badge dyn">Dynamic value</span></td><td>Dynamic numeric value.</td></tr>
+<tr class=""><td>39</td><td>Locations with Registered Devices<br><span class="muted">heading</span></td><td>Locations with Registered Devices</td><td class="fr">Emplacements avec périphériques enregistrés</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>40</td><td>Registered Devices trend<br><span class="muted">text</span></td><td>- - % in Last 7 Days</td><td class="fr">- - % Dans les 7 derniers jours</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>41</td><td>Locations Added metric<br><span class="muted">metric</span></td><td>0</td><td class="fr">0</td><td><span class="badge dyn">Dynamic value</span></td><td>Dynamic numeric value.</td></tr>
+<tr class=""><td>42</td><td>Locations Added<br><span class="muted">heading</span></td><td>Locations Added</td><td class="fr">Emplacements ajoutés</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>43</td><td>Locations Added trend<br><span class="muted">text</span></td><td>- - % in Last 7 Days</td><td class="fr">- - % Dans les 7 derniers jours</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>44</td><td>Resideo.com<br><span class="muted">link</span></td><td>Resideo.com</td><td class="fr">Resideo.com</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Brand / domain name.</td></tr>
+<tr class=""><td>45</td><td>HoneywellHome.com<br><span class="muted">link</span></td><td>HoneywellHome.com</td><td class="fr">HoneywellHome.com</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Brand / domain name.</td></tr>
+<tr class=""><td>46</td><td>Privacy Policy<br><span class="muted">link</span></td><td>Privacy Policy</td><td class="fr">Déclaration de confidentialité</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>47</td><td>Terms &amp; Conditions<br><span class="muted">link</span></td><td>Terms &amp; Conditions</td><td class="fr">Conditions générales</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>48</td><td>Order FAQ<br><span class="muted">link</span></td><td>Order FAQ</td><td class="fr">FAQ sur les commandes</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>49</td><td>Copyright notice<br><span class="muted">text</span></td><td>© 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.</td><td class="fr">© 2026 Resideo Technologies, Inc. La marque Honeywell Home est utilisée sous licence de Honeywell International Inc.</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+</tbody></table></div>
+<h3>Unverified on this screen (1)</h3><ul>
+<li>Control has no text or label in the baseline; not independently inspected.: Branch selector</li>
+</ul>
+<h3>Evidence</h3><div class="thumbs">
+<figure><a href="../evidence/localitest-fr-business-intelligence-proiq-customers-20261208-2052.png"><img src="../evidence/localitest-fr-business-intelligence-proiq-customers-20261208-2052.png" alt="localitest-fr-business-intelligence-proiq-customers-20261208-2052.png"></a><figcaption>localitest-fr-business-intelligence-proiq-customers-20261208-2052.png</figcaption></figure>
+</div>
+</details>
+<details open><summary>Branches Complete Setup Page &mdash; 31 baseline elements</summary>
+<p class="muted">Baseline: <code>english-baseline-branchescompletesetuppage.json</code></p>
+<div class="tbl"><table><thead><tr><th>#</th><th>Element</th><th>English source (meaning)</th><th>French (actual)</th><th>Result</th><th>Notes</th></tr></thead><tbody>
+<tr class=""><td>1</td><td>Home<br><span class="muted">link</span></td><td>Home</td><td class="fr">Accueil</td><td><span class="badge ok">Translated</span></td><td>Accessible name (aria-label).</td></tr>
+<tr class="r-bad"><td>2</td><td>Notifications<br><span class="muted">button</span></td><td>(no visible text) accessible name: header-notifications-inactive</td><td class="fr">header-notifications-inactive</td><td><span class="badge bad">NOT translated</span></td><td>No visible text; accessible name is a raw technical key, identical to the English baseline.</td></tr>
+<tr class=""><td>3</td><td>Dashboard<br><span class="muted">link</span></td><td>Dashboard</td><td class="fr">Tableau de bord</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>4</td><td>Customer Accounts<br><span class="muted">link</span></td><td>Customer Accounts</td><td class="fr">Comptes client</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>5</td><td>Manage Company<br><span class="muted">link</span></td><td>Manage Company</td><td class="fr">Gérer la société</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>6</td><td>Company Info<br><span class="muted">link</span></td><td>Company Info</td><td class="fr">Informations sur la société</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>7</td><td>Employees<br><span class="muted">link</span></td><td>Employees</td><td class="fr">Employés</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>8</td><td>Integrations<br><span class="muted">link</span></td><td>Integrations</td><td class="fr">Intégrations</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>9</td><td>Partners<br><span class="muted">link</span></td><td>Partners</td><td class="fr">Partenaires</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>10</td><td>Marketing<br><span class="muted">link</span></td><td>Marketing</td><td class="fr">Marketing</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate.</td></tr>
+<tr class="r-bad"><td>11</td><td>Tools<br><span class="muted">link</span></td><td>Tools</td><td class="fr">Tools</td><td><span class="badge bad">NOT translated</span></td><td>Left in English.</td></tr>
+<tr class=""><td>12</td><td>Services<br><span class="muted">link</span></td><td>Services</td><td class="fr">Services</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate.</td></tr>
+<tr class="r-warn"><td>13</td><td>Business Intelligence<br><span class="muted">link</span></td><td>Business Intelligence</td><td class="fr">Business Intelligence</td><td><span class="badge warn">Needs human review</span></td><td>Identical to English; confirm whether the English term is an approved product term.</td></tr>
+<tr class=""><td>14</td><td>Training &amp; Support<br><span class="muted">link</span></td><td>Training &amp; Support</td><td class="fr">Formation et assistance</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>15</td><td>Services tab<br><span class="muted">link</span></td><td>Services</td><td class="fr">Services</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate.</td></tr>
+<tr class=""><td>16</td><td>Employees tab<br><span class="muted">link</span></td><td>Employees</td><td class="fr">Employés</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>17</td><td>Brand Profile status<br><span class="muted">status</span></td><td>Active</td><td class="fr">Actif</td><td><span class="badge ok">Translated</span></td><td>Summary label is &#x27;Profil de la marque&#x27;.</td></tr>
+<tr class=""><td>18</td><td>Alerts status<br><span class="muted">status</span></td><td>Active</td><td class="fr">Actif</td><td><span class="badge ok">Translated</span></td><td>Summary label is &#x27;Alertes&#x27;.</td></tr>
+<tr class=""><td>19</td><td>Services heading<br><span class="muted">heading</span></td><td>Services</td><td class="fr">Services</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate.</td></tr>
+<tr class=""><td>20</td><td>Brand Profile heading<br><span class="muted">heading</span></td><td>Brand Profile</td><td class="fr">Profil de la marque</td><td><span class="badge ok">Translated</span></td><td>Other screens use &#x27;Profil de marque&#x27; (no article) for the same feature.</td></tr>
+<tr class=""><td>21</td><td>Brand Profile description<br><span class="muted">paragraph</span></td><td>Customize how your brand appears to customers and set service preferences.</td><td class="fr">Personnalisez la façon dont votre marque apparaît auprès des clients et définissez vos préférences de service.</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>22</td><td>Brand Profile View<br><span class="muted">button</span></td><td>View</td><td class="fr">Afficher</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>23</td><td>Customer Alerts heading<br><span class="muted">heading</span></td><td>Customer Alerts</td><td class="fr">Alertes client</td><td><span class="badge ok">Translated</span></td><td>Other screens use &#x27;alertes clients&#x27; (plural).</td></tr>
+<tr class="r-warn"><td>24</td><td>Customer Alerts description<br><span class="muted">paragraph</span></td><td>Customize alerts, how service is applied and notifications.</td><td class="fr">Personnalisez les alertes, le mode de fonctionnement du service et les notifications.</td><td><span class="badge warn">Needs human review</span></td><td>&#x27;how service is applied&#x27; became &#x27;le mode de fonctionnement du service&#x27; (how the service works); the nuance of applying the service may be lost.</td></tr>
+<tr class=""><td>25</td><td>Customer Alerts View<br><span class="muted">button</span></td><td>View</td><td class="fr">Afficher</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>26</td><td>Resideo.com<br><span class="muted">link</span></td><td>Resideo.com</td><td class="fr">Resideo.com</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Brand / domain name.</td></tr>
+<tr class=""><td>27</td><td>HoneywellHome.com<br><span class="muted">link</span></td><td>HoneywellHome.com</td><td class="fr">HoneywellHome.com</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Brand / domain name.</td></tr>
+<tr class=""><td>28</td><td>Privacy Policy<br><span class="muted">link</span></td><td>Privacy Policy</td><td class="fr">Déclaration de confidentialité</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>29</td><td>Terms &amp; Conditions<br><span class="muted">link</span></td><td>Terms &amp; Conditions</td><td class="fr">Conditions générales</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>30</td><td>Order FAQ<br><span class="muted">link</span></td><td>Order FAQ</td><td class="fr">FAQ sur les commandes</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>31</td><td>Copyright notice<br><span class="muted">text</span></td><td>© 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.</td><td class="fr">© 2026 Resideo Technologies, Inc. La marque Honeywell Home est utilisée sous licence de Honeywell International Inc.</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+</tbody></table></div>
+<h3>Additional text observed on this screen (not in the approved baseline)</h3><div class="tbl"><table><thead><tr><th>French (actual)</th><th>English meaning</th><th>Result</th><th>Notes</th></tr></thead><tbody>
+<tr class=""><td class="fr">Adresse</td><td>Address</td><td><span class="badge ok">Translated</span></td><td>Branch header label (not in baseline).</td></tr>
+<tr class=""><td class="fr">Téléphone</td><td>Telephone</td><td><span class="badge ok">Translated</span></td><td>Branch header label (not in baseline).</td></tr>
+<tr class=""><td class="fr">Modifier</td><td>Edit</td><td><span class="badge ok">Translated</span></td><td>Edit icon button accessible name (not in baseline).</td></tr>
+</tbody></table></div>
+<h3>Evidence</h3><div class="thumbs">
+<figure><a href="../evidence/localitest-fr-branches-complete-setup-20261208-2054.png"><img src="../evidence/localitest-fr-branches-complete-setup-20261208-2054.png" alt="localitest-fr-branches-complete-setup-20261208-2054.png"></a><figcaption>localitest-fr-branches-complete-setup-20261208-2054.png</figcaption></figure>
+</div>
+</details>
+<details open><summary>Branches Incomplete Setup Page &mdash; 29 baseline elements</summary>
+<p class="muted">Baseline: <code>english-baseline-branchesincompletesetuppage.json</code></p>
+<div class="tbl"><table><thead><tr><th>#</th><th>Element</th><th>English source (meaning)</th><th>French (actual)</th><th>Result</th><th>Notes</th></tr></thead><tbody>
+<tr class=""><td>1</td><td>Home<br><span class="muted">link</span></td><td>Home</td><td class="fr">Accueil</td><td><span class="badge ok">Translated</span></td><td>Accessible name (aria-label).</td></tr>
+<tr class="r-bad"><td>2</td><td>Notifications<br><span class="muted">button</span></td><td>(no visible text) accessible name: header-notifications-inactive</td><td class="fr">header-notifications-inactive</td><td><span class="badge bad">NOT translated</span></td><td>No visible text; accessible name is a raw technical key, identical to the English baseline.</td></tr>
+<tr class=""><td>3</td><td>Dashboard<br><span class="muted">link</span></td><td>Dashboard</td><td class="fr">Tableau de bord</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>4</td><td>Customer Accounts<br><span class="muted">link</span></td><td>Customer Accounts</td><td class="fr">Comptes client</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>5</td><td>Manage Company<br><span class="muted">link</span></td><td>Manage Company</td><td class="fr">Gérer la société</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>6</td><td>Company Info<br><span class="muted">link</span></td><td>Company Info</td><td class="fr">Informations sur la société</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>7</td><td>Employees<br><span class="muted">link</span></td><td>Employees</td><td class="fr">Employés</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>8</td><td>Integrations<br><span class="muted">link</span></td><td>Integrations</td><td class="fr">Intégrations</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>9</td><td>Partners<br><span class="muted">link</span></td><td>Partners</td><td class="fr">Partenaires</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>10</td><td>Marketing<br><span class="muted">link</span></td><td>Marketing</td><td class="fr">Marketing</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate.</td></tr>
+<tr class="r-bad"><td>11</td><td>Tools<br><span class="muted">link</span></td><td>Tools</td><td class="fr">Tools</td><td><span class="badge bad">NOT translated</span></td><td>Left in English.</td></tr>
+<tr class=""><td>12</td><td>Services<br><span class="muted">link</span></td><td>Services</td><td class="fr">Services</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate.</td></tr>
+<tr class="r-warn"><td>13</td><td>Business Intelligence<br><span class="muted">link</span></td><td>Business Intelligence</td><td class="fr">Business Intelligence</td><td><span class="badge warn">Needs human review</span></td><td>Identical to English; confirm whether the English term is an approved product term.</td></tr>
+<tr class=""><td>14</td><td>Training &amp; Support<br><span class="muted">link</span></td><td>Training &amp; Support</td><td class="fr">Formation et assistance</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>15</td><td>Services tab<br><span class="muted">link</span></td><td>Services</td><td class="fr">Services</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate.</td></tr>
+<tr class=""><td>16</td><td>Employees tab<br><span class="muted">link</span></td><td>Employees</td><td class="fr">Employés</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>17</td><td>Services heading<br><span class="muted">heading</span></td><td>Services</td><td class="fr">Services</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate.</td></tr>
+<tr class=""><td>18</td><td>Brand Profile heading<br><span class="muted">heading</span></td><td>Brand Profile</td><td class="fr">Profil de la marque</td><td><span class="badge ok">Translated</span></td><td>Other screens use &#x27;Profil de marque&#x27; (no article) for the same feature.</td></tr>
+<tr class=""><td>19</td><td>Brand Profile description<br><span class="muted">paragraph</span></td><td>Customize how your brand appears to customers and set service preferences.</td><td class="fr">Personnalisez la façon dont votre marque apparaît auprès des clients et définissez vos préférences de service.</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>20</td><td>Brand Profile Start Setup<br><span class="muted">button</span></td><td>Start Setup</td><td class="fr">Lancer la configuration</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>21</td><td>Customer Alerts heading<br><span class="muted">heading</span></td><td>Customer Alerts</td><td class="fr">Alertes client</td><td><span class="badge ok">Translated</span></td><td>Other screens use &#x27;alertes clients&#x27; (plural).</td></tr>
+<tr class="r-warn"><td>22</td><td>Customer Alerts description<br><span class="muted">paragraph</span></td><td>Customize alerts, how service is applied and notifications.</td><td class="fr">Personnalisez les alertes, le mode de fonctionnement du service et les notifications.</td><td><span class="badge warn">Needs human review</span></td><td>&#x27;how service is applied&#x27; became &#x27;le mode de fonctionnement du service&#x27; (how the service works); the nuance of applying the service may be lost.</td></tr>
+<tr class=""><td>23</td><td>Customer Alerts Start Setup<br><span class="muted">button</span></td><td>Start Setup</td><td class="fr">Lancer la configuration</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>24</td><td>Resideo.com<br><span class="muted">link</span></td><td>Resideo.com</td><td class="fr">Resideo.com</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Brand / domain name.</td></tr>
+<tr class=""><td>25</td><td>HoneywellHome.com<br><span class="muted">link</span></td><td>HoneywellHome.com</td><td class="fr">HoneywellHome.com</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Brand / domain name.</td></tr>
+<tr class=""><td>26</td><td>Privacy Policy<br><span class="muted">link</span></td><td>Privacy Policy</td><td class="fr">Déclaration de confidentialité</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>27</td><td>Terms &amp; Conditions<br><span class="muted">link</span></td><td>Terms &amp; Conditions</td><td class="fr">Conditions générales</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>28</td><td>Order FAQ<br><span class="muted">link</span></td><td>Order FAQ</td><td class="fr">FAQ sur les commandes</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>29</td><td>Copyright notice<br><span class="muted">text</span></td><td>© 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.</td><td class="fr">© 2026 Resideo Technologies, Inc. La marque Honeywell Home est utilisée sous licence de Honeywell International Inc.</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+</tbody></table></div>
+<h3>Additional text observed on this screen (not in the approved baseline)</h3><div class="tbl"><table><thead><tr><th>French (actual)</th><th>English meaning</th><th>Result</th><th>Notes</th></tr></thead><tbody>
+<tr class=""><td class="fr">Configuration incomplète</td><td>Setup incomplete</td><td><span class="badge ok">Translated</span></td><td>Status shown next to &#x27;Profil de la marque&#x27; and &#x27;Alertes&#x27; in the branch summary (not in this baseline).</td></tr>
+<tr class="r-bad"><td class="fr">Configuration Templates</td><td>Configuration Templates</td><td><span class="badge bad">NOT translated</span></td><td>Navigation submenu entry under Tools (not in baseline). Seen in the navigation DOM; not visually confirmed on screen. Left in English.</td></tr>
+</tbody></table></div>
+<h3>Evidence</h3><div class="thumbs">
+<figure><a href="../evidence/localitest-fr-branches-incomplete-setup-20261208-2055.png"><img src="../evidence/localitest-fr-branches-incomplete-setup-20261208-2055.png" alt="localitest-fr-branches-incomplete-setup-20261208-2055.png"></a><figcaption>localitest-fr-branches-incomplete-setup-20261208-2055.png</figcaption></figure>
+</div>
+</details>
+<details open><summary>Company Page &mdash; 33 baseline elements</summary>
+<p class="muted">Baseline: <code>english-baseline-companypage.json</code></p>
+<div class="tbl"><table><thead><tr><th>#</th><th>Element</th><th>English source (meaning)</th><th>French (actual)</th><th>Result</th><th>Notes</th></tr></thead><tbody>
+<tr class=""><td>1</td><td>Home<br><span class="muted">link</span></td><td>Home</td><td class="fr">Accueil</td><td><span class="badge ok">Translated</span></td><td>Accessible name (aria-label).</td></tr>
+<tr class="r-bad"><td>2</td><td>Notifications<br><span class="muted">button</span></td><td>(no visible text) accessible name: header-notifications-inactive</td><td class="fr">header-notifications-inactive</td><td><span class="badge bad">NOT translated</span></td><td>No visible text; accessible name is a raw technical key, identical to the English baseline.</td></tr>
+<tr class=""><td>3</td><td>Dashboard<br><span class="muted">link</span></td><td>Dashboard</td><td class="fr">Tableau de bord</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>4</td><td>Customer Accounts<br><span class="muted">link</span></td><td>Customer Accounts</td><td class="fr">Comptes client</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>5</td><td>Manage Company<br><span class="muted">link</span></td><td>Manage Company</td><td class="fr">Gérer la société</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>6</td><td>Company Info<br><span class="muted">link</span></td><td>Company Info</td><td class="fr">Informations sur la société</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>7</td><td>Employees<br><span class="muted">link</span></td><td>Employees</td><td class="fr">Employés</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>8</td><td>Integrations<br><span class="muted">link</span></td><td>Integrations</td><td class="fr">Intégrations</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>9</td><td>Partners<br><span class="muted">link</span></td><td>Partners</td><td class="fr">Partenaires</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>10</td><td>Marketing<br><span class="muted">link</span></td><td>Marketing</td><td class="fr">Marketing</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate.</td></tr>
+<tr class="r-bad"><td>11</td><td>Tools<br><span class="muted">link</span></td><td>Tools</td><td class="fr">Tools</td><td><span class="badge bad">NOT translated</span></td><td>Left in English.</td></tr>
+<tr class=""><td>12</td><td>Services<br><span class="muted">link</span></td><td>Services</td><td class="fr">Services</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate.</td></tr>
+<tr class="r-warn"><td>13</td><td>Business Intelligence<br><span class="muted">link</span></td><td>Business Intelligence</td><td class="fr">Business Intelligence</td><td><span class="badge warn">Needs human review</span></td><td>Identical to English; confirm whether the English term is an approved product term.</td></tr>
+<tr class=""><td>14</td><td>Training &amp; Support<br><span class="muted">link</span></td><td>Training &amp; Support</td><td class="fr">Formation et assistance</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>15</td><td>Edit<br><span class="muted">button</span></td><td>Edit</td><td class="fr">Modifier</td><td><span class="badge ok">Translated</span></td><td>Icon button; accessible name (aria-label).</td></tr>
+<tr class=""><td>16</td><td>Branches<br><span class="muted">link</span></td><td>Branches</td><td class="fr">Agences</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>17</td><td>Audit Log<br><span class="muted">link</span></td><td>Audit Log</td><td class="fr">Journal d&#x27;audit</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>18</td><td>Branches heading<br><span class="muted">heading</span></td><td>Branches</td><td class="fr">Agences</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>19</td><td>Add Branch<br><span class="muted">button</span></td><td>Add Branch</td><td class="fr">Ajouter une agence</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>20</td><td>Branch search<br><span class="muted">input</span></td><td>(no visible text) accessible name: Search by Branch Name</td><td class="fr">Recherche par nom d&#x27;agence</td><td><span class="badge ok">Translated</span></td><td>Placeholder and accessible name.</td></tr>
+<tr class="r-bad"><td>21</td><td>Search<br><span class="muted">button</span></td><td>Search</td><td class="fr">Search (Rechercher)</td><td><span class="badge bad">Mixed language</span></td><td>Accessible name mixes English &#x27;Search&#x27; with the French equivalent in brackets.</td></tr>
+<tr class=""><td>22</td><td>Table<br><span class="muted">button</span></td><td>Table</td><td class="fr">Tableau</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>23</td><td>Service Setup Incomplete<br><span class="muted">status</span></td><td>Service Setup Incomplete</td><td class="fr">Configuration du service incomplète</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>24</td><td>View branch 1<br><span class="muted">button</span></td><td>View</td><td class="fr">Afficher</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>25</td><td>View branch 2<br><span class="muted">button</span></td><td>View</td><td class="fr">Afficher</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>26</td><td>View branch 3<br><span class="muted">button</span></td><td>View</td><td class="fr">Afficher</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>27</td><td>View branch 4<br><span class="muted">button</span></td><td>View</td><td class="fr">Afficher</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>28</td><td>Resideo.com<br><span class="muted">link</span></td><td>Resideo.com</td><td class="fr">Resideo.com</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Brand / domain name.</td></tr>
+<tr class=""><td>29</td><td>HoneywellHome.com<br><span class="muted">link</span></td><td>HoneywellHome.com</td><td class="fr">HoneywellHome.com</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Brand / domain name.</td></tr>
+<tr class=""><td>30</td><td>Privacy Policy<br><span class="muted">link</span></td><td>Privacy Policy</td><td class="fr">Déclaration de confidentialité</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>31</td><td>Terms &amp; Conditions<br><span class="muted">link</span></td><td>Terms &amp; Conditions</td><td class="fr">Conditions générales</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>32</td><td>Order FAQ<br><span class="muted">link</span></td><td>Order FAQ</td><td class="fr">FAQ sur les commandes</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>33</td><td>Copyright notice<br><span class="muted">text</span></td><td>© 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.</td><td class="fr">© 2026 Resideo Technologies, Inc. La marque Honeywell Home est utilisée sous licence de Honeywell International Inc.</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+</tbody></table></div>
+<h3>Additional text observed on this screen (not in the approved baseline)</h3><div class="tbl"><table><thead><tr><th>French (actual)</th><th>English meaning</th><th>Result</th><th>Notes</th></tr></thead><tbody>
+<tr class=""><td class="fr">Adresse</td><td>Address</td><td><span class="badge ok">Translated</span></td><td>Branch card label (not in baseline).</td></tr>
+<tr class=""><td class="fr">Téléphone</td><td>Telephone</td><td><span class="badge ok">Translated</span></td><td>Branch card label (not in baseline).</td></tr>
+<tr class=""><td class="fr">Modifier l&#x27;agence {nom}</td><td>Edit branch {name}</td><td><span class="badge ok">Translated</span></td><td>Accessible name of branch edit icon (not in baseline); placeholder value is business data.</td></tr>
+</tbody></table></div>
+<h3>Evidence</h3><div class="thumbs">
+<figure><a href="../evidence/localitest-fr-company-page-20261208-2053.png"><img src="../evidence/localitest-fr-company-page-20261208-2053.png" alt="localitest-fr-company-page-20261208-2053.png"></a><figcaption>localitest-fr-company-page-20261208-2053.png</figcaption></figure>
+</div>
+</details>
+<details open><summary>Customer Page &mdash; 35 baseline elements</summary>
+<p class="muted">Baseline: <code>english-baseline-customerpage.json</code></p>
+<p><b>State note:</b> The customer reached through Account Lookup is in a different state from the approved baseline: it shows &#x27;Service non appliqué&#x27; with no devices and no services, while the baseline shows invite-sent / consent-pending content and populated rows. Baseline elements that only exist in the baseline state are marked unverified, not as defects.</p>
+<div class="tbl"><table><thead><tr><th>#</th><th>Element</th><th>English source (meaning)</th><th>French (actual)</th><th>Result</th><th>Notes</th></tr></thead><tbody>
+<tr class=""><td>1</td><td>Home<br><span class="muted">link</span></td><td>Home</td><td class="fr">Accueil</td><td><span class="badge ok">Translated</span></td><td>Accessible name (aria-label).</td></tr>
+<tr class="r-bad"><td>2</td><td>Notifications<br><span class="muted">button</span></td><td>(no visible text) accessible name: header-notifications-inactive</td><td class="fr">header-notifications-inactive</td><td><span class="badge bad">NOT translated</span></td><td>No visible text; accessible name is a raw technical key, identical to the English baseline.</td></tr>
+<tr class=""><td>3</td><td>Go Back<br><span class="muted">button</span></td><td>Go Back</td><td class="fr">Précédent</td><td><span class="badge ok">Translated</span></td><td>Accessible name of the back button (&#x27;Previous&#x27;); &#x27;Retour&#x27; would be the more usual rendering of &#x27;Go Back&#x27;.</td></tr>
+<tr class=""><td>4</td><td>Options<br><span class="muted">text</span></td><td>Options</td><td class="fr">Options</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate (identical word).</td></tr>
+<tr class="r-bad"><td>5</td><td>Home<br><span class="muted">text</span></td><td>Home</td><td class="fr">Home</td><td><span class="badge bad">NOT translated</span></td><td>Location-type label left in English (expected e.g. &#x27;Domicile&#x27;).</td></tr>
+<tr class=""><td>6</td><td>Customer Invite Sent<br><span class="muted">text</span></td><td>Customer Invite Sent</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Not displayed: account state differs from baseline (baseline shows an invite-sent status).</td></tr>
+<tr class=""><td>7</td><td>Resend Invite<br><span class="muted">button</span></td><td>Resend Invite</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Not displayed: account state differs from baseline.</td></tr>
+<tr class=""><td>8</td><td>Alerts<br><span class="muted">heading</span></td><td>Alerts</td><td class="fr">Alertes</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>9</td><td>Consent Pending<br><span class="muted">text</span></td><td>Consent Pending</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Not displayed: live state is &#x27;Service non appliqué&#x27; instead of &#x27;Consent Pending&#x27;.</td></tr>
+<tr class=""><td>10</td><td>Consent request message<br><span class="muted">text</span></td><td>A request to gain access to this locations data was sent and approval is pending. Once the customer grants consent, Pro-IQ Customer Alerts will be fully activated for this location.</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Not displayed: a different alert message is shown in the live state (see additional observed text).</td></tr>
+<tr class=""><td>11</td><td>Devices<br><span class="muted">heading</span></td><td>Devices</td><td class="fr">Dispositifs</td><td><span class="badge ok">Translated</span></td><td>Same concept is rendered three different ways on this screen: Dispositifs / appareil / périphérique.</td></tr>
+<tr class=""><td>12</td><td>Add Device<br><span class="muted">button</span></td><td>Add Device</td><td class="fr">Ajouter un appareil</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>13</td><td>Device Type<br><span class="muted">columnheader</span></td><td>Device Type</td><td class="fr">Type de périphérique</td><td><span class="badge ok">Translated</span></td><td>Uses &#x27;périphérique&#x27; while the heading uses &#x27;Dispositifs&#x27; and the button &#x27;appareil&#x27;.</td></tr>
+<tr class=""><td>14</td><td>Device Name<br><span class="muted">columnheader</span></td><td>Device Name</td><td class="fr">Nom de l&#x27;appareil</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>15</td><td>MAC ID<br><span class="muted">columnheader</span></td><td>MAC ID</td><td class="fr">MAC ID</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Technical acronym, identical in French.</td></tr>
+<tr class=""><td>16</td><td>Status<br><span class="muted">columnheader</span></td><td>Status</td><td class="fr">État</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>17</td><td>Customer Access<br><span class="muted">columnheader</span></td><td>Customer Access</td><td class="fr">Accès client</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>18</td><td>Delete<br><span class="muted">button</span></td><td>Delete</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>No device rows in the live state, so row actions are not displayed.</td></tr>
+<tr class=""><td>19</td><td>Services<br><span class="muted">heading</span></td><td>Services</td><td class="fr">Services</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate.</td></tr>
+<tr class=""><td>20</td><td>Add Service<br><span class="muted">button</span></td><td>Add Service</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Control not displayed in the live state.</td></tr>
+<tr class=""><td>21</td><td>Service Type<br><span class="muted">columnheader</span></td><td>Service Type</td><td class="fr">Type de service</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>22</td><td>Associated Device<br><span class="muted">columnheader</span></td><td>Associated Device</td><td class="fr">Périphérique associé</td><td><span class="badge ok">Translated</span></td><td>Uses &#x27;périphérique&#x27;; the same screen uses &#x27;appareil&#x27; for devices.</td></tr>
+<tr class=""><td>23</td><td>Service Status<br><span class="muted">columnheader</span></td><td>Service Status</td><td class="fr">État du service</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>24</td><td>Customer Consent<br><span class="muted">columnheader</span></td><td>Customer Consent</td><td class="fr">Consentement du client</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>25</td><td>Brand Profile<br><span class="muted">text</span></td><td>Brand Profile</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>No service rows in the live state.</td></tr>
+<tr class=""><td>26</td><td>Customer Alerts<br><span class="muted">text</span></td><td>Customer Alerts</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>No service rows in the live state.</td></tr>
+<tr class=""><td>27</td><td>Active<br><span class="muted">text</span></td><td>Active</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>No service rows in the live state.</td></tr>
+<tr class=""><td>28</td><td>Pending<br><span class="muted">text</span></td><td>Pending</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>No service rows in the live state.</td></tr>
+<tr class=""><td>29</td><td>Remove<br><span class="muted">button</span></td><td>Remove</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>No service rows in the live state.</td></tr>
+<tr class=""><td>30</td><td>Resend Consent<br><span class="muted">button</span></td><td>Resend Consent</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>No service rows in the live state.</td></tr>
+<tr class=""><td>31</td><td>Resideo.com<br><span class="muted">link</span></td><td>Resideo.com</td><td class="fr">Resideo.com</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Brand / domain name.</td></tr>
+<tr class=""><td>32</td><td>HoneywellHome.com<br><span class="muted">link</span></td><td>HoneywellHome.com</td><td class="fr">HoneywellHome.com</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Brand / domain name.</td></tr>
+<tr class=""><td>33</td><td>Privacy Policy<br><span class="muted">link</span></td><td>Privacy Policy</td><td class="fr">Déclaration de confidentialité</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>34</td><td>Terms &amp; Conditions<br><span class="muted">link</span></td><td>Terms &amp; Conditions</td><td class="fr">Conditions générales</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>35</td><td>Order FAQ<br><span class="muted">link</span></td><td>Order FAQ</td><td class="fr">FAQ sur les commandes</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+</tbody></table></div>
+<h3>Additional text observed on this screen (not in the approved baseline)</h3><div class="tbl"><table><thead><tr><th>French (actual)</th><th>English meaning</th><th>Result</th><th>Notes</th></tr></thead><tbody>
+<tr class=""><td class="fr">Service non appliqué</td><td>Service not applied</td><td><span class="badge ok">Translated</span></td><td>Alerts status in the live state (not in baseline).</td></tr>
+<tr class=""><td class="fr">Pour accéder aux données de cet emplacement et être alerté en cas de problèmes potentiels, appliquez le service d’alertes client sur un appareil.</td><td>To access this location&#x27;s data and be alerted to potential problems, apply the customer alerts service to a device.</td><td><span class="badge ok">Translated</span></td><td>Alerts explanatory message in the live state (not in baseline).</td></tr>
+<tr class=""><td class="fr">Aucun appareil n’est associé à cet emplacement.</td><td>No device is associated with this location.</td><td><span class="badge ok">Translated</span></td><td>Empty-state message (not in baseline).</td></tr>
+<tr class=""><td class="fr">Aucun service n’est associé à cet emplacement.</td><td>No service is associated with this location.</td><td><span class="badge ok">Translated</span></td><td>Empty-state message (not in baseline).</td></tr>
+<tr class=""><td class="fr">Localisation du client</td><td>Customer location</td><td><span class="badge ok">Translated</span></td><td>Map pin accessible name (not in baseline).</td></tr>
+<tr class="r-warn"><td class="fr">United States</td><td>United States (expected &#x27;États-Unis&#x27;)</td><td><span class="badge warn">Needs human review</span></td><td>Country shown for the customer location; may be stored data rather than a UI string.</td></tr>
+<tr class=""><td class="fr">Recherche de compte / Alertes pour le client / Recherche d&#x27;appareils</td><td>Account lookup / Customer alerts / Device lookup</td><td><span class="badge ok">Translated</span></td><td>Customer Accounts submenu entries seen in the navigation DOM (not in baseline).</td></tr>
+<tr class="r-bad"><td class="fr">Toggle fullscreen view</td><td>Toggle fullscreen view</td><td><span class="badge bad">NOT translated</span></td><td>Third-party Google Maps control left in English (accessible name and tooltip).</td></tr>
+<tr class="r-bad"><td class="fr">Map camera controls</td><td>Map camera controls</td><td><span class="badge bad">NOT translated</span></td><td>Third-party Google Maps control left in English.</td></tr>
+<tr class="r-bad"><td class="fr">Keyboard shortcuts</td><td>Keyboard shortcuts</td><td><span class="badge bad">NOT translated</span></td><td>Third-party Google Maps control left in English.</td></tr>
+<tr class="r-bad"><td class="fr">Terms / Report a map error</td><td>Terms / Report a map error</td><td><span class="badge bad">NOT translated</span></td><td>Third-party Google Maps attribution links left in English.</td></tr>
+<tr class="r-bad"><td class="fr">Open this area in Google Maps (opens a new window)</td><td>Open this area in Google Maps (opens a new window)</td><td><span class="badge bad">NOT translated</span></td><td>Third-party Google Maps link left in English.</td></tr>
+</tbody></table></div>
+<h3>Unverified on this screen (12)</h3><ul>
+<li>Not displayed: account state differs from baseline (baseline shows an invite-sent status).: Customer Invite Sent</li>
+<li>Not displayed: account state differs from baseline.: Resend Invite</li>
+<li>Not displayed: live state is &#x27;Service non appliqué&#x27; instead of &#x27;Consent Pending&#x27;.: Consent Pending</li>
+<li>Not displayed: a different alert message is shown in the live state (see additional observed text).: Consent request message</li>
+<li>No device rows in the live state, so row actions are not displayed.: Delete</li>
+<li>Control not displayed in the live state.: Add Service</li>
+<li>No service rows in the live state.: Brand Profile; Customer Alerts; Active; Pending; Remove; Resend Consent</li>
+</ul>
+<h3>Evidence</h3><div class="thumbs">
+<figure><a href="../evidence/localitest-fr-customer-page-devices-table-20261208-2057.png"><img src="../evidence/localitest-fr-customer-page-devices-table-20261208-2057.png" alt="localitest-fr-customer-page-devices-table-20261208-2057.png"></a><figcaption>localitest-fr-customer-page-devices-table-20261208-2057.png</figcaption></figure>
+<figure><a href="../evidence/localitest-fr-customer-page-services-table-20261208-2057.png"><img src="../evidence/localitest-fr-customer-page-services-table-20261208-2057.png" alt="localitest-fr-customer-page-services-table-20261208-2057.png"></a><figcaption>localitest-fr-customer-page-services-table-20261208-2057.png</figcaption></figure>
+</div>
+</details>
+<details open><summary>Manage Service &mdash; 38 baseline elements</summary>
+<p class="muted">Baseline: <code>english-baseline-manageservice.json</code></p>
+<p><b>State note:</b> Account-specific values (payment method, dates, amounts, invoice numbers and billing rows) were deliberately not recorded in this report or in the evidence screenshots.</p>
+<div class="tbl"><table><thead><tr><th>#</th><th>Element</th><th>English source (meaning)</th><th>French (actual)</th><th>Result</th><th>Notes</th></tr></thead><tbody>
+<tr class=""><td>1</td><td>Home<br><span class="muted">link</span></td><td>Home</td><td class="fr">Accueil</td><td><span class="badge ok">Translated</span></td><td>Accessible name (aria-label).</td></tr>
+<tr class=""><td>2</td><td>Dashboard<br><span class="muted">link</span></td><td>Dashboard</td><td class="fr">Tableau de bord</td><td><span class="badge ok">Translated</span></td><td>Breadcrumb link.</td></tr>
+<tr class=""><td>3</td><td>Services<br><span class="muted">link</span></td><td>Services</td><td class="fr">Services</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Breadcrumb link; valid French cognate.</td></tr>
+<tr class=""><td>4</td><td>Current service breadcrumb<br><span class="muted">text</span></td><td>Pro IQ™ Analyze</td><td class="fr">Pro IQ™ Analyze</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Product name.</td></tr>
+<tr class=""><td>5</td><td>Page heading<br><span class="muted">heading</span></td><td>Manage Pro IQ™ Analyze</td><td class="fr">Gérer Pro IQ™ Analyze</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>6</td><td>Subscription summary<br><span class="muted">text</span></td><td>Review your subscription plan status, payment information and billing history.</td><td class="fr">Consultez l&#x27;état de votre forfait d&#x27;abonnement, vos informations de paiement et l&#x27;historique de facturation.</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>7</td><td>Change Payment<br><span class="muted">button</span></td><td>Change Payment</td><td class="fr">Modifier le mode de paiement</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>8</td><td>Change service<br><span class="muted">button</span></td><td>CHANGE SERVICE</td><td class="fr">MODIFIER LE SERVICE</td><td><span class="badge ok">Translated</span></td><td>&#x27;CHANGE SERVICE&#x27; in capitals, matching the baseline.</td></tr>
+<tr class=""><td>9</td><td>Service Information<br><span class="muted">heading</span></td><td>Service Information</td><td class="fr">Informations sur le service</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>10</td><td>Service Information table<br><span class="muted">table</span></td><td>(no visible text) accessible name: Service Information</td><td class="fr">Informations sur le service</td><td><span class="badge ok">Translated</span></td><td>Accessible name of the table.</td></tr>
+<tr class=""><td>11</td><td>Name column<br><span class="muted">columnheader</span></td><td>Name</td><td class="fr">Nom</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>12</td><td>Status column<br><span class="muted">columnheader</span></td><td>Status</td><td class="fr">État</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>13</td><td>Active Since column<br><span class="muted">columnheader</span></td><td>Active Since</td><td class="fr">Actif depuis</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>14</td><td>Payment Method column<br><span class="muted">columnheader</span></td><td>Payment Method</td><td class="fr">Mode de paiement</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>15</td><td>Service name<br><span class="muted">text</span></td><td>Pro IQ™ Analyze</td><td class="fr">Pro IQ™ Analyze</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Product name.</td></tr>
+<tr class=""><td>16</td><td>Billing frequency<br><span class="muted">text</span></td><td>Billed monthly</td><td class="fr">Facturation mensuelle</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class="r-warn"><td>17</td><td>Active status<br><span class="muted">text</span></td><td>Active</td><td class="fr">Active</td><td><span class="badge warn">Needs human review</span></td><td>Identical to the English word. &#x27;Active&#x27; is valid feminine French, but the branch screens use &#x27;Actif&#x27; for the same status; confirm intended wording.</td></tr>
+<tr class=""><td>18</td><td>Cancel Service<br><span class="muted">button</span></td><td>Cancel Service</td><td class="fr">Résilier le service</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>19</td><td>Service Features<br><span class="muted">heading</span></td><td>Service Features</td><td class="fr">Caractéristiques du service</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>20</td><td>Features column<br><span class="muted">columnheader</span></td><td>Features</td><td class="fr">Caractéristiques</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>21</td><td>Cost column<br><span class="muted">columnheader</span></td><td>Cost</td><td class="fr">Coût</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>22</td><td>Quantity column<br><span class="muted">columnheader</span></td><td>Quantity</td><td class="fr">Quantité</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>23</td><td>Estimated Bill column<br><span class="muted">columnheader</span></td><td>Estimated Bill</td><td class="fr">Montant estimé de la facture</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class="r-bad"><td>24</td><td>Homeowner App Branding<br><span class="muted">text</span></td><td>Homeowner App Branding</td><td class="fr">Homeowner App Branding</td><td><span class="badge bad">NOT translated</span></td><td>Left in English.</td></tr>
+<tr class="r-bad"><td>25</td><td>Customer Alerts<br><span class="muted">text</span></td><td>Customer Alerts</td><td class="fr">Customer Alerts</td><td><span class="badge bad">NOT translated</span></td><td>Left in English; other screens use &#x27;Alertes client(s)&#x27;.</td></tr>
+<tr class=""><td>26</td><td>Estimated Total<br><span class="muted">text</span></td><td>Estimated Total:</td><td class="fr">Total estimé :</td><td><span class="badge ok">Translated</span></td><td>Correct French punctuation (space before colon).</td></tr>
+<tr class=""><td>27</td><td>Billing History<br><span class="muted">heading</span></td><td>Billing History</td><td class="fr">Historique de facturation</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>28</td><td>Billing History table<br><span class="muted">table</span></td><td>(no visible text) accessible name: Billing History</td><td class="fr">Historique de facturation</td><td><span class="badge ok">Translated</span></td><td>Accessible name of the table.</td></tr>
+<tr class=""><td>29</td><td>Date column<br><span class="muted">columnheader</span></td><td>Date</td><td class="fr">Date</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate.</td></tr>
+<tr class=""><td>30</td><td>Service Name column<br><span class="muted">columnheader</span></td><td>Service Name</td><td class="fr">Nom du service</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>31</td><td>Service Period column<br><span class="muted">columnheader</span></td><td>Service Period</td><td class="fr">Période de service</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>32</td><td>Total column<br><span class="muted">columnheader</span></td><td>Total</td><td class="fr">Total</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate.</td></tr>
+<tr class=""><td>33</td><td>Invoice number column<br><span class="muted">columnheader</span></td><td>Invoice #</td><td class="fr">N° de facture</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>34</td><td>Resideo.com<br><span class="muted">link</span></td><td>Resideo.com</td><td class="fr">Resideo.com</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Brand / domain name.</td></tr>
+<tr class=""><td>35</td><td>HoneywellHome.com<br><span class="muted">link</span></td><td>HoneywellHome.com</td><td class="fr">HoneywellHome.com</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Brand / domain name.</td></tr>
+<tr class=""><td>36</td><td>Privacy Policy<br><span class="muted">link</span></td><td>Privacy Policy</td><td class="fr">Déclaration de confidentialité</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>37</td><td>Terms &amp; Conditions<br><span class="muted">link</span></td><td>Terms &amp; Conditions</td><td class="fr">Conditions générales</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>38</td><td>Order FAQ<br><span class="muted">link</span></td><td>Order FAQ</td><td class="fr">FAQ sur les commandes</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+</tbody></table></div>
+<h3>Additional text observed on this screen (not in the approved baseline)</h3><div class="tbl"><table><thead><tr><th>French (actual)</th><th>English meaning</th><th>Result</th><th>Notes</th></tr></thead><tbody>
+<tr class=""><td class="fr">© 2026 Resideo Technologies, Inc. La marque Honeywell Home est utilisée sous licence de Honeywell International Inc.</td><td>© 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.</td><td><span class="badge ok">Translated</span></td><td>Footer notice (not in this baseline).</td></tr>
+</tbody></table></div>
+<h3>Evidence</h3><div class="thumbs">
+<figure><a href="../evidence/localitest-fr-manage-service-active-label-20261208-2059.png"><img src="../evidence/localitest-fr-manage-service-active-label-20261208-2059.png" alt="localitest-fr-manage-service-active-label-20261208-2059.png"></a><figcaption>localitest-fr-manage-service-active-label-20261208-2059.png</figcaption></figure>
+<figure><a href="../evidence/localitest-fr-manage-service-homeowner-branding-20261208-2059.png"><img src="../evidence/localitest-fr-manage-service-homeowner-branding-20261208-2059.png" alt="localitest-fr-manage-service-homeowner-branding-20261208-2059.png"></a><figcaption>localitest-fr-manage-service-homeowner-branding-20261208-2059.png</figcaption></figure>
+<figure><a href="../evidence/localitest-fr-manage-service-customer-alerts-20261208-2059.png"><img src="../evidence/localitest-fr-manage-service-customer-alerts-20261208-2059.png" alt="localitest-fr-manage-service-customer-alerts-20261208-2059.png"></a><figcaption>localitest-fr-manage-service-customer-alerts-20261208-2059.png</figcaption></figure>
+</div>
+</details>
+<details open><summary>Dashboard &mdash; 58 baseline elements</summary>
+<p class="muted">Baseline: <code>english-baseline-dashboard.json</code></p>
+<p><b>State note:</b> The dashboard in the current account state differs from the approved baseline: the service-status banner, the alert summary and the Purchase / Invite / Add Customers setup cards are not shown; a &#x27;Branches Need Attention&#x27; setup card is shown instead. Baseline elements that do not exist in the live state are marked unverified, not as defects. The account holder&#x27;s name was not recorded.</p>
+<div class="tbl"><table><thead><tr><th>#</th><th>Element</th><th>English source (meaning)</th><th>French (actual)</th><th>Result</th><th>Notes</th></tr></thead><tbody>
+<tr class=""><td>1</td><td>Mobile menu toggle<br><span class="muted">button</span></td><td>(no visible text) accessible name: Mobile Menu Toggle</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Not displayed at the desktop viewport used for the run.</td></tr>
+<tr class=""><td>2</td><td>Home<br><span class="muted">link</span></td><td>Home</td><td class="fr">Accueil</td><td><span class="badge ok">Translated</span></td><td>Accessible name (aria-label).</td></tr>
+<tr class="r-bad"><td>3</td><td>Notifications control<br><span class="muted">button</span></td><td>(no visible text) accessible name: header-notifications-inactive</td><td class="fr">header-notifications-inactive</td><td><span class="badge bad">NOT translated</span></td><td>No visible text; accessible name is a raw technical key, identical to the English baseline.</td></tr>
+<tr class=""><td>4</td><td>Service status heading<br><span class="muted">text</span></td><td>Service Interrupted</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Service-status banner not displayed in the live state.</td></tr>
+<tr class=""><td>5</td><td>Service status message<br><span class="muted">text</span></td><td>We are aware that some users are experiencing issues for Resideo Service Professional. We appreciate your patience while we work towards a resolution.</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Service-status banner not displayed in the live state.</td></tr>
+<tr class=""><td>6</td><td>Check Status<br><span class="muted">link</span></td><td>Check Status</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Service-status banner not displayed in the live state.</td></tr>
+<tr class=""><td>7</td><td>Welcome heading text<br><span class="muted">heading</span></td><td>Welcome</td><td class="fr">Bienvenue</td><td><span class="badge ok">Translated</span></td><td>The account holder&#x27;s name that follows is not recorded.</td></tr>
+<tr class="r-bad"><td>8</td><td>Map region<br><span class="muted">region</span></td><td>(no visible text) accessible name: Map</td><td class="fr">Map</td><td><span class="badge bad">NOT translated</span></td><td>Accessible name of the map region left in English (French: &#x27;Carte&#x27;).</td></tr>
+<tr class="r-bad"><td>9</td><td>Map keyboard shortcuts help<br><span class="muted">button</span></td><td>Keyboard shortcuts</td><td class="fr">Keyboard shortcuts</td><td><span class="badge bad">NOT translated</span></td><td>Third-party Google Maps control left in English.</td></tr>
+<tr class="r-bad"><td>10</td><td>Map zoom in<br><span class="muted">button</span></td><td>Zoom in</td><td class="fr">Zoom in</td><td><span class="badge bad">NOT translated</span></td><td>Third-party Google Maps control left in English.</td></tr>
+<tr class="r-bad"><td>11</td><td>Map zoom out<br><span class="muted">button</span></td><td>Zoom out</td><td class="fr">Zoom out</td><td><span class="badge bad">NOT translated</span></td><td>Third-party Google Maps control left in English.</td></tr>
+<tr class="r-bad"><td>12</td><td>Open this area in Google Maps<br><span class="muted">link</span></td><td>Open this area in Google Maps (opens a new window)</td><td class="fr">Open this area in Google Maps (opens a new window)</td><td><span class="badge bad">NOT translated</span></td><td>Third-party Google Maps link left in English.</td></tr>
+<tr class=""><td>13</td><td>Google map image<br><span class="muted">image</span></td><td>(no visible text) accessible name: Google</td><td class="fr">Google</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Brand name (image alt text).</td></tr>
+<tr class="r-bad"><td>14</td><td>Map keyboard shortcuts help<br><span class="muted">button</span></td><td>Keyboard shortcuts</td><td class="fr">Keyboard shortcuts</td><td><span class="badge bad">NOT translated</span></td><td>Third-party Google Maps control left in English.</td></tr>
+<tr class="r-bad"><td>15</td><td>Map attribution<br><span class="muted">text</span></td><td>Map data ©2026 Google</td><td class="fr">Map data ©2026 Google</td><td><span class="badge bad">NOT translated</span></td><td>Third-party Google Maps attribution left in English.</td></tr>
+<tr class="r-bad"><td>16</td><td>Map terms<br><span class="muted">link</span></td><td>Terms</td><td class="fr">Terms</td><td><span class="badge bad">NOT translated</span></td><td>Third-party Google Maps link left in English (accessible name &#x27;Terms (opens in new tab)&#x27;).</td></tr>
+<tr class=""><td>17</td><td>Alert count<br><span class="muted">text</span></td><td>38 Alerts</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Alert summary not displayed in the live state.</td></tr>
+<tr class=""><td>18</td><td>Alert severity counts<br><span class="muted">text</span></td><td>29 Urgent, 2 Warning, 7 Notice</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Alert summary not displayed in the live state.</td></tr>
+<tr class=""><td>19</td><td>View Alerts<br><span class="muted">link</span></td><td>View Alerts</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Alert summary not displayed in the live state.</td></tr>
+<tr class=""><td>20</td><td>Filters<br><span class="muted">button</span></td><td>Filters</td><td class="fr">Filtres</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>21</td><td>Set Up Instructions<br><span class="muted">heading</span></td><td>Set Up Instructions</td><td class="fr">Guide de configuration</td><td><span class="badge ok">Translated</span></td><td>Rendered as &#x27;setup guide&#x27; – meaning preserved.</td></tr>
+<tr class=""><td>22</td><td>Setup section introduction<br><span class="muted">text</span></td><td>Simple instructions to help you and your team get started.</td><td class="fr">Des instructions simples pour vous aider, vous et votre équipe, à démarrer.</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>23</td><td>Purchase ProIQ by Credit Card<br><span class="muted">text</span></td><td>Purchase ProIQ by Credit Card</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Card not displayed in the live state.</td></tr>
+<tr class=""><td>24</td><td>Setup status<br><span class="muted">text</span></td><td>Setup Incomplete</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Card not displayed; the live card shows a different status label (see additional observed text).</td></tr>
+<tr class=""><td>25</td><td>Purchase services instructions<br><span class="muted">text</span></td><td>Browse and purchase services individually. A credit card is required at checkout.</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Card not displayed in the live state.</td></tr>
+<tr class=""><td>26</td><td>Explore Services<br><span class="muted">button</span></td><td>Explore Services</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Card not displayed in the live state.</td></tr>
+<tr class=""><td>27</td><td>Invite Employees<br><span class="muted">text</span></td><td>Invite Employees</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Card not displayed in the live state.</td></tr>
+<tr class=""><td>28</td><td>Employee invitation instructions<br><span class="muted">text</span></td><td>Add team members and give them access to the tools they need.</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Card not displayed in the live state.</td></tr>
+<tr class=""><td>29</td><td>Invite Team Members<br><span class="muted">button</span></td><td>Invite Team Members</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Card not displayed in the live state.</td></tr>
+<tr class=""><td>30</td><td>Add Customers<br><span class="muted">text</span></td><td>Add Customers</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Card not displayed in the live state.</td></tr>
+<tr class=""><td>31</td><td>Customer setup instructions<br><span class="muted">text</span></td><td>Easily add customers to start tracking your book of business.</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Card not displayed in the live state.</td></tr>
+<tr class=""><td>32</td><td>Start Adding Customers<br><span class="muted">button</span></td><td>Start Adding Customers</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Card not displayed in the live state.</td></tr>
+<tr class=""><td>33</td><td>Next setup card<br><span class="muted">button</span></td><td>Next</td><td class="fr">&mdash;</td><td><span class="badge unv">Unverified</span></td><td>Carousel control not displayed in the live state.</td></tr>
+<tr class="r-warn"><td>34</td><td>Pro Tools section<br><span class="muted">text</span></td><td>Pro Tools</td><td class="fr">Pro Tools</td><td><span class="badge warn">Needs human review</span></td><td>Identical to English; confirm whether this is an approved section/product name.</td></tr>
+<tr class=""><td>35</td><td>AlarmNet 360<br><span class="muted">link</span></td><td>AlarmNet 360</td><td class="fr">AlarmNet 360</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Product name.</td></tr>
+<tr class=""><td>36</td><td>AlarmNet 360 description<br><span class="muted">text</span></td><td>A cloud-based security platform designed for business management.</td><td class="fr">Une plateforme de sécurité basée sur le cloud conçue pour la gestion d’entreprise.</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>37</td><td>LifeWhere<br><span class="muted">link</span></td><td>LifeWhere</td><td class="fr">LifeWhere</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Product name.</td></tr>
+<tr class=""><td>38</td><td>LifeWhere description<br><span class="muted">text</span></td><td>Advanced remote monitoring that alerts you of issues with customer’s HVAC equipment.</td><td class="fr">Surveillance à distance avancée qui vous alerte en cas de problème avec les équipements CVC des clients.</td><td><span class="badge ok">Translated</span></td><td>&#x27;HVAC&#x27; correctly rendered as &#x27;CVC&#x27; (chauffage, ventilation, climatisation).</td></tr>
+<tr class=""><td>39</td><td>Marketing section<br><span class="muted">text</span></td><td>Marketing</td><td class="fr">Marketing</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Valid French cognate.</td></tr>
+<tr class=""><td>40</td><td>Products Catalog<br><span class="muted">link</span></td><td>Products Catalog</td><td class="fr">Catalogue de produits</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>41</td><td>Products Catalog description<br><span class="muted">text</span></td><td>Browse Resideo products specs, install guides and more.</td><td class="fr">Parcourez les spécifications des produits Resideo, les guides d’installation et bien plus encore.</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>42</td><td>Resideo section<br><span class="muted">text</span></td><td>Resideo</td><td class="fr">Resideo</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Brand name.</td></tr>
+<tr class=""><td>43</td><td>Pro PERKS<br><span class="muted">link</span></td><td>Pro PERKS</td><td class="fr">Pro PERKS</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Program name.</td></tr>
+<tr class=""><td>44</td><td>Pro PERKS description<br><span class="muted">text</span></td><td>Resideo benefits designed to help your business grow.</td><td class="fr">Avantages Resideo conçus pour aider votre entreprise à se développer.</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class="r-bad"><td>45</td><td>Enroll in Pro PERKS<br><span class="muted">link</span></td><td>Enroll in Pro PERKS</td><td class="fr">Appairez-vous à Pro PERKS</td><td><span class="badge bad">Wrong meaning</span></td><td>MEANING PROBLEM: &#x27;Appairez-vous&#x27; means &#x27;pair yourself&#x27; (device pairing). &#x27;Enroll in&#x27; should be e.g. &#x27;Inscrivez-vous à&#x27; / &#x27;Adhérez à&#x27;.</td></tr>
+<tr class="r-warn"><td>46</td><td>Resideo Academy<br><span class="muted">link</span></td><td>Resideo Academy</td><td class="fr">Académie Resideo</td><td><span class="badge warn">Needs human review</span></td><td>Program name appears translated (&#x27;Academy&#x27; -&gt; &#x27;Académie&#x27;); confirm whether the product name should stay &#x27;Resideo Academy&#x27;.</td></tr>
+<tr class=""><td>47</td><td>Resideo Academy description<br><span class="muted">text</span></td><td>Choose from available courses to build your skills with Resideo solutions.</td><td class="fr">Choisissez parmi les cours disponibles pour développer vos compétences avec les solutions Resideo.</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>48</td><td>Manage Invoices<br><span class="muted">link</span></td><td>Manage Invoices</td><td class="fr">Gérer les factures</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>49</td><td>Manage Invoices description<br><span class="muted">text</span></td><td>Manage security invoices and payments with HighRadius.</td><td class="fr">Gérez les factures et paiements de sécurité avec HighRadius.</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>50</td><td>HighRadius registration introduction<br><span class="muted">text</span></td><td>New to HighRadius?</td><td class="fr">Nouveau sur HighRadius ?</td><td><span class="badge ok">Translated</span></td><td>Correct French punctuation (space before &#x27;?&#x27;).</td></tr>
+<tr class=""><td>51</td><td>Register<br><span class="muted">link</span></td><td>Register</td><td class="fr">Inscrivez-vous</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>52</td><td>HighRadius registration instruction<br><span class="muted">text</span></td><td>with the same email used for this portal.</td><td class="fr">avec la même adresse e-mail que pour ce portail.</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>53</td><td>Resideo.com<br><span class="muted">link</span></td><td>Resideo.com</td><td class="fr">Resideo.com</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Brand / domain name.</td></tr>
+<tr class=""><td>54</td><td>HoneywellHome.com<br><span class="muted">link</span></td><td>HoneywellHome.com</td><td class="fr">HoneywellHome.com</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Brand / domain name.</td></tr>
+<tr class=""><td>55</td><td>Privacy Policy<br><span class="muted">link</span></td><td>Privacy Policy</td><td class="fr">Déclaration de confidentialité</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>56</td><td>Terms &amp; Conditions<br><span class="muted">link</span></td><td>Terms &amp; Conditions</td><td class="fr">Conditions générales</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>57</td><td>Order FAQ<br><span class="muted">link</span></td><td>Order FAQ</td><td class="fr">FAQ sur les commandes</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+<tr class=""><td>58</td><td>Copyright notice<br><span class="muted">text</span></td><td>© 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.</td><td class="fr">© 2026 Resideo Technologies, Inc. La marque Honeywell Home est utilisée sous licence de Honeywell International Inc.</td><td><span class="badge ok">Translated</span></td><td></td></tr>
+</tbody></table></div>
+<h3>Additional text observed on this screen (not in the approved baseline)</h3><div class="tbl"><table><thead><tr><th>French (actual)</th><th>English meaning</th><th>Result</th><th>Notes</th></tr></thead><tbody>
+<tr class=""><td class="fr">Certaines agences nécessitent une attention particulière</td><td>Branches Need Attention (English reference read from the live English UI earlier in this session; not in the approved baseline)</td><td><span class="badge ok">Translated</span></td><td>Setup card title in the live state.</td></tr>
+<tr class=""><td class="fr">Configuration incomplète</td><td>Setup Incomplete (live English reference; not in baseline)</td><td><span class="badge ok">Translated</span></td><td>Setup card status.</td></tr>
+<tr class=""><td class="fr">La configuration des services des agences n&#x27;est pas encore terminée.</td><td>Some branches have unfinished service configuration. (live English reference; not in baseline)</td><td><span class="badge ok">Translated</span></td><td>Setup card message.</td></tr>
+<tr class=""><td class="fr">Voir les agences</td><td>View Branches (live English reference; not in baseline)</td><td><span class="badge ok">Translated</span></td><td>Setup card action.</td></tr>
+<tr class=""><td class="fr">Nouveaux clients / Nombre total de clients / Nouveaux appareils / Nombre total d&#x27;appareils</td><td>New Customers / Total Customers / New Devices / Total Devices (live English reference; not in baseline)</td><td><span class="badge ok">Translated</span></td><td>Metric headings.</td></tr>
+<tr class=""><td class="fr">Période / 7 derniers jours / Dans les 7 derniers jours</td><td>Time Period / Last 7 Days / in Last 7 Days (live English reference; not in baseline)</td><td><span class="badge ok">Translated</span></td><td>Time-period selector and trend text.</td></tr>
+<tr class=""><td class="fr">Date d’installation / Client / Dispositifs / Installé par</td><td>Install Date / Customer / Devices / Installed by (live English reference; not in baseline)</td><td><span class="badge ok">Translated</span></td><td>Table column headers. &#x27;Dispositifs&#x27; for Devices differs from &#x27;appareils&#x27; used in the metric headings on the same screen.</td></tr>
+<tr class=""><td class="fr">Aucun résultat / Aucun nouvel appareil trouvé.</td><td>No Results / No new devices found. (live English reference; not in baseline)</td><td><span class="badge ok">Translated</span></td><td>Empty-state text.</td></tr>
+<tr class=""><td class="fr">Localisation de la société / Localisation de l&#x27;agence</td><td>Company location / Branch location</td><td><span class="badge ok">Translated</span></td><td>Map marker accessible names (not in baseline).</td></tr>
+<tr class="r-bad"><td class="fr">Customer location</td><td>Customer location</td><td><span class="badge bad">NOT translated</span></td><td>Map marker accessible name left in English, while the company and branch markers are French and the Customer page uses &#x27;Localisation du client&#x27;.</td></tr>
+</tbody></table></div>
+<h3>Unverified on this screen (18)</h3><ul>
+<li>Not displayed at the desktop viewport used for the run.: Mobile menu toggle</li>
+<li>Service-status banner not displayed in the live state.: Service status heading; Service status message; Check Status</li>
+<li>Alert summary not displayed in the live state.: Alert count; Alert severity counts; View Alerts</li>
+<li>Card not displayed in the live state.: Purchase ProIQ by Credit Card; Purchase services instructions; Explore Services; Invite Employees; Employee invitation instructions; Invite Team Members; Add Customers; Customer setup instructions; Start Adding Customers</li>
+<li>Card not displayed; the live card shows a different status label (see additional observed text).: Setup status</li>
+<li>Carousel control not displayed in the live state.: Next setup card</li>
+</ul>
+<h3>Evidence</h3><div class="thumbs">
+<figure><a href="../evidence/localitest-fr-dashboard-resources-20261208-2101.png"><img src="../evidence/localitest-fr-dashboard-resources-20261208-2101.png" alt="localitest-fr-dashboard-resources-20261208-2101.png"></a><figcaption>localitest-fr-dashboard-resources-20261208-2101.png</figcaption></figure>
+<figure><a href="../evidence/localitest-fr-dashboard-tools-label-20261208-2101.png"><img src="../evidence/localitest-fr-dashboard-tools-label-20261208-2101.png" alt="localitest-fr-dashboard-tools-label-20261208-2101.png"></a><figcaption>localitest-fr-dashboard-tools-label-20261208-2101.png</figcaption></figure>
+<figure><a href="../evidence/localitest-fr-dashboard-pro-perks-cta-20261208-2101.png"><img src="../evidence/localitest-fr-dashboard-pro-perks-cta-20261208-2101.png" alt="localitest-fr-dashboard-pro-perks-cta-20261208-2101.png"></a><figcaption>localitest-fr-dashboard-pro-perks-cta-20261208-2101.png</figcaption></figure>
+</div>
+</details>
+</section>
+<section><h2>Translation glossary (all distinct words and phrases validated)</h2><p class="muted">Every distinct English/French pair seen above, de-duplicated across screens, so the translated and untranslated vocabulary can be reviewed in one place.</p><div class="tbl"><table><thead><tr><th>English</th><th>French (actual)</th><th>Result</th><th>Screens</th></tr></thead><tbody>
+<tr class="r-bad"><td>(no visible text) accessible name: header-notifications-inactive</td><td class="fr">header-notifications-inactive</td><td><span class="badge bad">NOT translated</span></td><td>Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page, Customer Page, Dashboard</td></tr>
+<tr class="r-bad"><td>(no visible text) accessible name: Map</td><td class="fr">Map</td><td><span class="badge bad">NOT translated</span></td><td>Dashboard</td></tr>
+<tr class="r-bad"><td>Configuration Templates</td><td class="fr">Configuration Templates</td><td><span class="badge bad">NOT translated</span></td><td>Branches Incomplete Setup Page (outside baseline)</td></tr>
+<tr class="r-bad"><td>Customer Alerts</td><td class="fr">Customer Alerts</td><td><span class="badge bad">NOT translated</span></td><td>Manage Service</td></tr>
+<tr class="r-bad"><td>Customer location</td><td class="fr">Customer location</td><td><span class="badge bad">NOT translated</span></td><td>Dashboard (outside baseline)</td></tr>
+<tr class="r-bad"><td>Enroll in Pro PERKS</td><td class="fr">Appairez-vous à Pro PERKS</td><td><span class="badge bad">Wrong meaning</span></td><td>Dashboard</td></tr>
+<tr class="r-bad"><td>Home</td><td class="fr">Home</td><td><span class="badge bad">NOT translated</span></td><td>Customer Page</td></tr>
+<tr class="r-bad"><td>Homeowner App Branding</td><td class="fr">Homeowner App Branding</td><td><span class="badge bad">NOT translated</span></td><td>Manage Service</td></tr>
+<tr class="r-bad"><td>Keyboard shortcuts</td><td class="fr">Keyboard shortcuts</td><td><span class="badge bad">NOT translated</span></td><td>Customer Page, Dashboard (outside baseline)</td></tr>
+<tr class="r-bad"><td>Map camera controls</td><td class="fr">Map camera controls</td><td><span class="badge bad">NOT translated</span></td><td>Customer Page (outside baseline)</td></tr>
+<tr class="r-bad"><td>Map data ©2026 Google</td><td class="fr">Map data ©2026 Google</td><td><span class="badge bad">NOT translated</span></td><td>Dashboard</td></tr>
+<tr class="r-bad"><td>Open this area in Google Maps (opens a new window)</td><td class="fr">Open this area in Google Maps (opens a new window)</td><td><span class="badge bad">NOT translated</span></td><td>Customer Page, Dashboard (outside baseline)</td></tr>
+<tr class="r-bad"><td>Search</td><td class="fr">Search (Rechercher)</td><td><span class="badge bad">Mixed language</span></td><td>Company Page</td></tr>
+<tr class="r-bad"><td>Terms</td><td class="fr">Terms</td><td><span class="badge bad">NOT translated</span></td><td>Dashboard</td></tr>
+<tr class="r-bad"><td>Terms / Report a map error</td><td class="fr">Terms / Report a map error</td><td><span class="badge bad">NOT translated</span></td><td>Customer Page (outside baseline)</td></tr>
+<tr class="r-bad"><td>Toggle fullscreen view</td><td class="fr">Toggle fullscreen view</td><td><span class="badge bad">NOT translated</span></td><td>Customer Page (outside baseline)</td></tr>
+<tr class="r-bad"><td>Tools</td><td class="fr">Tools</td><td><span class="badge bad">NOT translated</span></td><td>Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page</td></tr>
+<tr class="r-bad"><td>Zoom in</td><td class="fr">Zoom in</td><td><span class="badge bad">NOT translated</span></td><td>Dashboard</td></tr>
+<tr class="r-bad"><td>Zoom out</td><td class="fr">Zoom out</td><td><span class="badge bad">NOT translated</span></td><td>Dashboard</td></tr>
+<tr class="r-warn"><td>Active</td><td class="fr">Active</td><td><span class="badge warn">Needs human review</span></td><td>Manage Service</td></tr>
+<tr class="r-warn"><td>Business Intelligence</td><td class="fr">Business Intelligence</td><td><span class="badge warn">Needs human review</span></td><td>Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page</td></tr>
+<tr class="r-warn"><td>Customize alerts, how service is applied and notifications.</td><td class="fr">Personnalisez les alertes, le mode de fonctionnement du service et les notifications.</td><td><span class="badge warn">Needs human review</span></td><td>Branches Complete Setup Page, Branches Incomplete Setup Page</td></tr>
+<tr class="r-warn"><td>Pro Tools</td><td class="fr">Pro Tools</td><td><span class="badge warn">Needs human review</span></td><td>Dashboard</td></tr>
+<tr class="r-warn"><td>Resideo Academy</td><td class="fr">Académie Resideo</td><td><span class="badge warn">Needs human review</span></td><td>Dashboard</td></tr>
+<tr class="r-warn"><td>Timeframe</td><td class="fr">Délai</td><td><span class="badge warn">Needs human review</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class="r-warn"><td>United States (expected &#x27;États-Unis&#x27;)</td><td class="fr">United States</td><td><span class="badge warn">Needs human review</span></td><td>Customer Page (outside baseline)</td></tr>
+<tr class=""><td>(no visible text) accessible name: Billing History</td><td class="fr">Historique de facturation</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>(no visible text) accessible name: Search by Branch Name</td><td class="fr">Recherche par nom d&#x27;agence</td><td><span class="badge ok">Translated</span></td><td>Company Page</td></tr>
+<tr class=""><td>(no visible text) accessible name: Service Information</td><td class="fr">Informations sur le service</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>- - % in Last 7 Days</td><td class="fr">- - % Dans les 7 derniers jours</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>A cloud-based security platform designed for business management.</td><td class="fr">Une plateforme de sécurité basée sur le cloud conçue pour la gestion d’entreprise.</td><td><span class="badge ok">Translated</span></td><td>Dashboard</td></tr>
+<tr class=""><td>Account lookup / Customer alerts / Device lookup</td><td class="fr">Recherche de compte / Alertes pour le client / Recherche d&#x27;appareils</td><td><span class="badge ok">Translated</span></td><td>Customer Page (outside baseline)</td></tr>
+<tr class=""><td>Active</td><td class="fr">Actif</td><td><span class="badge ok">Translated</span></td><td>Branches Complete Setup Page</td></tr>
+<tr class=""><td>Active Since</td><td class="fr">Actif depuis</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Add Branch</td><td class="fr">Ajouter une agence</td><td><span class="badge ok">Translated</span></td><td>Company Page</td></tr>
+<tr class=""><td>Add Device</td><td class="fr">Ajouter un appareil</td><td><span class="badge ok">Translated</span></td><td>Customer Page</td></tr>
+<tr class=""><td>Address</td><td class="fr">Adresse</td><td><span class="badge ok">Translated</span></td><td>Branches Complete Setup Page, Company Page (outside baseline)</td></tr>
+<tr class=""><td>Advanced remote monitoring that alerts you of issues with customer’s HVAC equipment.</td><td class="fr">Surveillance à distance avancée qui vous alerte en cas de problème avec les équipements CVC des clients.</td><td><span class="badge ok">Translated</span></td><td>Dashboard</td></tr>
+<tr class=""><td>Alerts</td><td class="fr">Alertes</td><td><span class="badge ok">Translated</span></td><td>Customer Page</td></tr>
+<tr class=""><td>All Branches</td><td class="fr">Toutes les agences</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>Associated Device</td><td class="fr">Périphérique associé</td><td><span class="badge ok">Translated</span></td><td>Customer Page</td></tr>
+<tr class=""><td>Audit Log</td><td class="fr">Journal d&#x27;audit</td><td><span class="badge ok">Translated</span></td><td>Company Page</td></tr>
+<tr class=""><td>Billed monthly</td><td class="fr">Facturation mensuelle</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Billing History</td><td class="fr">Historique de facturation</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Branches</td><td class="fr">Agences</td><td><span class="badge ok">Translated</span></td><td>Company Page</td></tr>
+<tr class=""><td>Branches Need Attention (English reference read from the live English UI earlier in this session; not in the approved baseline)</td><td class="fr">Certaines agences nécessitent une attention particulière</td><td><span class="badge ok">Translated</span></td><td>Dashboard (outside baseline)</td></tr>
+<tr class=""><td>Brand Profile</td><td class="fr">Profil de la marque</td><td><span class="badge ok">Translated</span></td><td>Branches Complete Setup Page, Branches Incomplete Setup Page</td></tr>
+<tr class=""><td>Browse Resideo products specs, install guides and more.</td><td class="fr">Parcourez les spécifications des produits Resideo, les guides d’installation et bien plus encore.</td><td><span class="badge ok">Translated</span></td><td>Dashboard</td></tr>
+<tr class=""><td>Cancel Service</td><td class="fr">Résilier le service</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Change Payment</td><td class="fr">Modifier le mode de paiement</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>CHANGE SERVICE</td><td class="fr">MODIFIER LE SERVICE</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Choose from available courses to build your skills with Resideo solutions.</td><td class="fr">Choisissez parmi les cours disponibles pour développer vos compétences avec les solutions Resideo.</td><td><span class="badge ok">Translated</span></td><td>Dashboard</td></tr>
+<tr class=""><td>Company Info</td><td class="fr">Informations sur la société</td><td><span class="badge ok">Translated</span></td><td>Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page</td></tr>
+<tr class=""><td>Company location / Branch location</td><td class="fr">Localisation de la société / Localisation de l&#x27;agence</td><td><span class="badge ok">Translated</span></td><td>Dashboard (outside baseline)</td></tr>
+<tr class=""><td>Cost</td><td class="fr">Coût</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Customer Access</td><td class="fr">Accès client</td><td><span class="badge ok">Translated</span></td><td>Customer Page</td></tr>
+<tr class=""><td>Customer Accounts</td><td class="fr">Comptes client</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page</td></tr>
+<tr class=""><td>Customer Alerts</td><td class="fr">Alertes client</td><td><span class="badge ok">Translated</span></td><td>Branches Complete Setup Page, Branches Incomplete Setup Page</td></tr>
+<tr class=""><td>Customer Consent</td><td class="fr">Consentement du client</td><td><span class="badge ok">Translated</span></td><td>Customer Page</td></tr>
+<tr class=""><td>Customer location</td><td class="fr">Localisation du client</td><td><span class="badge ok">Translated</span></td><td>Customer Page (outside baseline)</td></tr>
+<tr class=""><td>Customer Location Summary</td><td class="fr">Synthèse des emplacements clients</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>Customize how your brand appears to customers and set service preferences.</td><td class="fr">Personnalisez la façon dont votre marque apparaît auprès des clients et définissez vos préférences de service.</td><td><span class="badge ok">Translated</span></td><td>Branches Complete Setup Page, Branches Incomplete Setup Page</td></tr>
+<tr class=""><td>Dashboard</td><td class="fr">Tableau de bord</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page, Manage Service</td></tr>
+<tr class=""><td>Device Name</td><td class="fr">Nom de l&#x27;appareil</td><td><span class="badge ok">Translated</span></td><td>Customer Page</td></tr>
+<tr class=""><td>device registration breakdown</td><td class="fr">RÉPARTITION DES ENREGISTREMENTS D&#x27;APPAREILS</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>Device Type</td><td class="fr">Type de périphérique</td><td><span class="badge ok">Translated</span></td><td>Customer Page</td></tr>
+<tr class=""><td>Devices</td><td class="fr">Dispositifs</td><td><span class="badge ok">Translated</span></td><td>Customer Page</td></tr>
+<tr class=""><td>Edit</td><td class="fr">Modifier</td><td><span class="badge ok">Translated</span></td><td>Branches Complete Setup Page, Company Page (outside baseline)</td></tr>
+<tr class=""><td>Edit branch {name}</td><td class="fr">Modifier l&#x27;agence {nom}</td><td><span class="badge ok">Translated</span></td><td>Company Page (outside baseline)</td></tr>
+<tr class=""><td>Employee Installs</td><td class="fr">Installations des employés</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>Employees</td><td class="fr">Employés</td><td><span class="badge ok">Translated</span></td><td>Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page</td></tr>
+<tr class=""><td>Estimated Bill</td><td class="fr">Montant estimé de la facture</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Estimated Total:</td><td class="fr">Total estimé :</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Features</td><td class="fr">Caractéristiques</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Filters</td><td class="fr">Filtres</td><td><span class="badge ok">Translated</span></td><td>Dashboard</td></tr>
+<tr class=""><td>Go Back</td><td class="fr">Précédent</td><td><span class="badge ok">Translated</span></td><td>Customer Page</td></tr>
+<tr class=""><td>Home</td><td class="fr">Accueil</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page, Customer Page, Manage Service, Dashboard</td></tr>
+<tr class=""><td>Install Date / Customer / Devices / Installed by (live English reference; not in baseline)</td><td class="fr">Date d’installation / Client / Dispositifs / Installé par</td><td><span class="badge ok">Translated</span></td><td>Dashboard (outside baseline)</td></tr>
+<tr class=""><td>Integrations</td><td class="fr">Intégrations</td><td><span class="badge ok">Translated</span></td><td>Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page</td></tr>
+<tr class=""><td>Invoice #</td><td class="fr">N° de facture</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Last 7 Days</td><td class="fr">7 derniers jours</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>Locations Added</td><td class="fr">Emplacements ajoutés</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>Locations with Brand Profile Services</td><td class="fr">Emplacements disposant de services de Profil de marque</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>Locations with Customer Alerts Services</td><td class="fr">Emplacements avec services d’alertes clients</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>Locations with Registered Devices</td><td class="fr">Emplacements avec périphériques enregistrés</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>Locations with Unregistered Devices</td><td class="fr">Emplacements avec des périphériques non enregistrés</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>Manage Company</td><td class="fr">Gérer la société</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page</td></tr>
+<tr class=""><td>Manage Invoices</td><td class="fr">Gérer les factures</td><td><span class="badge ok">Translated</span></td><td>Dashboard</td></tr>
+<tr class=""><td>Manage Pro IQ™ Analyze</td><td class="fr">Gérer Pro IQ™ Analyze</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Manage security invoices and payments with HighRadius.</td><td class="fr">Gérez les factures et paiements de sécurité avec HighRadius.</td><td><span class="badge ok">Translated</span></td><td>Dashboard</td></tr>
+<tr class=""><td>Name</td><td class="fr">Nom</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>New Construction</td><td class="fr">Nouvelle construction</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>New Customers / Total Customers / New Devices / Total Devices (live English reference; not in baseline)</td><td class="fr">Nouveaux clients / Nombre total de clients / Nouveaux appareils / Nombre total d&#x27;appareils</td><td><span class="badge ok">Translated</span></td><td>Dashboard (outside baseline)</td></tr>
+<tr class=""><td>New to HighRadius?</td><td class="fr">Nouveau sur HighRadius ?</td><td><span class="badge ok">Translated</span></td><td>Dashboard</td></tr>
+<tr class=""><td>No Data Available</td><td class="fr">Pas de données disponibles</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>No device is associated with this location.</td><td class="fr">Aucun appareil n’est associé à cet emplacement.</td><td><span class="badge ok">Translated</span></td><td>Customer Page (outside baseline)</td></tr>
+<tr class=""><td>No Results / No new devices found. (live English reference; not in baseline)</td><td class="fr">Aucun résultat / Aucun nouvel appareil trouvé.</td><td><span class="badge ok">Translated</span></td><td>Dashboard (outside baseline)</td></tr>
+<tr class=""><td>No service is associated with this location.</td><td class="fr">Aucun service n’est associé à cet emplacement.</td><td><span class="badge ok">Translated</span></td><td>Customer Page (outside baseline)</td></tr>
+<tr class=""><td>Nov 25 – Dec 2, 2026</td><td class="fr">1 déc. – 8 déc. 2026</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>Order FAQ</td><td class="fr">FAQ sur les commandes</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page, Customer Page, Manage Service, Dashboard</td></tr>
+<tr class=""><td>Partners</td><td class="fr">Partenaires</td><td><span class="badge ok">Translated</span></td><td>Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page</td></tr>
+<tr class=""><td>Payment Method</td><td class="fr">Mode de paiement</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Privacy Policy</td><td class="fr">Déclaration de confidentialité</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page, Customer Page, Manage Service, Dashboard</td></tr>
+<tr class=""><td>Pro-IQ Customer Insights</td><td class="fr">Informations sur les clients Pro-IQ</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>Pro-IQ Customers</td><td class="fr">Clients Pro-IQ</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>Products Catalog</td><td class="fr">Catalogue de produits</td><td><span class="badge ok">Translated</span></td><td>Dashboard</td></tr>
+<tr class=""><td>Quantity</td><td class="fr">Quantité</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Register</td><td class="fr">Inscrivez-vous</td><td><span class="badge ok">Translated</span></td><td>Dashboard</td></tr>
+<tr class=""><td>Resideo benefits designed to help your business grow.</td><td class="fr">Avantages Resideo conçus pour aider votre entreprise à se développer.</td><td><span class="badge ok">Translated</span></td><td>Dashboard</td></tr>
+<tr class=""><td>Review your subscription plan status, payment information and billing history.</td><td class="fr">Consultez l&#x27;état de votre forfait d&#x27;abonnement, vos informations de paiement et l&#x27;historique de facturation.</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Service Features</td><td class="fr">Caractéristiques du service</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Service Information</td><td class="fr">Informations sur le service</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Service Name</td><td class="fr">Nom du service</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Service not applied</td><td class="fr">Service non appliqué</td><td><span class="badge ok">Translated</span></td><td>Customer Page (outside baseline)</td></tr>
+<tr class=""><td>Service Period</td><td class="fr">Période de service</td><td><span class="badge ok">Translated</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Service Setup Incomplete</td><td class="fr">Configuration du service incomplète</td><td><span class="badge ok">Translated</span></td><td>Company Page</td></tr>
+<tr class=""><td>Service Status</td><td class="fr">État du service</td><td><span class="badge ok">Translated</span></td><td>Customer Page</td></tr>
+<tr class=""><td>Service Summary</td><td class="fr">Récapitulatif de services</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>Service Type</td><td class="fr">Type de service</td><td><span class="badge ok">Translated</span></td><td>Customer Page</td></tr>
+<tr class=""><td>Set Up Instructions</td><td class="fr">Guide de configuration</td><td><span class="badge ok">Translated</span></td><td>Dashboard</td></tr>
+<tr class=""><td>Setup incomplete</td><td class="fr">Configuration incomplète</td><td><span class="badge ok">Translated</span></td><td>Branches Incomplete Setup Page (outside baseline)</td></tr>
+<tr class=""><td>Setup Incomplete (live English reference; not in baseline)</td><td class="fr">Configuration incomplète</td><td><span class="badge ok">Translated</span></td><td>Dashboard (outside baseline)</td></tr>
+<tr class=""><td>Simple instructions to help you and your team get started.</td><td class="fr">Des instructions simples pour vous aider, vous et votre équipe, à démarrer.</td><td><span class="badge ok">Translated</span></td><td>Dashboard</td></tr>
+<tr class=""><td>Some branches have unfinished service configuration. (live English reference; not in baseline)</td><td class="fr">La configuration des services des agences n&#x27;est pas encore terminée.</td><td><span class="badge ok">Translated</span></td><td>Dashboard (outside baseline)</td></tr>
+<tr class=""><td>Start Setup</td><td class="fr">Lancer la configuration</td><td><span class="badge ok">Translated</span></td><td>Branches Incomplete Setup Page</td></tr>
+<tr class=""><td>Status</td><td class="fr">État</td><td><span class="badge ok">Translated</span></td><td>Customer Page, Manage Service</td></tr>
+<tr class=""><td>Table</td><td class="fr">Tableau</td><td><span class="badge ok">Translated</span></td><td>Company Page</td></tr>
+<tr class=""><td>Telephone</td><td class="fr">Téléphone</td><td><span class="badge ok">Translated</span></td><td>Branches Complete Setup Page, Company Page (outside baseline)</td></tr>
+<tr class=""><td>Terms &amp; Conditions</td><td class="fr">Conditions générales</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page, Customer Page, Manage Service, Dashboard</td></tr>
+<tr class=""><td>Time Period</td><td class="fr">Période</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>Time Period / Last 7 Days / in Last 7 Days (live English reference; not in baseline)</td><td class="fr">Période / 7 derniers jours / Dans les 7 derniers jours</td><td><span class="badge ok">Translated</span></td><td>Dashboard (outside baseline)</td></tr>
+<tr class=""><td>To access this location&#x27;s data and be alerted to potential problems, apply the customer alerts service to a device.</td><td class="fr">Pour accéder aux données de cet emplacement et être alerté en cas de problèmes potentiels, appliquez le service d’alertes client sur un appareil.</td><td><span class="badge ok">Translated</span></td><td>Customer Page (outside baseline)</td></tr>
+<tr class=""><td>Training &amp; Support</td><td class="fr">Formation et assistance</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page</td></tr>
+<tr class=""><td>View</td><td class="fr">Afficher</td><td><span class="badge ok">Translated</span></td><td>Branches Complete Setup Page, Company Page</td></tr>
+<tr class=""><td>View Branches (live English reference; not in baseline)</td><td class="fr">Voir les agences</td><td><span class="badge ok">Translated</span></td><td>Dashboard (outside baseline)</td></tr>
+<tr class=""><td>View List</td><td class="fr">Voir la liste</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers</td></tr>
+<tr class=""><td>Welcome</td><td class="fr">Bienvenue</td><td><span class="badge ok">Translated</span></td><td>Dashboard</td></tr>
+<tr class=""><td>with the same email used for this portal.</td><td class="fr">avec la même adresse e-mail que pour ce portail.</td><td><span class="badge ok">Translated</span></td><td>Dashboard</td></tr>
+<tr class=""><td>© 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.</td><td class="fr">© 2026 Resideo Technologies, Inc. La marque Honeywell Home est utilisée sous licence de Honeywell International Inc.</td><td><span class="badge ok">Translated</span></td><td>Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page, Manage Service, Dashboard (outside baseline)</td></tr>
+<tr class=""><td>(no visible text) accessible name: Google</td><td class="fr">Google</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Dashboard</td></tr>
+<tr class=""><td>AlarmNet 360</td><td class="fr">AlarmNet 360</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Dashboard</td></tr>
+<tr class=""><td>Date</td><td class="fr">Date</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Manage Service</td></tr>
+<tr class=""><td>HoneywellHome.com</td><td class="fr">HoneywellHome.com</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page, Customer Page, Manage Service, Dashboard</td></tr>
+<tr class=""><td>LifeWhere</td><td class="fr">LifeWhere</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Dashboard</td></tr>
+<tr class=""><td>MAC ID</td><td class="fr">MAC ID</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Customer Page</td></tr>
+<tr class=""><td>Marketing</td><td class="fr">Marketing</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page, Dashboard</td></tr>
+<tr class=""><td>Options</td><td class="fr">Options</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Customer Page</td></tr>
+<tr class=""><td>Pro IQ™ Analyze</td><td class="fr">Pro IQ™ Analyze</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Manage Service</td></tr>
+<tr class=""><td>Pro PERKS</td><td class="fr">Pro PERKS</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Dashboard</td></tr>
+<tr class=""><td>Resideo</td><td class="fr">Resideo</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Dashboard</td></tr>
+<tr class=""><td>Resideo.com</td><td class="fr">Resideo.com</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page, Customer Page, Manage Service, Dashboard</td></tr>
+<tr class=""><td>Services</td><td class="fr">Services</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Company Page, Customer Page, Manage Service</td></tr>
+<tr class=""><td>Total</td><td class="fr">Total</td><td><span class="badge ok2">Same in French (valid)</span></td><td>Manage Service</td></tr>
+</tbody></table></div><p class="muted">153 distinct pairs.</p></section>
+<section><h2>Defect summary</h2>
+<table><thead><tr><th>Severity</th><th>Count</th></tr></thead><tbody>
+<tr><td class="sev sev-CRITICAL">CRITICAL</td><td>0</td></tr>
+<tr><td class="sev sev-HIGH">HIGH</td><td>0</td></tr>
+<tr><td class="sev sev-MEDIUM">MEDIUM</td><td>3</td></tr>
+<tr><td class="sev sev-LOW">LOW</td><td>9</td></tr>
+<tr><td class="sev sev-INFO">INFO</td><td>1</td></tr>
+</tbody></table>
+<table><thead><tr><th>Category</th><th>Findings</th></tr></thead><tbody>
+<tr><td>UNTRANSLATED_TEXT</td><td>F-01 (MEDIUM), F-04 (LOW), F-05 (LOW), F-06 (LOW), F-09 (LOW), F-10 (LOW), F-12 (LOW), F-13 (INFO)</td></tr>
+<tr><td>SEMANTIC_MISMATCH</td><td>F-02 (MEDIUM)</td></tr>
+<tr><td>TERMINOLOGY_INCONSISTENCY</td><td>F-03 (MEDIUM), F-11 (LOW)</td></tr>
+<tr><td>MIXED_LANGUAGE</td><td>F-07 (LOW), F-08 (LOW)</td></tr>
+</tbody></table>
+<div class="finding MEDIUM"><p><span class="sev sev-MEDIUM">F-01 &middot; MEDIUM &middot; UNTRANSLATED_TEXT</span></p>
+<p><b>Screens:</b> All 7 configured screens<br><b>Element:</b> Main navigation: Tools</p>
+<p><b>English source:</b> Tools<br><b>Actual (French UI):</b> Tools</p>
+<p>The primary navigation label stays in English on every screen while every other navigation item is French. A French label such as &#x27;Outils&#x27; is expected.</p>
+<p><b>Screenshot:</b> <a href="../evidence/localitest-fr-dashboard-tools-label-20261208-2101.png">localitest-fr-dashboard-tools-label-20261208-2101.png</a></p>
+</div>
+<div class="finding MEDIUM"><p><span class="sev sev-MEDIUM">F-02 &middot; MEDIUM &middot; SEMANTIC_MISMATCH</span></p>
+<p><b>Screens:</b> Dashboard<br><b>Element:</b> Enroll in Pro PERKS (link)</p>
+<p><b>English source:</b> Enroll in Pro PERKS<br><b>Actual (French UI):</b> Appairez-vous à Pro PERKS</p>
+<p>&#x27;Appairer&#x27; means to pair (devices, e.g. Bluetooth pairing), not to enrol or register. The call to action changes meaning. Expected wording such as &#x27;Inscrivez-vous à Pro PERKS&#x27; or &#x27;Adhérez à Pro PERKS&#x27;.</p>
+<p><b>Screenshot:</b> <a href="../evidence/localitest-fr-dashboard-pro-perks-cta-20261208-2101.png">localitest-fr-dashboard-pro-perks-cta-20261208-2101.png</a></p>
+</div>
+<div class="finding MEDIUM"><p><span class="sev sev-MEDIUM">F-03 &middot; MEDIUM &middot; TERMINOLOGY_INCONSISTENCY</span></p>
+<p><b>Screens:</b> Customer Page, Dashboard, Business Intelligence - ProIQ Customers<br><b>Element:</b> Term for &#x27;device(s)&#x27;</p>
+<p><b>English source:</b> Devices / Device Type / Associated Device / Registered Devices<br><b>Actual (French UI):</b> Dispositifs / appareil(s) / périphérique(s)</p>
+<p>Three different French words are used for the same concept, sometimes on the same screen (Customer Page: heading &#x27;Dispositifs&#x27;, button &#x27;Ajouter un appareil&#x27;, column &#x27;Type de périphérique&#x27;). &#x27;Périphérique&#x27; normally means a computer peripheral. Choose one term (for example &#x27;appareil&#x27;) for the whole product.</p>
+<p><b>Screenshot:</b> <a href="../evidence/localitest-fr-customer-page-devices-table-20261208-2057.png">localitest-fr-customer-page-devices-table-20261208-2057.png</a>, <a href="../evidence/localitest-fr-customer-page-services-table-20261208-2057.png">localitest-fr-customer-page-services-table-20261208-2057.png</a>, <a href="../evidence/localitest-fr-business-intelligence-proiq-customers-20261208-2052.png">localitest-fr-business-intelligence-proiq-customers-20261208-2052.png</a></p>
+</div>
+<div class="finding LOW"><p><span class="sev sev-LOW">F-04 &middot; LOW &middot; UNTRANSLATED_TEXT</span></p>
+<p><b>Screens:</b> Manage Service<br><b>Element:</b> Service Features: Homeowner App Branding</p>
+<p><b>English source:</b> Homeowner App Branding<br><b>Actual (French UI):</b> Homeowner App Branding</p>
+<p>Feature name in the Service Features table is left in English in an otherwise French table.</p>
+<p><b>Screenshot:</b> <a href="../evidence/localitest-fr-manage-service-homeowner-branding-20261208-2059.png">localitest-fr-manage-service-homeowner-branding-20261208-2059.png</a></p>
+</div>
+<div class="finding LOW"><p><span class="sev sev-LOW">F-05 &middot; LOW &middot; UNTRANSLATED_TEXT</span></p>
+<p><b>Screens:</b> Manage Service<br><b>Element:</b> Service Features: Customer Alerts</p>
+<p><b>English source:</b> Customer Alerts<br><b>Actual (French UI):</b> Customer Alerts</p>
+<p>Feature name is left in English although the same feature is French elsewhere (&#x27;Alertes client&#x27;, &#x27;alertes clients&#x27;).</p>
+<p><b>Screenshot:</b> <a href="../evidence/localitest-fr-manage-service-customer-alerts-20261208-2059.png">localitest-fr-manage-service-customer-alerts-20261208-2059.png</a></p>
+</div>
+<div class="finding LOW"><p><span class="sev sev-LOW">F-06 &middot; LOW &middot; UNTRANSLATED_TEXT</span></p>
+<p><b>Screens:</b> Customer Page<br><b>Element:</b> Customer location type label</p>
+<p><b>English source:</b> Home<br><b>Actual (French UI):</b> Home</p>
+<p>The location-type label in the customer header is shown in English (expected e.g. &#x27;Domicile&#x27;). It may be a stored value rather than a UI string; confirm.</p>
+<p class="muted">No screenshot: observed in the accessible name / DOM text or in a dynamic region.</p>
+</div>
+<div class="finding LOW"><p><span class="sev sev-LOW">F-07 &middot; LOW &middot; MIXED_LANGUAGE</span></p>
+<p><b>Screens:</b> Company Page<br><b>Element:</b> Branch search button (icon-only, accessible name)</p>
+<p><b>English source:</b> Search<br><b>Actual (French UI):</b> Search (Rechercher)</p>
+<p>The accessible name contains both the English word and the French translation in brackets. It should be only &#x27;Rechercher&#x27;.</p>
+<p class="muted">No screenshot: observed in the accessible name / DOM text or in a dynamic region.</p>
+</div>
+<div class="finding LOW"><p><span class="sev sev-LOW">F-08 &middot; LOW &middot; MIXED_LANGUAGE</span></p>
+<p><b>Screens:</b> Business Intelligence - ProIQ Customers<br><b>Element:</b> Chart legend icons (accessible names)</p>
+<p><b>English source:</b> Locations with Registered Devices legend icon / Locations with Unregistered Devices legend icon<br><b>Actual (French UI):</b> Emplacements avec périphériques enregistrés legend icon / Emplacements avec des périphériques non enregistrés legend icon</p>
+<p>The French label is followed by the English words &#x27;legend icon&#x27; in the accessible name.</p>
+<p><b>Screenshot:</b> <a href="../evidence/localitest-fr-business-intelligence-proiq-customers-20261208-2052.png">localitest-fr-business-intelligence-proiq-customers-20261208-2052.png</a></p>
+</div>
+<div class="finding LOW"><p><span class="sev sev-LOW">F-09 &middot; LOW &middot; UNTRANSLATED_TEXT</span></p>
+<p><b>Screens:</b> Dashboard, Customer Page<br><b>Element:</b> Embedded Google Maps controls and attribution</p>
+<p><b>English source:</b> Keyboard shortcuts; Zoom in; Zoom out; Terms; Report a map error; Map data ©2026 Google; Open this area in Google Maps (opens a new window); Toggle fullscreen view; Map camera controls<br><b>Actual (French UI):</b> Same English text</p>
+<p>Third-party map strings are shown in English although the application language is French. The map is probably loaded without the application&#x27;s language; confirm whether third-party strings are in scope.</p>
+<p class="muted">No screenshot: observed in the accessible name / DOM text or in a dynamic region.</p>
+</div>
+<div class="finding LOW"><p><span class="sev sev-LOW">F-10 &middot; LOW &middot; UNTRANSLATED_TEXT</span></p>
+<p><b>Screens:</b> Dashboard<br><b>Element:</b> Map region and customer marker accessible names</p>
+<p><b>English source:</b> Map; Customer location<br><b>Actual (French UI):</b> Map; Customer location</p>
+<p>Application-owned accessible names stay English, while the company and branch markers are French (&#x27;Localisation de la société&#x27;, &#x27;Localisation de l&#x27;agence&#x27;) and the Customer Page uses &#x27;Localisation du client&#x27;.</p>
+<p class="muted">No screenshot: observed in the accessible name / DOM text or in a dynamic region.</p>
+</div>
+<div class="finding LOW"><p><span class="sev sev-LOW">F-11 &middot; LOW &middot; TERMINOLOGY_INCONSISTENCY</span></p>
+<p><b>Screens:</b> Business Intelligence - ProIQ Customers, Branches Complete Setup Page, Branches Incomplete Setup Page, Customer Page, Manage Service<br><b>Element:</b> Terms &#x27;Brand Profile&#x27; and &#x27;Customer Alerts&#x27;</p>
+<p><b>English source:</b> Brand Profile; Customer Alerts<br><b>Actual (French UI):</b> Profil de marque / Profil de la marque; alertes clients / Alertes client / Alertes pour le client</p>
+<p>The same feature names are written in several different ways across screens (with and without the article, singular and plural). Agree on one form in the glossary.</p>
+<p class="muted">No screenshot: observed in the accessible name / DOM text or in a dynamic region.</p>
+</div>
+<div class="finding LOW"><p><span class="sev sev-LOW">F-12 &middot; LOW &middot; UNTRANSLATED_TEXT</span></p>
+<p><b>Screens:</b> Navigation submenu (seen on the branch pages)<br><b>Element:</b> Tools submenu entry: Configuration Templates</p>
+<p><b>English source:</b> Configuration Templates<br><b>Actual (French UI):</b> Configuration Templates</p>
+<p>Submenu entry outside the approved baseline, read from the navigation DOM (not visually confirmed on screen), is left in English while its siblings (&#x27;Audiences&#x27;, &#x27;Campagnes&#x27;) are French.</p>
+<p class="muted">No screenshot: observed in the accessible name / DOM text or in a dynamic region.</p>
+</div>
+<div class="finding INFO"><p><span class="sev sev-INFO">F-13 &middot; INFO &middot; UNTRANSLATED_TEXT</span></p>
+<p><b>Screens:</b> All 7 configured screens<br><b>Element:</b> Notifications button (icon only, accessible name)</p>
+<p><b>English source:</b> header-notifications-inactive<br><b>Actual (French UI):</b> header-notifications-inactive</p>
+<p>The accessible name is a raw technical key in both languages (already noted in the English baseline). Screen-reader users hear the key instead of a localized phrase such as &#x27;Notifications&#x27;.</p>
+<p class="muted">No screenshot: observed in the accessible name / DOM text or in a dynamic region.</p>
+</div>
+</section>
+<section><h2>Human-review items</h2><p class="muted">Uncertain comparisons. They are not reported as confirmed defects.</p><div class="tbl"><table><thead><tr><th>Screen</th><th>English</th><th>French</th><th>Why review</th></tr></thead><tbody>
+<tr><td>Business Intelligence - ProIQ Customers</td><td>Business Intelligence</td><td class="fr">Business Intelligence</td><td>Identical to English; confirm whether the English term is an approved product term (alternative: Informatique décisionnelle).</td></tr>
+<tr><td>Business Intelligence - ProIQ Customers</td><td>Business Intelligence</td><td class="fr">Business Intelligence</td><td>Identical to English; confirm approved term.</td></tr>
+<tr><td>Business Intelligence - ProIQ Customers</td><td>Timeframe</td><td class="fr">Délai</td><td>&#x27;Délai&#x27; normally means deadline / lead time; &#x27;Période&#x27; would express &#x27;timeframe&#x27; more precisely.</td></tr>
+<tr><td>Branches Complete Setup Page</td><td>Business Intelligence</td><td class="fr">Business Intelligence</td><td>Identical to English; confirm whether the English term is an approved product term.</td></tr>
+<tr><td>Branches Complete Setup Page</td><td>Customize alerts, how service is applied and notifications.</td><td class="fr">Personnalisez les alertes, le mode de fonctionnement du service et les notifications.</td><td>&#x27;how service is applied&#x27; became &#x27;le mode de fonctionnement du service&#x27; (how the service works); the nuance of applying the service may be lost.</td></tr>
+<tr><td>Branches Incomplete Setup Page</td><td>Business Intelligence</td><td class="fr">Business Intelligence</td><td>Identical to English; confirm whether the English term is an approved product term.</td></tr>
+<tr><td>Branches Incomplete Setup Page</td><td>Customize alerts, how service is applied and notifications.</td><td class="fr">Personnalisez les alertes, le mode de fonctionnement du service et les notifications.</td><td>&#x27;how service is applied&#x27; became &#x27;le mode de fonctionnement du service&#x27; (how the service works); the nuance of applying the service may be lost.</td></tr>
+<tr><td>Company Page</td><td>Business Intelligence</td><td class="fr">Business Intelligence</td><td>Identical to English; confirm whether the English term is an approved product term.</td></tr>
+<tr><td>Customer Page (outside baseline)</td><td>United States (expected &#x27;États-Unis&#x27;)</td><td class="fr">United States</td><td>Country shown for the customer location; may be stored data rather than a UI string.</td></tr>
+<tr><td>Manage Service</td><td>Active</td><td class="fr">Active</td><td>Identical to the English word. &#x27;Active&#x27; is valid feminine French, but the branch screens use &#x27;Actif&#x27; for the same status; confirm intended wording.</td></tr>
+<tr><td>Dashboard</td><td>Pro Tools</td><td class="fr">Pro Tools</td><td>Identical to English; confirm whether this is an approved section/product name.</td></tr>
+<tr><td>Dashboard</td><td>Resideo Academy</td><td class="fr">Académie Resideo</td><td>Program name appears translated (&#x27;Academy&#x27; -&gt; &#x27;Académie&#x27;); confirm whether the product name should stay &#x27;Resideo Academy&#x27;.</td></tr>
+</tbody></table></div></section>
+<section><h2>Final assessment</h2><ul>
+<li><b>Confirmed defects:</b> 12 (3 MEDIUM, 9 LOW). Critical: 0. High: 0.</li>
+<li><b>Accessibility note (INFO):</b> 1.</li>
+<li><b>Human-review items:</b> 11 element comparisons (see list above).</li>
+<li><b>Screens not tested:</b> 0.</li>
+<li><b>Coverage limitations:</b> 31 baseline elements are unverified because the account state differs from the baseline (Customer Page and Dashboard), controls were not displayed, or no text existed. Dynamic values (5) were not compared. The Customer Page and Dashboard cannot be called fully validated until they are re-run in an account state that matches the baseline.</li>
+<li><b>Recommended actions:</b> translate &lsquo;Tools&rsquo;, &lsquo;Homeowner App Branding&rsquo;, &lsquo;Customer Alerts&rsquo; and the other English strings listed; fix &lsquo;Appairez-vous&rsquo; (Enroll in Pro PERKS); agree one French term for &lsquo;device&rsquo; and for &lsquo;Brand Profile&rsquo; / &lsquo;Customer Alerts&rsquo;; clean the mixed-language accessible names; then re-run with matching account data.</li>
+</ul><p>Overall execution status: <span class="status FAILED">FAILED</span> &mdash; confirmed localization defects were found. No overall pass is claimed while important comparisons remain unverified.</p></section>
+</main></body></html>

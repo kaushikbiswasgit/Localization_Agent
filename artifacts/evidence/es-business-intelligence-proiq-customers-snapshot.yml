@@ -1,0 +1,111 @@
+- generic [ref=f4e3] [box=0,0,1360,1247]:
+  - banner [ref=f4e5] [box=0,0,1360,64]:
+    - generic [ref=f4e7] [box=0,0,1360,64]:
+      - link "Casa" [ref=f4e371] [cursor=pointer] [box=30,10,321,45]:
+        - /url: /
+      - generic [ref=f4e14] [box=1240,16,90,32]:
+        - button "header-notifications-inactive" [ref=f4e16] [cursor=pointer] [box=1245,16,32,32]
+        - button "KB" [ref=f4e20] [cursor=pointer] [box=1298,16,32,32]
+  - generic [ref=f4e399] [box=0,64,1360,1108]:
+    - navigation "Navegación principal" [ref=f4e402] [box=0,64,280,334]:
+      - list [ref=f4e403] [box=0,79,280,304]:
+        - listitem [ref=f4e404] [box=0,79,280,38]:
+          - link "Panel de información" [ref=f4e405] [cursor=pointer] [box=0,79,280,38]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f4e406] [box=0,117,280,38]:
+          - link "Cuentas de clientes" [ref=f4e407] [cursor=pointer] [box=0,117,280,38]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f4e409] [box=0,155,280,38]:
+          - link "Gestionar empresa" [ref=f4e410] [cursor=pointer] [box=0,155,280,38]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f4e412] [box=0,193,280,38]:
+          - link "Márketing" [ref=f4e413] [cursor=pointer] [box=0,193,280,38]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f4e415] [box=0,231,280,38]:
+          - link "Tools" [ref=f4e416] [cursor=pointer] [box=0,231,280,38]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f4e418] [box=0,269,280,38]:
+          - link "Servicios" [ref=f4e419] [cursor=pointer] [box=0,269,280,38]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f4e420] [box=0,307,280,38]:
+          - link "Inteligencia empresarial" [active] [ref=f4e421] [cursor=pointer] [box=0,307,280,38]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f4e422] [box=0,345,280,38]:
+          - link "Formación y soporte técnico" [ref=f4e423] [cursor=pointer] [box=0,345,280,38]:
+            - /url: /mybusiness/training
+    - generic [ref=f4e424] [box=280,64,1080,1108]:
+      - generic [ref=f4e603] [box=280,64,1080,112]:
+        - generic [ref=f4e604] [box=312,64,1016,66]:
+          - heading "Inteligencia empresarial" [level=1] [ref=f4e606] [box=312,84,334,36]
+          - generic [ref=f4e610] [box=1088,75,240,45]:
+            - log [ref=f4e612] [box=1088,75,1,1]
+            - generic [ref=f4e615] [box=1094,83,193,28]:
+              - button "Borrar Todas las ramas" [ref=f4e616] [box=1102,85,130,24]:
+                - generic [ref=f4e617] [box=1108,89,118,16]
+              - combobox [ref=f4e622] [box=1132,97,0,0]
+        - generic [ref=f4e628] [box=312,130,481,38]:
+          - button "Clientes Pro-IQ" [ref=f4e629] [cursor=pointer] [box=316,134,120,30]
+          - button "Nueva construcción" [ref=f4e630] [cursor=pointer] [box=438,134,149,30]
+          - button "Instalaciones de empleados" [ref=f4e631] [cursor=pointer] [box=589,134,200,30]
+      - main [ref=f4e632] [box=312,192,1016,980]:
+        - generic [ref=f4e636] [box=312,192,1016,980]:
+          - generic [ref=f4e637] [box=312,192,1016,75]:
+            - heading "Información del cliente de Pro-IQ" [level=2] [ref=f4e638] [box=312,213,383,32]
+            - generic [ref=f4e639] [box=1219,211,109,36]:
+              - generic [ref=f4e640] [box=1219,211,109,18]: Plazo
+              - generic [ref=f4e641] [box=1219,229,109,18]: 26 nov – 3 dic 2026
+          - generic [ref=f4e642] [box=312,267,1016,101]:
+            - heading "Resumen del servicio" [level=3] [ref=f4e644] [box=312,325,205,18]
+            - generic [ref=f4e645] [box=1153,267,175,91]:
+              - paragraph [ref=f4e646] [box=1153,267,175,47]: Período de tiempo
+              - generic [ref=f4e648] [box=1153,314,175,44]:
+                - log [ref=f4e650] [box=1153,314,1,1]
+                - generic [ref=f4e652] [cursor=pointer] [box=1154,325,137,22]
+          - generic [ref=f4e662] [box=312,384,1016,160]:
+            - generic [ref=f4e664] [box=312,384,500,160]:
+              - generic [ref=f4e665] [box=328,400,468,35]: "0"
+              - heading "Ubicaciones con servicios de perfil de marca" [level=4] [ref=f4e666] [box=328,444,468,18]
+              - generic [ref=f4e667] [box=328,472,468,19]: "- - % En los últimos 7 días"
+              - img [ref=f4e670] [cursor=pointer] [box=328,501,24,24]
+            - generic [ref=f4e674] [box=828,384,500,160]:
+              - generic [ref=f4e675] [box=844,400,468,35]: "0"
+              - heading "Ubicaciones con servicios de alertas al cliente" [level=4] [ref=f4e676] [box=844,444,468,18]
+              - generic [ref=f4e677] [box=844,472,468,19]: "- - % En los últimos 7 días"
+              - img [ref=f4e680] [cursor=pointer] [box=844,501,24,24]
+          - heading "Resumen de ubicación del cliente" [level=3] [ref=f4e683] [box=312,581,1016,18]
+          - generic [ref=f4e685] [box=312,630,1016,526]:
+            - generic [ref=f4e687] [box=312,630,500,350]:
+              - heading "desglose de registro de dispositivo" [level=4] [ref=f4e688] [box=328,646,468,18]
+              - generic [ref=f4e689] [box=328,664,468,300]:
+                - paragraph [ref=f4e690] [box=470,784,185,18]: No hay datos disponibles
+                - generic [ref=f4e691] [box=412,664,300,300]
+            - generic [ref=f4e704] [box=828,630,500,167]:
+              - generic [ref=f4e705] [box=844,646,468,35]: "0"
+              - heading "Ubicaciones con dispositivos no registrados" [level=4] [ref=f4e706] [box=844,686,468,18]
+              - generic [ref=f4e707] [box=844,709,468,19]: "- - % En los últimos 7 días"
+              - generic [ref=f4e708] [box=844,733,468,48]:
+                - img [ref=f4e710] [cursor=pointer] [box=844,754,24,24]
+                - button "Ver lista" [ref=f4e714] [cursor=pointer] [box=1184,733,128,48]
+            - generic [ref=f4e716] [box=828,813,500,167]:
+              - generic [ref=f4e717] [box=844,829,468,35]: "0"
+              - heading "Ubicaciones con dispositivos registrados" [level=4] [ref=f4e718] [box=844,876,468,18]
+              - generic [ref=f4e719] [box=844,906,468,19]: "- - % En los últimos 7 días"
+              - img [ref=f4e722] [cursor=pointer] [box=844,937,24,24]
+            - generic [ref=f4e726] [box=312,996,500,160]:
+              - generic [ref=f4e727] [box=328,1012,468,35]: "0"
+              - heading "Ubicaciones agregadas" [level=4] [ref=f4e728] [box=328,1056,468,18]
+              - generic [ref=f4e729] [box=328,1084,468,19]: "- - % En los últimos 7 días"
+              - img [ref=f4e732] [cursor=pointer] [box=328,1113,24,24]
+  - contentinfo [ref=f4e230] [box=0,1172,1360,75]:
+    - paragraph [ref=f4e231] [box=299,1188,763,19]:
+      - link "Resideo.com|" [ref=f4e232] [cursor=pointer] [box=315,1189,91,18]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e233] [cursor=pointer] [box=405,1189,137,18]:
+        - /url: https://honeywellhome.com
+      - link "Política de privacidad|" [ref=f4e396] [cursor=pointer] [box=542,1189,138,18]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Términos y condiciones|" [ref=f4e397] [cursor=pointer] [box=680,1189,150,18]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Preguntas frecuentes sobre pedidos" [ref=f4e398] [cursor=pointer] [box=830,1189,216,18]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e237] [box=380,1219,601,18]: © 2026 Resideo Technologies, Inc. La marca comercial Honeywell Home se utiliza bajo licencia de Honeywell International Inc.

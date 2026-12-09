@@ -1,0 +1,22 @@
+- generic [ref=f6e3]:
+  - banner [ref=f6e5]:
+    - generic [ref=f6e7]:
+      - button "Mobile Menu Toggle" [ref=f6e8] [cursor=pointer]
+      - link "Home" [ref=f6e10] [cursor=pointer]:
+        - /url: /
+      - button "header-notifications-inactive" [ref=f6e17] [cursor=pointer]
+  - main [ref=f6e266]:
+    - status "Loading page content" [ref=f6e267]
+  - contentinfo [ref=f6e193]:
+    - paragraph [ref=f6e194]:
+      - link "Resideo.com|" [ref=f6e195] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f6e196] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f6e197] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f6e198] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f6e199] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f6e200]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Resideo Connect localization test — es — 2026-12-02</title>
+<style>
+body{font-family:Segoe UI,Arial,sans-serif;color:#202124;margin:32px;line-height:1.45}
+h1,h2{color:#17365d} table{border-collapse:collapse;width:100%;margin:12px 0 24px}
+th,td{border:1px solid #c9d2dc;padding:8px;vertical-align:top;text-align:left}
+th{background:#eaf0f6}.status{font-weight:700;color:#9c1c1c}
+.finding{background:#fff1f0;border-left:4px solid #c62828;padding:10px;margin:12px 0}
+.note{background:#f5f7fa;padding:10px}.small{font-size:.9em;color:#52606d}
+</style>
+</head>
+<body>
+<h1>Localization validation report</h1>
+<p class="status">Overall status: FAILED</p>
+<p>Execution completed against the existing authenticated browser session. The configured Spanish locale was selected and saved; no credentials were requested or recorded.</p>
+
+<h2>Execution summary</h2>
+<table>
+<tr><th>Application</th><td>Resideo Connect</td></tr>
+<tr><th>URL</th><td>https://pro.stage.resideo.com/</td></tr>
+<tr><th>Target locale</th><td>es — Spanish — Español (LTR)</td></tr>
+<tr><th>Source language</th><td>en — English</td></tr>
+<tr><th>Execution time</th><td>2026-12-02 13:44 (+05:30)</td></tr>
+<tr><th>Configured scope</th><td>Dashboard; Manage Service</td></tr>
+<tr><th>Baseline</th><td>artifacts/baseline/ (english-baseline-dashboard.json and english-baseline-manageservice.json)</td></tr>
+<tr><th>Baseline status</th><td>APPROVED; application, URL, source language and both configured screens matched</td></tr>
+</table>
+
+<h2>Coverage</h2>
+<table>
+<tr><th>Metric</th><th>Result</th></tr>
+<tr><td>Total configured screens</td><td>2</td></tr>
+<tr><td>Screens tested</td><td>2 — Dashboard; Manage Service</td></tr>
+<tr><td>Screens not tested</td><td>None</td></tr>
+<tr><td>Baseline elements captured/inspected</td><td>77 (Dashboard 39 visible; Manage Service 38 visible)</td></tr>
+<tr><td>Reliable matches</td><td>77</td></tr>
+<tr><td>Elements validated</td><td>58</td></tr>
+<tr><td>Unverified comparisons</td><td>19 Dashboard elements whose baseline content was not present in the current account view (service-status/setup/alert content)</td></tr>
+</table>
+<p class="note">The Dashboard baseline contains account-dependent status, alert and setup sections that were not rendered in this run. They were not treated as passing comparisons.</p>
+
+<h2>Results by screen</h2>
+<h3>Dashboard</h3>
+<p>Navigation and visible dashboard content were inspected in Spanish. 39 baseline elements had reliable matches and were inspected for language, meaning, formatting and visual issues. 19 baseline elements were unverified because the current account view did not render them. The visible page showed no confirmed clipping, overlap, or RTL issue.</p>
+<p>Evidence: <a href="../evidence/localitest-es-dashboard-20261202-1344.png">localitest-es-dashboard-20261202-1344.png</a></p>
+
+<h3>Manage Service</h3>
+<p>Navigation followed the configured steps: Services, then Manage Service. 38 baseline elements were matched and inspected. The page was rendered in Spanish. Dynamic account-specific dates, amounts, payment and invoice values were observed but were excluded from translation-baseline comparison as specified by the approved baseline limitations.</p>
+<p>Evidence: <a href="../evidence/localitest-es-manage-service-20261202-1344.png">localitest-es-manage-service-20261202-1344.png</a></p>
+
+<h2>Confirmed findings</h2>
+<div class="finding">
+<strong>UNTRANSLATED_TEXT — HIGH</strong><br>
+<strong>Screen:</strong> Manage Service<br>
+<strong>Element:</strong> Active status (service information table)<br>
+<strong>English source:</strong> Active<br>
+<strong>Actual text:</strong> Active<br>
+<strong>Explanation:</strong> The configured target language is Spanish, but the service-status value remains English while adjacent labels and content are Spanish. This is a confirmed untranslated/mixed-language UI value.
+</div>
+<p><strong>Defect summary:</strong> 1 confirmed defect (UNTRANSLATED_TEXT, HIGH). Critical findings: 0. High-severity findings: 1.</p>
+
+<h2>Unverified and human-review items</h2>
+<ul>
+<li>19 Dashboard baseline elements could not be compared because service-status, alert-count and setup-card content was absent from the current account view. These comparisons are UNVERIFIED, not passes.</li>
+<li>No additional semantic mismatch was reported where the available Spanish wording preserved the English intent. No ambiguous semantic comparison requiring a separate NEEDS_HUMAN_REVIEW finding was identified.</li>
+</ul>
+
+<h2>Final assessment</h2>
+<p>The run executed successfully through authentication reuse, locale setup, navigation and inspection of both configured screens, but the result is FAILED because the Manage Service “Active” status is untranslated. Coverage is partial at the element level because 19 Dashboard baseline elements were not rendered for this account. Recommended actions: translate the service status value, then rerun the affected screen and obtain a Dashboard account state that renders the missing baseline sections before claiming complete coverage.</p>
+<p class="small">This report was generated for this rerun and does not overwrite the approved English baseline.</p>
+</body>
+</html>

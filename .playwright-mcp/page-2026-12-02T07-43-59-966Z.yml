@@ -1,0 +1,42 @@
+- generic [ref=f1e20]:
+  - banner [ref=f1e22]:
+    - generic [ref=f1e24]:
+      - button "Alternar menú móvil" [ref=f1e352] [cursor=pointer]
+      - link "Casa" [ref=f1e353] [cursor=pointer]:
+        - /url: /
+      - button "header-notifications-inactive" [ref=f1e34] [cursor=pointer]
+  - generic [ref=f1e599]:
+    - heading "Servicios" [level=1] [ref=f1e600]
+    - generic [ref=f1e601]:
+      - heading "Servicios activos" [level=2] [ref=f1e602]
+      - generic [ref=f1e604]:
+        - generic [ref=f1e605]:
+          - heading "Pro IQ™ Analyze" [level=2] [ref=f1e606]
+          - generic [ref=f1e607]:
+            - generic [ref=f1e608]: Se requiere una acción
+            - button "Opciones" [ref=f1e610] [cursor=pointer]
+        - generic [ref=f1e613]:
+          - generic [ref=f1e614]: Facturación mensual
+          - link "Gestionar servicio" [ref=f1e615] [cursor=pointer]:
+            - /url: /billing/manage-plan/51304464538
+    - heading "Servicios disponibles" [level=2] [ref=f1e616]
+    - generic [ref=f1e619]:
+      - heading "Pro-IQ™ Predict" [level=2] [ref=f1e626]
+      - generic [ref=f1e627]: Pro-IQ™ Predict is our most advanced plan and part of the Resideo Pro-IQ™ connected suite of services. It delivers predictive diagnostics and real-tim...
+      - button "más..." [ref=f1e628] [cursor=pointer]
+      - generic [ref=f1e629]:
+        - button "Ver servicio" [ref=f1e630] [cursor=pointer]
+        - button "Cambiar servicio" [ref=f1e631] [cursor=pointer]
+  - contentinfo [ref=f1e210]:
+    - paragraph [ref=f1e211]:
+      - link "Resideo.com|" [ref=f1e212] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f1e213] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Política de privacidad|" [ref=f1e367] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Términos y condiciones|" [ref=f1e368] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Preguntas frecuentes sobre pedidos" [ref=f1e369] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f1e217]: © 2026 Resideo Technologies, Inc. La marca comercial Honeywell Home se utiliza bajo licencia de Honeywell International Inc.

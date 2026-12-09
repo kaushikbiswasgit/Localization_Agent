@@ -22,7 +22,7 @@ You must never use translated content as the source baseline.
 
 Before execution, read:
 
-1. `config/application.json`
+1. `config/applications.json`
 2. `config/locales.json`
 3. `config/rules.json`
 
@@ -42,7 +42,7 @@ If the source language is not English or required configuration is missing, stop
 
 Save the generated baseline to:
 
-`artifacts/baseline/english-baseline.json`
+`artifacts/baseline/english-baseline-businessintelligenceproiqcustomers.json`
 
 The baseline must follow this JSON structure:
 
@@ -52,7 +52,7 @@ The baseline must follow this JSON structure:
     "applicationUrl": "https://pro.stage.resideo.com/",
     "sourceLanguage": "en",
     "sourceLanguageName": "English",
-    "testingScope": ["Dashboard"],
+    "testingScope": ["Business Intelligence - ProIQ Customers"],
     "baselineStatus": "PENDING_REVIEW",
     "applicationVersion": null,
     "generatedAt": null,
@@ -60,8 +60,8 @@ The baseline must follow this JSON structure:
   },
   "screens": [
     {
-      "screenId": "dashboard",
-      "screenName": "Dashboard",
+      "screenId": "businessintelligence-proiqcustomers",
+      "screenName": "Business Intelligence - ProIQ Customers",
       "elements": [
         {
           "elementId": null,
@@ -74,7 +74,7 @@ The baseline must follow this JSON structure:
           "screenshotReference": null
         }
       ]
-    }
+    } 
   ]
 }
 
@@ -106,15 +106,13 @@ A normal execution must not replace an approved baseline.
 
 Open the configured application URL using Playwright MCP.
 
-If authentication is required:
+At the beginning of every run, ask the user for their username and password. Ask freshly every time and do not cache credentials.
 
-- Follow the approved authentication workflow.
-- Allow the user to enter credentials manually when necessary.
-- Ask the user to complete MFA or other authentication steps.
-- Never store credentials in files, screenshots, baseline data or logs.
-- Never bypass authentication or access restrictions.
+Use the credentials only if the application prompts for authentication. If the application is already logged in, skip authentication and continue with the validation workflow.
 
-If authentication cannot be completed, stop and report the execution as blocked.
+When authentication is required, enter the supplied credentials and click **Continue without passkey**.
+
+Do not store credentials in any project file, configuration, report or evidence artifact.
 
 ## 6. Source Language Verification
 
@@ -133,7 +131,7 @@ Verify the language before capturing every configured screen.
 
 ## 7. Testing Scope
 
-Explore only the screens configured in `config/application.json`.
+Explore only the screens configured in `config/applications.json`. and follow the steps mentioned in `config/screens.json`.
 
 For each screen:
 

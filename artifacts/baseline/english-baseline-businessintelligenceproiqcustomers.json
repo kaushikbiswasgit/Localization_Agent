@@ -1,0 +1,527 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": [
+      "Business Intelligence - ProIQ Customers"
+    ],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-02T11:04:29.188Z",
+    "approvedAt": "2026-12-02T11:04:29.188Z",
+    "validation": {
+      "sourceLanguageVerified": true,
+      "screenCoverage": "complete",
+      "duplicateReview": "completed",
+      "screenshotRequired": true,
+      "screenshotEvidenceCollected": true
+    },
+    "limitations": [
+      "The configured Business Intelligence page was inspected with the default Pro-IQ Customers view displayed.",
+      "Displayed dashboard counts and the displayed timeframe are dynamic values captured as rendered; no personal, financial or payment data was present.",
+      "The application version or build identifier was not exposed in the inspected UI.",
+      "The screenshot covers the Business Intelligence content area and excludes global navigation and footer."
+    ]
+  },
+  "screens": [
+    {
+      "screenId": "businessintelligence-proiqcustomers",
+      "screenName": "Business Intelligence - ProIQ Customers",
+      "screenUrl": "https://pro.stage.resideo.com/mybusiness/business-intelligence",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Home",
+          "elementType": "link",
+          "sourceText": "Home",
+          "accessibleName": "Home",
+          "placeholder": null,
+          "context": "Global header navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Notifications",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "header-notifications-inactive",
+          "placeholder": null,
+          "context": "Global header notification control; no visible text label.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Dashboard",
+          "elementType": "link",
+          "sourceText": "Dashboard",
+          "accessibleName": "Dashboard",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Accounts",
+          "elementType": "link",
+          "sourceText": "Customer Accounts",
+          "accessibleName": "Customer Accounts",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Manage Company",
+          "elementType": "link",
+          "sourceText": "Manage Company",
+          "accessibleName": "Manage Company",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Marketing",
+          "elementType": "link",
+          "sourceText": "Marketing",
+          "accessibleName": "Marketing",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Tools",
+          "elementType": "link",
+          "sourceText": "Tools",
+          "accessibleName": "Tools",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Services",
+          "elementType": "link",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Business Intelligence",
+          "elementType": "link",
+          "sourceText": "Business Intelligence",
+          "accessibleName": "Business Intelligence",
+          "placeholder": null,
+          "context": "Active main navigation item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Training & Support",
+          "elementType": "link",
+          "sourceText": "Training & Support",
+          "accessibleName": "Training & Support",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Business Intelligence heading",
+          "elementType": "heading",
+          "sourceText": "Business Intelligence",
+          "accessibleName": "Business Intelligence",
+          "placeholder": null,
+          "context": "Page heading.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch filter",
+          "elementType": "button",
+          "sourceText": "All Branches",
+          "accessibleName": "Clear All Branches",
+          "placeholder": null,
+          "context": "Branch filter control above the Business Intelligence views.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch selector",
+          "elementType": "combobox",
+          "sourceText": null,
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Branch filter selection control.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Pro-IQ Customers tab",
+          "elementType": "button",
+          "sourceText": "Pro-IQ Customers",
+          "accessibleName": "Pro-IQ Customers",
+          "placeholder": null,
+          "context": "Default Business Intelligence view tab.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "New Construction tab",
+          "elementType": "button",
+          "sourceText": "New Construction",
+          "accessibleName": "New Construction",
+          "placeholder": null,
+          "context": "Business Intelligence view tab.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Employee Installs tab",
+          "elementType": "button",
+          "sourceText": "Employee Installs",
+          "accessibleName": "Employee Installs",
+          "placeholder": null,
+          "context": "Business Intelligence view tab.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Pro-IQ Customer Insights heading",
+          "elementType": "heading",
+          "sourceText": "Pro-IQ Customer Insights",
+          "accessibleName": "Pro-IQ Customer Insights",
+          "placeholder": null,
+          "context": "Primary heading for the default Pro-IQ Customers view.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Timeframe label",
+          "elementType": "label",
+          "sourceText": "Timeframe",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Displayed reporting timeframe label.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Displayed timeframe",
+          "elementType": "text",
+          "sourceText": "Nov 25 – Dec 2, 2026",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Current reporting timeframe displayed in the Pro-IQ Customer Insights header.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service Summary heading",
+          "elementType": "heading",
+          "sourceText": "Service Summary",
+          "accessibleName": "Service Summary",
+          "placeholder": null,
+          "context": "Service metrics section heading.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Time Period label",
+          "elementType": "paragraph",
+          "sourceText": "Time Period",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service Summary timeframe selector label.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service Summary timeframe",
+          "elementType": "combobox",
+          "sourceText": "Last 7 Days",
+          "accessibleName": "Select an option",
+          "placeholder": null,
+          "context": "Service Summary timeframe selector.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Locations with Brand Profile Services metric",
+          "elementType": "metric",
+          "sourceText": "0",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service Summary metric value for Locations with Brand Profile Services; dynamic count captured as rendered.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Locations with Brand Profile Services",
+          "elementType": "heading",
+          "sourceText": "Locations with Brand Profile Services",
+          "accessibleName": "Locations with Brand Profile Services",
+          "placeholder": null,
+          "context": "Service Summary metric label.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Brand Profile Services trend",
+          "elementType": "text",
+          "sourceText": "- - % in Last 7 Days",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service Summary trend for Locations with Brand Profile Services.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Locations with Customer Alerts Services metric",
+          "elementType": "metric",
+          "sourceText": "0",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service Summary metric value for Locations with Customer Alerts Services; dynamic count captured as rendered.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Locations with Customer Alerts Services",
+          "elementType": "heading",
+          "sourceText": "Locations with Customer Alerts Services",
+          "accessibleName": "Locations with Customer Alerts Services",
+          "placeholder": null,
+          "context": "Service Summary metric label.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Alerts Services trend",
+          "elementType": "text",
+          "sourceText": "- - % in Last 7 Days",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service Summary trend for Locations with Customer Alerts Services.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Location Summary heading",
+          "elementType": "heading",
+          "sourceText": "Customer Location Summary",
+          "accessibleName": "Customer Location Summary",
+          "placeholder": null,
+          "context": "Customer location metrics section heading.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device registration breakdown",
+          "elementType": "heading",
+          "sourceText": "device registration breakdown",
+          "accessibleName": "device registration breakdown",
+          "placeholder": null,
+          "context": "Customer Location Summary chart heading.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "No Data Available",
+          "elementType": "text",
+          "sourceText": "No Data Available",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty state for the device registration breakdown chart.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Locations with Registered Devices legend",
+          "elementType": "legend",
+          "sourceText": "Locations with Registered Devices",
+          "accessibleName": "Locations with Registered Devices legend icon",
+          "placeholder": null,
+          "context": "Device registration breakdown chart legend.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Locations with Unregistered Devices legend",
+          "elementType": "legend",
+          "sourceText": "Locations with Unregistered Devices",
+          "accessibleName": "Locations with Unregistered Devices legend icon",
+          "placeholder": null,
+          "context": "Device registration breakdown chart legend.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Locations with Unregistered Devices metric",
+          "elementType": "metric",
+          "sourceText": "0",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer Location Summary metric value for Locations with Unregistered Devices; dynamic count captured as rendered.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Locations with Unregistered Devices",
+          "elementType": "heading",
+          "sourceText": "Locations with Unregistered Devices",
+          "accessibleName": "Locations with Unregistered Devices",
+          "placeholder": null,
+          "context": "Customer Location Summary metric label.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Unregistered Devices trend",
+          "elementType": "text",
+          "sourceText": "- - % in Last 7 Days",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer Location Summary trend for Locations with Unregistered Devices.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "View List",
+          "elementType": "button",
+          "sourceText": "View List",
+          "accessibleName": "View List",
+          "placeholder": null,
+          "context": "Action for the Locations with Unregistered Devices metric.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Locations with Registered Devices metric",
+          "elementType": "metric",
+          "sourceText": "0",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer Location Summary metric value for Locations with Registered Devices; dynamic count captured as rendered.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Locations with Registered Devices",
+          "elementType": "heading",
+          "sourceText": "Locations with Registered Devices",
+          "accessibleName": "Locations with Registered Devices",
+          "placeholder": null,
+          "context": "Customer Location Summary metric label.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Registered Devices trend",
+          "elementType": "text",
+          "sourceText": "- - % in Last 7 Days",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer Location Summary trend for Locations with Registered Devices.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Locations Added metric",
+          "elementType": "metric",
+          "sourceText": "0",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer Location Summary metric value for Locations Added; dynamic count captured as rendered.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Locations Added",
+          "elementType": "heading",
+          "sourceText": "Locations Added",
+          "accessibleName": "Locations Added",
+          "placeholder": null,
+          "context": "Customer Location Summary metric label.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Locations Added trend",
+          "elementType": "text",
+          "sourceText": "- - % in Last 7 Days",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer Location Summary trend for Locations Added.",
+          "screenshotReference": "artifacts/baseline/businessintelligenceproiqcustomers.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resideo.com",
+          "elementType": "link",
+          "sourceText": "Resideo.com|",
+          "accessibleName": "Resideo.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "HoneywellHome.com",
+          "elementType": "link",
+          "sourceText": "HoneywellHome.com|",
+          "accessibleName": "HoneywellHome.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Privacy Policy",
+          "elementType": "link",
+          "sourceText": "Privacy Policy|",
+          "accessibleName": "Privacy Policy|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Terms & Conditions",
+          "elementType": "link",
+          "sourceText": "Terms & Conditions|",
+          "accessibleName": "Terms & Conditions|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Order FAQ",
+          "elementType": "link",
+          "sourceText": "Order FAQ",
+          "accessibleName": "Order FAQ",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Copyright notice",
+          "elementType": "text",
+          "sourceText": "© 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Global footer copyright notice.",
+          "screenshotReference": null
+        }
+      ]
+    }
+  ]
+}

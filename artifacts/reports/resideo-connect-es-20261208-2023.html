@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resideo Connect Spanish Localization Test - 2026-12-08</title>
+  <style>
+    :root { color-scheme: light; --ink: #17212b; --muted: #536273; --line: #d7dee6; --blue: #145b83; --red: #9c2525; --amber: #805500; --green: #176b43; }
+    body { margin: 0; background: #f4f7fa; color: var(--ink); font: 15px/1.55 "Segoe UI", Arial, sans-serif; }
+    main { max-width: 1120px; margin: 32px auto; padding: 0 24px 48px; }
+    header, section { background: #fff; border: 1px solid var(--line); border-radius: 10px; margin: 0 0 20px; padding: 22px 26px; }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    h2 { margin: 0 0 14px; font-size: 20px; }
+    h3 { margin: 18px 0 8px; font-size: 16px; }
+    p { margin: 6px 0; }
+    .muted { color: var(--muted); }
+    .status { display: inline-block; padding: 3px 11px; border-radius: 999px; background: #fdecec; color: var(--red); font-weight: 700; }
+    .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-top: 18px; }
+    .metric { padding: 12px 14px; background: #f5f8fb; border: 1px solid var(--line); border-radius: 8px; }
+    .metric strong { display: block; font-size: 22px; }
+    table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+    th, td { padding: 9px 10px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+    th { background: #f5f8fb; }
+    .finding { border-left: 4px solid var(--blue); padding: 10px 14px; margin: 12px 0; background: #f8fafc; }
+    .finding.medium { border-color: var(--amber); }
+    .finding.low { border-color: var(--blue); }
+    .severity { font-weight: 700; }
+    .evidence a { color: var(--blue); }
+    code { overflow-wrap: anywhere; }
+    @media (max-width: 700px) { main { margin-top: 12px; padding: 0 10px 24px; } header, section { padding: 16px; } table { display: block; overflow-x: auto; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Resideo Connect — Spanish localization test</h1>
+    <p><strong>Execution status:</strong> <span class="status">FAILED</span></p>
+    <p class="muted">Executed 2026-12-08, approximately 20:23 IST (UTC+05:30). The user authenticated in the browser; no credentials were collected or stored.</p>
+    <div class="summary">
+      <div class="metric"><strong>es</strong>Target locale: Spanish (Español), LTR</div>
+      <div class="metric"><strong>7 / 7</strong>Configured screens reached</div>
+      <div class="metric"><strong>273</strong>Approved baseline element records</div>
+      <div class="metric"><strong>167</strong>Captured, matched and validated</div>
+      <div class="metric"><strong>106</strong>Unverified baseline elements</div>
+      <div class="metric"><strong>5</strong>Confirmed findings</div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Execution summary</h2>
+    <p><strong>Application:</strong> Resideo Connect</p>
+    <p><strong>URL:</strong> <code>https://pro.stage.resideo.com/</code></p>
+    <p><strong>Source language:</strong> English (en)</p>
+    <p><strong>Target language:</strong> Spanish (es; native name: Español)</p>
+    <p><strong>Testing scope:</strong> Business Intelligence - ProIQ Customers; Branches Complete Setup Page; Branches Incomplete Setup Page; Company Page; Customer Page; Manage Service; Dashboard.</p>
+    <p><strong>Baseline:</strong> Seven per-screen JSON files under <code>artifacts/baseline/</code>. Each matched the application name and URL, used source language <code>en</code>, had <code>baselineStatus: APPROVED</code>, and covered one configured screen. The configured baseline path is a directory containing these files.</p>
+    <p><strong>Language setup:</strong> Spanish was selected and saved in Profile → Settings. The page title and navigation changed to Spanish before validation.</p>
+    <p><strong>Coverage counts:</strong> Of 273 baseline records, 167 had a reliable live match and were inspected; those 167 were validated. The remaining 106 are unverified, not assumed to be defects. Counted matches exclude dynamic account values and any UI not reliably identifiable from the inspected screen.</p>
+  </section>
+
+  <section>
+    <h2>Screen coverage</h2>
+    <table>
+      <thead><tr><th>Configured screen</th><th>Baseline elements</th><th>Matched</th><th>Validated</th><th>Unverified</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Business Intelligence - ProIQ Customers</td><td>49</td><td>47</td><td>47</td><td>2</td><td>Default Pro-IQ Customers view inspected. Chart legend entries were not exposed with usable accessible names in the empty chart state.</td></tr>
+        <tr><td>Branches Complete Setup Page</td><td>31</td><td>7</td><td>7</td><td>24</td><td>Both service cards and the Services heading were inspected. Branch-specific details were excluded; remaining elements were not fully audited.</td></tr>
+        <tr><td>Branches Incomplete Setup Page</td><td>29</td><td>6</td><td>6</td><td>23</td><td>Both setup cards were inspected. Branch-specific details were excluded; remaining elements were not fully audited.</td></tr>
+        <tr><td>Company Page</td><td>33</td><td>23</td><td>23</td><td>10</td><td>Navigation, tabs, heading, visible controls, search placeholder and setup-status labels were inspected. Screenshot is limited to the tab navigation.</td></tr>
+        <tr><td>Customer Page</td><td>35</td><td>18</td><td>18</td><td>17</td><td>The selected customer's page showed an empty device/service state, unlike the approved baseline's invite/consent-pending state. Dynamic customer data was excluded; the mismatched state-dependent comparisons remain unverified.</td></tr>
+        <tr><td>Manage Service</td><td>38</td><td>30</td><td>30</td><td>8</td><td>Headings, actions, table headers, service labels and static description were inspected. Payment amounts, dates and invoice details were not captured.</td></tr>
+        <tr><td>Dashboard</td><td>58</td><td>36</td><td>36</td><td>22</td><td>Current dashboard content differs from the older baseline: the service-interruption banner and setup carousel were not shown. Map-provider strings and state-dependent content remain partly unverified.</td></tr>
+        <tr><th>Total</th><th>273</th><th>167</th><th>167</th><th>106</th><th>All seven configured routes were reached in configured order.</th></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Confirmed findings</h2>
+    <div class="finding medium">
+      <p><span class="severity">F-01 · MEDIUM · UNTRANSLATED_TEXT</span></p>
+      <p><strong>Screen:</strong> Global navigation, observed on multiple configured screens.</p>
+      <p><strong>English source:</strong> Tools · <strong>Actual:</strong> Tools</p>
+      <p>The Spanish UI leaves this primary navigation label in English. Translate it (for example, “Herramientas”) or confirm an approved product term.</p>
+      <p class="evidence">Evidence: <a href="../evidence/localitest-es-dashboard-tools-label-20261208-2015.png">dashboard Tools label screenshot</a>.</p>
+    </div>
+    <div class="finding low">
+      <p><span class="severity">F-02 · LOW · UNTRANSLATED_TEXT</span></p>
+      <p><strong>Screen:</strong> Manage Service — Service Information status.</p>
+      <p><strong>English source:</strong> Active · <strong>Actual:</strong> Active</p>
+      <p>The service status remains in English among Spanish headings and actions. Localize the status label.</p>
+      <p class="evidence">Evidence: <a href="../evidence/localitest-es-manage-service-active-label-20261208-2015.png">Active status screenshot</a>.</p>
+    </div>
+    <div class="finding low">
+      <p><span class="severity">F-03 · LOW · UNTRANSLATED_TEXT</span></p>
+      <p><strong>Screen:</strong> Manage Service — Service Features.</p>
+      <p><strong>English source:</strong> Homeowner App Branding · <strong>Actual:</strong> Homeowner App Branding</p>
+      <p>This user-facing feature label remains English. Translate it or confirm that it is an approved, intentionally untranslated product name.</p>
+      <p class="evidence">Evidence: <a href="../evidence/localitest-es-manage-service-homeowner-branding-20261208-2015.png">Homeowner App Branding screenshot</a>.</p>
+    </div>
+    <div class="finding low">
+      <p><span class="severity">F-04 · LOW · TERMINOLOGY_INCONSISTENCY</span></p>
+      <p><strong>Screen:</strong> Manage Service — Service Features.</p>
+      <p><strong>English source:</strong> Customer Alerts · <strong>Actual:</strong> Customer Alerts</p>
+      <p>The feature label is left in English while the same service concept appears as “Alertas para clientes” elsewhere in the Spanish UI. Align the term or document the product-name exception.</p>
+      <p class="evidence">Evidence: <a href="../evidence/localitest-es-manage-service-customer-alerts-20261208-2015.png">Customer Alerts screenshot</a>.</p>
+    </div>
+    <div class="finding low">
+      <p><span class="severity">F-05 · LOW · UNTRANSLATED_TEXT</span></p>
+      <p><strong>Screen:</strong> Dashboard — Marketing resource section heading.</p>
+      <p><strong>English source:</strong> Marketing · <strong>Actual:</strong> Marketing</p>
+      <p>The section heading remains English while the corresponding navigation item is translated as “Márketing”. Use consistent Spanish terminology.</p>
+    </div>
+    <p><strong>Critical findings:</strong> 0. <strong>High-severity findings:</strong> 0.</p>
+  </section>
+
+  <section>
+    <h2>Human review and coverage limitations</h2>
+    <ul>
+      <li><strong>Navigation wording:</strong> The global “Home” link is rendered as “Casa”. This is a literal translation but may be less conventional than “Inicio” for navigation; human review is recommended rather than treating it as a confirmed defect.</li>
+      <li><strong>Embedded map:</strong> Google Maps controls and attribution, including “Keyboard shortcuts”, “Map Data”, “Terms” and “Report a map error”, remained English. The embedded provider was observed with an English locale; confirm whether these third-party strings are in scope.</li>
+      <li><strong>Customer Page:</strong> The current selected account displayed “Servicio no aplicado” and empty device/service states. The approved baseline describes invite-sent and consent-pending content. No defect was inferred from this account-state difference.</li>
+      <li><strong>Dashboard:</strong> The approved baseline describes an outage banner and a setup-card carousel; neither was present in the current account state. The live page instead showed a branch setup reminder and current dashboard metrics.</li>
+      <li><strong>Privacy:</strong> Customer names, addresses, contact details, account identifiers, payment methods, amounts, dates and invoice numbers were not written to this report or saved as evidence. Customer and billing page screenshots were restricted to safe text-only elements or omitted.</li>
+      <li><strong>Visual validation:</strong> Evidence captures were limited to safe content regions and isolated labels. This run does not claim complete visual/layout validation for screens whose full content includes account-specific data.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Evidence</h2>
+    <ul class="evidence">
+      <li><a href="../evidence/localitest-es-businessintelligenceproiqcustomers-20261208-2015.png">Business Intelligence - ProIQ Customers</a></li>
+      <li><a href="../evidence/localitest-es-branches-complete-setup-20261208-2015.png">Branches Complete Setup Page</a></li>
+      <li><a href="../evidence/localitest-es-branches-incomplete-setup-20261208-2015.png">Branches Incomplete Setup Page</a></li>
+      <li><a href="../evidence/localitest-es-company-page-20261208-2015.png">Company Page tab navigation</a></li>
+      <li><a href="../evidence/localitest-es-manage-service-active-label-20261208-2015.png">Manage Service — Active</a></li>
+      <li><a href="../evidence/localitest-es-manage-service-homeowner-branding-20261208-2015.png">Manage Service — Homeowner App Branding</a></li>
+      <li><a href="../evidence/localitest-es-manage-service-customer-alerts-20261208-2015.png">Manage Service — Customer Alerts</a></li>
+      <li><a href="../evidence/localitest-es-dashboard-tools-label-20261208-2015.png">Dashboard — Tools navigation label</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Final assessment</h2>
+    <p>Five confirmed low/medium-severity localization findings were identified. No critical or high-severity issue was confirmed. All seven configured screens were reached, but 106 baseline comparisons remain unverified because of account-state differences, dynamic data exclusions, or limited evidence capture. Overall status is <strong>FAILED</strong> because confirmed localization defects were found; re-run after terminology fixes and review of the unverified comparisons.</p>
+    <p><strong>HTML report:</strong> <code>artifacts/reports/resideo-connect-es-20261208-2023.html</code></p>
+  </section>
+</main>
+</body>
+</html>

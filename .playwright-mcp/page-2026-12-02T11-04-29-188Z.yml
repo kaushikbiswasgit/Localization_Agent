@@ -1,0 +1,123 @@
+- generic [ref=f15e3]:
+  - banner [ref=f15e5]:
+    - generic [ref=f15e7]:
+      - link "Home" [ref=f15e8] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f15e14]:
+        - button "header-notifications-inactive" [ref=f15e16] [cursor=pointer]
+        - button "KB" [ref=f15e20] [cursor=pointer]
+  - generic [ref=f15e26]:
+    - navigation "Main navigation" [ref=f15e29]:
+      - list [ref=f15e30]:
+        - listitem [ref=f15e31]:
+          - link "Dashboard" [ref=f15e32] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f15e33]:
+          - link "Customer Accounts" [ref=f15e34] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f15e36]:
+          - link "Manage Company" [ref=f15e37] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f15e39]:
+          - link "Marketing" [ref=f15e40] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f15e42]:
+          - link "Tools" [ref=f15e43] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f15e45]:
+          - link "Services" [ref=f15e46] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f15e47]:
+          - link "Business Intelligence" [active] [ref=f15e48] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f15e49]:
+          - link "Training & Support" [ref=f15e50] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f15e51]:
+      - generic [ref=f15e207]:
+        - generic [ref=f15e208]:
+          - heading "Business Intelligence" [level=1] [ref=f15e210]
+          - generic [ref=f15e214]:
+            - log [ref=f15e216]
+            - generic [ref=f15e219]:
+              - button "Clear All Branches" [ref=f15e220]:
+                - generic [ref=f15e221]:
+                  - generic [ref=f15e222]: All Branches
+                  - generic [aria-hidden] [ref=f15e223] [cursor=pointer]
+              - combobox [ref=f15e226]
+        - generic [ref=f15e232]:
+          - button "Pro-IQ Customers" [ref=f15e233] [cursor=pointer]
+          - button "New Construction" [ref=f15e234] [cursor=pointer]
+          - button "Employee Installs" [ref=f15e235] [cursor=pointer]
+      - main [ref=f15e236]:
+        - generic [ref=f15e237]:
+          - generic [ref=f15e238]:
+            - heading "Pro-IQ Customer Insights" [level=2] [ref=f15e239]
+            - generic [ref=f15e240]:
+              - generic [ref=f15e241]: Timeframe
+              - generic [ref=f15e242]: Nov 25 – Dec 2, 2026
+          - generic [ref=f15e243]:
+            - heading "Service Summary" [level=3] [ref=f15e245]
+            - generic [ref=f15e246]:
+              - paragraph [ref=f15e247]: Time Period
+              - generic [ref=f15e249]:
+                - log [ref=f15e251]
+                - generic [ref=f15e253] [cursor=pointer]:
+                  - generic "Last 7 Days" [ref=f15e256]
+                  - combobox "Select an option" [ref=f15e257]
+          - generic [ref=f15e263]:
+            - generic [ref=f15e265]:
+              - generic [ref=f15e266]: "0"
+              - heading "Locations with Brand Profile Services" [level=4] [ref=f15e267]
+              - generic [ref=f15e268]: "- - % in Last 7 Days"
+              - img [ref=f15e271] [cursor=pointer]
+            - generic [ref=f15e275]:
+              - generic [ref=f15e276]: "0"
+              - heading "Locations with Customer Alerts Services" [level=4] [ref=f15e277]
+              - generic [ref=f15e278]: "- - % in Last 7 Days"
+              - img [ref=f15e281] [cursor=pointer]
+          - heading "Customer Location Summary" [level=3] [ref=f15e284]
+          - generic [ref=f15e286]:
+            - generic [ref=f15e288]:
+              - heading "device registration breakdown" [level=4] [ref=f15e289]
+              - generic [ref=f15e290]:
+                - paragraph [ref=f15e291]: No Data Available
+                - generic [ref=f15e292]:
+                  - list [ref=f15e294]:
+                    - listitem [ref=f15e295]:
+                      - img "Locations with Registered Devices legend icon" [ref=f15e296]
+                      - generic [ref=f15e298]: Locations with Registered Devices
+                    - listitem [ref=f15e299]:
+                      - img "Locations with Unregistered Devices legend icon" [ref=f15e300]
+                      - generic [ref=f15e302]: Locations with Unregistered Devices
+                  - application [ref=f15e303]
+            - generic [ref=f15e305]:
+              - generic [ref=f15e306]: "0"
+              - heading "Locations with Unregistered Devices" [level=4] [ref=f15e307]
+              - generic [ref=f15e308]: "- - % in Last 7 Days"
+              - generic [ref=f15e309]:
+                - img [ref=f15e311] [cursor=pointer]
+                - button "View List" [ref=f15e315] [cursor=pointer]
+            - generic [ref=f15e317]:
+              - generic [ref=f15e318]: "0"
+              - heading "Locations with Registered Devices" [level=4] [ref=f15e319]
+              - generic [ref=f15e320]: "- - % in Last 7 Days"
+              - img [ref=f15e323] [cursor=pointer]
+            - generic [ref=f15e327]:
+              - generic [ref=f15e328]: "0"
+              - heading "Locations Added" [level=4] [ref=f15e329]
+              - generic [ref=f15e330]: "- - % in Last 7 Days"
+              - img [ref=f15e333] [cursor=pointer]
+  - contentinfo [ref=f15e122]:
+    - paragraph [ref=f15e123]:
+      - link "Resideo.com|" [ref=f15e124] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f15e125] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f15e126] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f15e127] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f15e128] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f15e129]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

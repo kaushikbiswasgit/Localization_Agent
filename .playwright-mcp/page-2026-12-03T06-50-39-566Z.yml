@@ -1,0 +1,100 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e5]:
+    - generic [ref=f4e7]:
+      - link "Casa" [ref=f4e371] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e14]:
+        - button "header-notifications-inactive" [ref=f4e16] [cursor=pointer]
+        - button "KB" [ref=f4e20] [cursor=pointer]
+  - generic [ref=f4e916]:
+    - navigation "Navegación principal" [ref=f4e919]:
+      - list [ref=f4e920]:
+        - listitem [ref=f4e921]:
+          - link "Panel de información" [ref=f4e922] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f4e923]:
+          - link "Cuentas de clientes" [ref=f4e924] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f4e926]:
+          - link "Gestionar empresa" [ref=f4e927] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+          - list [ref=f4e929]:
+            - listitem [ref=f4e930]:
+              - link "Información de la empresa" [ref=f4e931] [cursor=pointer]:
+                - /url: /mybusiness/company/contact
+            - listitem [ref=f4e932]:
+              - link "Empleados" [ref=f4e933] [cursor=pointer]:
+                - /url: /mybusiness/company/employees
+            - listitem [ref=f4e934]:
+              - link "Integraciones" [ref=f4e935] [cursor=pointer]:
+                - /url: /mybusiness/integrations
+            - listitem [ref=f4e936]:
+              - link "Socios" [ref=f4e937] [cursor=pointer]:
+                - /url: /mybusiness/company/partners
+        - listitem [ref=f4e938]:
+          - link "Márketing" [ref=f4e939] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f4e941]:
+          - link "Tools" [ref=f4e942] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f4e944]:
+          - link "Servicios" [ref=f4e945] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f4e946]:
+          - link "Inteligencia empresarial" [ref=f4e947] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f4e948]:
+          - link "Formación y soporte técnico" [ref=f4e949] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f4e951]:
+      - generic [ref=f4e953]:
+        - generic [ref=f4e1204]:
+          - heading "New branch" [level=1] [ref=f4e1205]
+          - button "Editar" [ref=f4e1206] [cursor=pointer]
+        - generic [ref=f4e1209]:
+          - generic [ref=f4e1210]:
+            - generic [ref=f4e1211]: Dirección
+            - generic [ref=f4e1212]: 1234 Long Pond Road Long Pond, PA, 18334 US
+          - generic [ref=f4e1213]:
+            - generic [ref=f4e1214]: Teléfono
+            - generic [ref=f4e1215]: +1 (771) 736-3636
+          - generic [ref=f4e1216]:
+            - generic [ref=f4e1217]: Perfil de la marca
+            - generic [ref=f4e1218]: Activa
+          - generic [ref=f4e1219]:
+            - generic [ref=f4e1220]: Alertas
+            - generic [ref=f4e1221]: Activa
+        - list [ref=f4e968]:
+          - listitem "Servicios" [ref=f4e1222]:
+            - link "Servicios" [ref=f4e1224] [cursor=pointer]:
+              - /url: /mybusiness/company/contact/branch/01a1687a-bce4-7aaf-914c-28d9118dc88f
+          - listitem "Empleados" [ref=f4e1225]:
+            - link "Empleados" [ref=f4e1227] [cursor=pointer]:
+              - /url: /mybusiness/company/contact/branch/01a1687a-bce4-7aaf-914c-28d9118dc88f/employees
+      - main [ref=f4e975]:
+        - generic [ref=f4e1228]:
+          - heading "Servicios" [level=2] [ref=f4e1229]
+          - generic [ref=f4e1230]:
+            - generic [ref=f4e1231]:
+              - generic [ref=f4e1236]:
+                - heading "Perfil de la marca" [level=3] [ref=f4e1237]
+                - paragraph [ref=f4e1238]: Personaliza cómo se muestra tu marca a los clientes y configura las preferencias de servicio.
+              - button "Ver" [ref=f4e1239] [cursor=pointer]
+            - generic [ref=f4e1240]:
+              - generic [ref=f4e1245]:
+                - heading "Alertas para clientes" [level=3] [ref=f4e1246]
+                - paragraph [ref=f4e1247]: Personaliza las alertas, cómo se aplica el servicio y las notificaciones.
+              - button "Ver" [ref=f4e1248] [cursor=pointer]
+  - contentinfo [ref=f4e230]:
+    - paragraph [ref=f4e231]:
+      - link "Resideo.com|" [ref=f4e232] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e233] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Política de privacidad|" [ref=f4e396] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Términos y condiciones|" [ref=f4e397] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Preguntas frecuentes sobre pedidos" [ref=f4e398] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e237]: © 2026 Resideo Technologies, Inc. La marca comercial Honeywell Home se utiliza bajo licencia de Honeywell International Inc.

@@ -1,0 +1,87 @@
+- generic [ref=f1e20]:
+  - banner [ref=f1e22]:
+    - generic [ref=f1e24]:
+      - button "Mobile Menu Toggle" [ref=f1e25] [cursor=pointer]
+      - link "Home" [ref=f1e27] [cursor=pointer]:
+        - /url: /
+      - button "header-notifications-inactive" [ref=f1e34] [cursor=pointer]
+  - main [ref=f1e249]:
+    - heading "My Profile" [level=2] [ref=f1e250]
+    - navigation "My Profile" [ref=f1e251]:
+      - list [ref=f1e253]:
+        - listitem "Overview" [ref=f1e254]:
+          - link "Overview" [ref=f1e256] [cursor=pointer]:
+            - /url: "#profile-overview"
+        - listitem "Settings" [ref=f1e257]:
+          - link "Settings" [active] [ref=f1e259] [cursor=pointer]:
+            - /url: "#profile-settings"
+    - tabpanel "Settings" [ref=f1e295]:
+      - generic [ref=f1e296]:
+        - generic [ref=f1e297]: Settings
+        - generic [ref=f1e298]:
+          - generic [ref=f1e299]:
+            - generic [ref=f1e300]: Language
+            - combobox "Language" [ref=f1e303]:
+              - option "български"
+              - option "Čeština"
+              - option "Deutsch"
+              - option "English" [selected]
+              - option "Español"
+              - option "Español - América Latina"
+              - option "Español - México"
+              - option "Français"
+              - option "Français - Canada"
+              - option "Ελληνικά"
+              - option "Hrvatski"
+              - option "Italiano"
+              - option "Magyar"
+              - option "Nederlands"
+              - option "Polski"
+              - option "Português"
+              - option "Português - Brasil"
+              - option "Slovenčina"
+              - option "Slovene"
+              - option "Română"
+          - generic [ref=f1e304]:
+            - generic [ref=f1e305]: Country
+            - generic [ref=f1e307]:
+              - generic [ref=f1e308]: Country
+              - generic [ref=f1e310]:
+                - log [ref=f1e312]
+                - generic [ref=f1e314]:
+                  - generic [ref=f1e315]: United States of America
+                  - combobox "Country United States of America" [ref=f1e317]
+          - generic [ref=f1e322]:
+            - generic [ref=f1e323]: Clock Format
+            - group "Clock Format" [ref=f1e324]:
+              - generic [ref=f1e325]:
+                - button "12 Hour" [ref=f1e326] [cursor=pointer]
+                - button "24 Hour" [ref=f1e327] [cursor=pointer]
+          - generic [ref=f1e328]:
+            - generic [ref=f1e329]: Temperature Units
+            - group "Temperature Units" [ref=f1e330]:
+              - generic [ref=f1e331]:
+                - button "Fahrenheit (°F)" [ref=f1e332] [cursor=pointer]
+                - button "Celsius (°C)" [ref=f1e333] [cursor=pointer]
+          - generic [ref=f1e334]:
+            - generic [ref=f1e335]:
+              - generic [ref=f1e336]: Measuring Units
+              - generic [ref=f1e337]: Change the units for volume.
+            - group "Measuring Units" [ref=f1e338]:
+              - generic [ref=f1e339]:
+                - button "Imperial" [ref=f1e340] [cursor=pointer]
+                - button "Metric" [ref=f1e341] [cursor=pointer]
+              - status [ref=f1e342]: Imperial
+  - contentinfo [ref=f1e210]:
+    - paragraph [ref=f1e211]:
+      - link "Resideo.com|" [ref=f1e212] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f1e213] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f1e214] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f1e215] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f1e216] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f1e217]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

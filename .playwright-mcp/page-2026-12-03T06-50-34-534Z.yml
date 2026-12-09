@@ -1,0 +1,153 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e5]:
+    - generic [ref=f4e7]:
+      - link "Casa" [ref=f4e371] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e14]:
+        - button "header-notifications-inactive" [ref=f4e16] [cursor=pointer]
+        - button "KB" [ref=f4e20] [cursor=pointer]
+  - generic [ref=f4e916]:
+    - navigation "Navegación principal" [ref=f4e919]:
+      - list [ref=f4e920]:
+        - listitem [ref=f4e921]:
+          - link "Panel de información" [ref=f4e922] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f4e923]:
+          - link "Cuentas de clientes" [ref=f4e924] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f4e926]:
+          - link "Gestionar empresa" [active] [ref=f4e927] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+          - list [ref=f4e929]:
+            - listitem [ref=f4e930]:
+              - link "Información de la empresa" [ref=f4e931] [cursor=pointer]:
+                - /url: /mybusiness/company/contact
+            - listitem [ref=f4e932]:
+              - link "Empleados" [ref=f4e933] [cursor=pointer]:
+                - /url: /mybusiness/company/employees
+            - listitem [ref=f4e934]:
+              - link "Integraciones" [ref=f4e935] [cursor=pointer]:
+                - /url: /mybusiness/integrations
+            - listitem [ref=f4e936]:
+              - link "Socios" [ref=f4e937] [cursor=pointer]:
+                - /url: /mybusiness/company/partners
+        - listitem [ref=f4e938]:
+          - link "Márketing" [ref=f4e939] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f4e941]:
+          - link "Tools" [ref=f4e942] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f4e944]:
+          - link "Servicios" [ref=f4e945] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f4e946]:
+          - link "Inteligencia empresarial" [ref=f4e947] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f4e948]:
+          - link "Formación y soporte técnico" [ref=f4e949] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f4e951]:
+      - generic [ref=f4e953]:
+        - generic [ref=f4e1100]:
+          - heading "Test 22 oct stage" [level=1] [ref=f4e1101]
+          - button "Editar" [ref=f4e1102] [cursor=pointer]
+        - generic [ref=f4e1106]:
+          - generic [ref=f4e1107]:
+            - generic [ref=f4e1108]: Dirección
+            - generic [ref=f4e1109]: 123 William Street New York, NY, 10038 US
+          - generic [ref=f4e1110]:
+            - generic [ref=f4e1111]: Teléfono
+            - generic [ref=f4e1112]: "+17716226262"
+        - list [ref=f4e968]:
+          - listitem "Sucursales" [ref=f4e1113]:
+            - link "Sucursales" [ref=f4e1115] [cursor=pointer]:
+              - /url: /mybusiness/company/contact
+          - listitem "Registro de auditoría" [ref=f4e1116]:
+            - link "Registro de auditoría" [ref=f4e1118] [cursor=pointer]:
+              - /url: /mybusiness/company/contact/audit-log
+      - main [ref=f4e975]:
+        - generic [ref=f4e1119]:
+          - generic [ref=f4e1120]:
+            - heading "Sucursales" [level=2] [ref=f4e1121]
+            - button "Añadir sucursal" [ref=f4e1122] [cursor=pointer]
+          - generic [ref=f4e1126]:
+            - generic [ref=f4e1128]:
+              - textbox "Buscar por nombre de sucursal" [ref=f4e1129]
+              - button "Buscar" [ref=f4e1130] [cursor=pointer]
+            - button "Tabla" [ref=f4e1133] [cursor=pointer]
+          - generic [ref=f4e1137]:
+            - generic [ref=f4e1138]:
+              - generic [ref=f4e1139]:
+                - generic "Branch 2" [ref=f4e1140]
+                - button "Editar la sucursal Branch 2" [ref=f4e1141] [cursor=pointer]
+              - generic [ref=f4e1143]: Configuración del servicio incompleta
+              - generic [ref=f4e1144]:
+                - generic [ref=f4e1145]:
+                  - generic [ref=f4e1146]: Dirección
+                  - generic [ref=f4e1147]:
+                    - generic [ref=f4e1148]: 123 William Street
+                    - generic [ref=f4e1149]: New York, NY, 10038
+                    - generic [ref=f4e1150]: US
+                - generic [ref=f4e1151]:
+                  - generic [ref=f4e1152]: Teléfono
+                  - generic [ref=f4e1153]: +1 (771) 626-3636
+              - button "Ver" [ref=f4e1154] [cursor=pointer]
+            - generic [ref=f4e1155]:
+              - generic [ref=f4e1156]:
+                - generic "Branch 3" [ref=f4e1157]
+                - button "Editar la sucursal Branch 3" [ref=f4e1158] [cursor=pointer]
+              - generic [ref=f4e1160]: Configuración del servicio incompleta
+              - generic [ref=f4e1161]:
+                - generic [ref=f4e1162]:
+                  - generic [ref=f4e1163]: Dirección
+                  - generic [ref=f4e1164]:
+                    - generic [ref=f4e1165]: 12340 Boggy Creek Road
+                    - generic [ref=f4e1166]: Orlando, FL, 32824
+                    - generic [ref=f4e1167]: US
+                - generic [ref=f4e1168]:
+                  - generic [ref=f4e1169]: Teléfono
+                  - generic [ref=f4e1170]: +1 (771) 627-2727
+              - button "Ver" [ref=f4e1171] [cursor=pointer]
+            - generic [ref=f4e1172]:
+              - generic [ref=f4e1173]:
+                - generic "New branch" [ref=f4e1174]
+                - button "Editar la sucursal New branch" [ref=f4e1175] [cursor=pointer]
+              - generic [ref=f4e1177]:
+                - generic [ref=f4e1178]:
+                  - generic [ref=f4e1179]: Dirección
+                  - generic [ref=f4e1180]:
+                    - generic [ref=f4e1181]: 1234 Long Pond Road
+                    - generic [ref=f4e1182]: Long Pond, PA, 18334
+                    - generic [ref=f4e1183]: US
+                - generic [ref=f4e1184]:
+                  - generic [ref=f4e1185]: Teléfono
+                  - generic [ref=f4e1186]: +1 (771) 736-3636
+              - button "Ver" [ref=f4e1187] [cursor=pointer]
+            - generic [ref=f4e1188]:
+              - generic [ref=f4e1189]:
+                - generic "Test 22 oct stage" [ref=f4e1190]
+                - button "Editar la sucursal Test 22 oct stage" [ref=f4e1191] [cursor=pointer]
+              - generic [ref=f4e1193]:
+                - generic [ref=f4e1194]:
+                  - generic [ref=f4e1195]: Dirección
+                  - generic [ref=f4e1196]:
+                    - generic [ref=f4e1197]: 123 William Street
+                    - generic [ref=f4e1198]: New York, NY, 10038
+                    - generic [ref=f4e1199]: US
+                - generic [ref=f4e1200]:
+                  - generic [ref=f4e1201]: Teléfono
+                  - generic [ref=f4e1202]: "+17716226262"
+              - button "Ver" [ref=f4e1203] [cursor=pointer]
+  - contentinfo [ref=f4e230]:
+    - paragraph [ref=f4e231]:
+      - link "Resideo.com|" [ref=f4e232] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e233] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Política de privacidad|" [ref=f4e396] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Términos y condiciones|" [ref=f4e397] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Preguntas frecuentes sobre pedidos" [ref=f4e398] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e237]: © 2026 Resideo Technologies, Inc. La marca comercial Honeywell Home se utiliza bajo licencia de Honeywell International Inc.

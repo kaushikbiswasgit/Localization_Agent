@@ -1,0 +1,388 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": [
+      "Customer Page"
+    ],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-02T15:16:19.635+05:30",
+    "approvedAt": "2026-12-02T15:16:19.635+05:30",
+    "validation": {
+      "sourceLanguageVerified": true,
+      "screenCoverage": "complete",
+      "duplicateReview": "completed",
+      "screenshotRequired": true,
+      "screenshotEvidenceCollected": true
+    },
+    "limitations": [
+      "The configured Customer Page was followed through Account Lookup to the customer details view.",
+      "Customer name, email address, physical address, coordinates, invite dates, device identifiers, device names, and other account-specific values were excluded.",
+      "No financial or payment values were present in the inspected Customer Page baseline.",
+      "Application version or build identifier was not exposed in the inspected UI.",
+      "The page heading contains an account-specific customer name and was therefore excluded."
+    ]
+  },
+  "screens": [
+    {
+      "screenId": "customerpage",
+      "screenName": "Customer Page",
+      "screenUrl": "https://pro.stage.resideo.com/mybusiness/customers/account-lookup/<customer>",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Home",
+          "elementType": "link",
+          "sourceText": "Home",
+          "accessibleName": "Home",
+          "placeholder": null,
+          "context": "Global header navigation on the Customer Page.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Notifications",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "header-notifications-inactive",
+          "placeholder": null,
+          "context": "Global header notification control; no visible text label was present.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Go Back",
+          "elementType": "button",
+          "sourceText": "Go Back",
+          "accessibleName": "Go Back",
+          "placeholder": null,
+          "context": "Navigation control at the top of the customer details view.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Options",
+          "elementType": "text",
+          "sourceText": "Options",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Options control label in the customer details header.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Home",
+          "elementType": "text",
+          "sourceText": "Home",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer location type label; account-specific location values were excluded.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Invite Sent",
+          "elementType": "text",
+          "sourceText": "Customer Invite Sent",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer invitation status message.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resend Invite",
+          "elementType": "button",
+          "sourceText": "Resend Invite",
+          "accessibleName": "Resend Invite",
+          "placeholder": null,
+          "context": "Customer invitation action.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Alerts",
+          "elementType": "heading",
+          "sourceText": "Alerts",
+          "accessibleName": "Alerts",
+          "placeholder": null,
+          "context": "Alerts section heading.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Consent Pending",
+          "elementType": "text",
+          "sourceText": "Consent Pending",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Alert status shown when customer consent is pending.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Consent request message",
+          "elementType": "text",
+          "sourceText": "A request to gain access to this locations data was sent and approval is pending. Once the customer grants consent, Pro-IQ Customer Alerts will be fully activated for this location.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Alert explanatory message; account-specific location data was not included.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices",
+          "elementType": "heading",
+          "sourceText": "Devices",
+          "accessibleName": "Devices",
+          "placeholder": null,
+          "context": "Devices section heading.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Device",
+          "elementType": "button",
+          "sourceText": "Add Device",
+          "accessibleName": "Add Device",
+          "placeholder": null,
+          "context": "Devices section action.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device Type",
+          "elementType": "columnheader",
+          "sourceText": "Device Type",
+          "accessibleName": "Device Type",
+          "placeholder": null,
+          "context": "Devices table column header.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device Name",
+          "elementType": "columnheader",
+          "sourceText": "Device Name",
+          "accessibleName": "Device Name",
+          "placeholder": null,
+          "context": "Devices table column header.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "MAC ID",
+          "elementType": "columnheader",
+          "sourceText": "MAC ID",
+          "accessibleName": "MAC ID",
+          "placeholder": null,
+          "context": "Devices table column header; device-specific identifiers were excluded.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Status",
+          "elementType": "columnheader",
+          "sourceText": "Status",
+          "accessibleName": "Status",
+          "placeholder": null,
+          "context": "Devices table column header.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Access",
+          "elementType": "columnheader",
+          "sourceText": "Customer Access",
+          "accessibleName": "Customer Access",
+          "placeholder": null,
+          "context": "Devices table column header.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Delete",
+          "elementType": "button",
+          "sourceText": "Delete",
+          "accessibleName": "Delete",
+          "placeholder": null,
+          "context": "Device row action; no account-specific row values were captured.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services",
+          "elementType": "heading",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Services section heading.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Service",
+          "elementType": "button",
+          "sourceText": "Add Service",
+          "accessibleName": "Add Service",
+          "placeholder": null,
+          "context": "Services section action; disabled in the inspected state.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service Type",
+          "elementType": "columnheader",
+          "sourceText": "Service Type",
+          "accessibleName": "Service Type",
+          "placeholder": null,
+          "context": "Services table column header.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Associated Device",
+          "elementType": "columnheader",
+          "sourceText": "Associated Device",
+          "accessibleName": "Associated Device",
+          "placeholder": null,
+          "context": "Services table column header; device-specific values were excluded.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service Status",
+          "elementType": "columnheader",
+          "sourceText": "Service Status",
+          "accessibleName": "Service Status",
+          "placeholder": null,
+          "context": "Services table column header.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Consent",
+          "elementType": "columnheader",
+          "sourceText": "Customer Consent",
+          "accessibleName": "Customer Consent",
+          "placeholder": null,
+          "context": "Services table column header.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Brand Profile",
+          "elementType": "text",
+          "sourceText": "Brand Profile",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service type label in the services table.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Alerts",
+          "elementType": "text",
+          "sourceText": "Customer Alerts",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service type label in the services table.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active",
+          "elementType": "text",
+          "sourceText": "Active",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service status label; associated service values were excluded.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Pending",
+          "elementType": "text",
+          "sourceText": "Pending",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service status and consent status label.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Remove",
+          "elementType": "button",
+          "sourceText": "Remove",
+          "accessibleName": "Remove",
+          "placeholder": null,
+          "context": "Service row action; no account-specific row values were captured.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resend Consent",
+          "elementType": "button",
+          "sourceText": "Resend Consent",
+          "accessibleName": "Resend Consent",
+          "placeholder": null,
+          "context": "Customer consent action in the services table.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resideo.com",
+          "elementType": "link",
+          "sourceText": "Resideo.com|",
+          "accessibleName": "Resideo.com|",
+          "placeholder": null,
+          "context": "Footer corporate link.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "HoneywellHome.com",
+          "elementType": "link",
+          "sourceText": "HoneywellHome.com|",
+          "accessibleName": "HoneywellHome.com|",
+          "placeholder": null,
+          "context": "Footer corporate link.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Privacy Policy",
+          "elementType": "link",
+          "sourceText": "Privacy Policy|",
+          "accessibleName": "Privacy Policy|",
+          "placeholder": null,
+          "context": "Footer legal link.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Terms & Conditions",
+          "elementType": "link",
+          "sourceText": "Terms & Conditions|",
+          "accessibleName": "Terms & Conditions|",
+          "placeholder": null,
+          "context": "Footer legal link.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Order FAQ",
+          "elementType": "link",
+          "sourceText": "Order FAQ",
+          "accessibleName": "Order FAQ",
+          "placeholder": null,
+          "context": "Footer support link.",
+          "screenshotReference": "artifacts/baseline/customerpage-english.png"
+        }
+      ]
+    }
+  ]
+}

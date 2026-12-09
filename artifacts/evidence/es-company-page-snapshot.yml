@@ -1,0 +1,153 @@
+- generic [ref=f4e3] [box=0,0,1360,975]:
+  - banner [ref=f4e5] [box=0,0,1360,64]:
+    - generic [ref=f4e7] [box=0,0,1360,64]:
+      - link "Casa" [ref=f4e371] [cursor=pointer] [box=30,10,321,45]:
+        - /url: /
+      - generic [ref=f4e14] [box=1240,16,90,32]:
+        - button "header-notifications-inactive" [ref=f4e16] [cursor=pointer] [box=1245,16,32,32]
+        - button "KB" [ref=f4e20] [cursor=pointer] [box=1298,16,32,32]
+  - generic [ref=f4e916] [box=0,64,1360,836]:
+    - navigation "Navegación principal" [ref=f4e919] [box=0,64,280,486]:
+      - list [ref=f4e920] [box=0,79,280,456]:
+        - listitem [ref=f4e921] [box=0,79,280,38]:
+          - link "Panel de información" [ref=f4e922] [cursor=pointer] [box=0,79,280,38]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f4e923] [box=0,117,280,38]:
+          - link "Cuentas de clientes" [ref=f4e924] [cursor=pointer] [box=0,117,280,38]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f4e926] [box=0,155,280,190]:
+          - link "Gestionar empresa" [ref=f4e927] [cursor=pointer] [box=0,155,280,38]:
+            - /url: /mybusiness/company/contact
+          - list [ref=f4e929] [box=0,193,280,152]:
+            - listitem [ref=f4e930] [box=0,193,280,38]:
+              - link "Información de la empresa" [ref=f4e931] [cursor=pointer] [box=0,193,280,38]:
+                - /url: /mybusiness/company/contact
+            - listitem [ref=f4e932] [box=0,231,280,38]:
+              - link "Empleados" [ref=f4e933] [cursor=pointer] [box=0,231,280,38]:
+                - /url: /mybusiness/company/employees
+            - listitem [ref=f4e934] [box=0,269,280,38]:
+              - link "Integraciones" [ref=f4e935] [cursor=pointer] [box=0,269,280,38]:
+                - /url: /mybusiness/integrations
+            - listitem [ref=f4e936] [box=0,307,280,38]:
+              - link "Socios" [ref=f4e937] [cursor=pointer] [box=0,307,280,38]:
+                - /url: /mybusiness/company/partners
+        - listitem [ref=f4e938] [box=0,345,280,38]:
+          - link "Márketing" [ref=f4e939] [cursor=pointer] [box=0,345,280,38]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f4e941] [box=0,383,280,38]:
+          - link "Tools" [ref=f4e942] [cursor=pointer] [box=0,383,280,38]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f4e944] [box=0,421,280,38]:
+          - link "Servicios" [ref=f4e945] [cursor=pointer] [box=0,421,280,38]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f4e946] [box=0,459,280,38]:
+          - link "Inteligencia empresarial" [ref=f4e947] [cursor=pointer] [box=0,459,280,38]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f4e948] [box=0,497,280,38]:
+          - link "Formación y soporte técnico" [ref=f4e949] [cursor=pointer] [box=0,497,280,38]:
+            - /url: /mybusiness/training
+    - generic [ref=f4e951] [box=280,64,1080,836]:
+      - generic [ref=f4e953] [box=280,64,1080,176]:
+        - generic [ref=f4e954] [box=296,64,1048,74]:
+          - heading "Test 22 oct stage" [level=1] [ref=f4e955] [box=296,83,224,36]
+          - button "Editar" [ref=f4e956] [cursor=pointer] [box=524,85,32,32]
+        - generic [ref=f4e960] [box=296,138,332,56]:
+          - generic [ref=f4e961] [box=296,138,150,56]:
+            - generic [ref=f4e962] [box=296,138,150,16]: Dirección
+            - generic [ref=f4e963] [box=296,158,150,36]: 123 William Street New York, NY, 10038 US
+          - generic [ref=f4e964] [box=478,138,150,56]:
+            - generic [ref=f4e965] [box=478,138,150,16]: Teléfono
+            - generic [ref=f4e966] [box=478,158,150,18]: "+17716226262"
+        - list [ref=f4e968] [box=296,210,1048,28]:
+          - listitem "Sucursales" [ref=f4e969] [box=296,210,81,28]:
+            - link "Sucursales" [ref=f4e971] [cursor=pointer] [box=296,211,81,27]:
+              - /url: /mybusiness/company/contact
+          - listitem "Registro de auditoría" [ref=f4e972] [box=407,210,153,28]:
+            - link "Registro de auditoría" [ref=f4e974] [cursor=pointer] [box=407,211,153,27]:
+              - /url: /mybusiness/company/contact/audit-log
+      - main [ref=f4e975] [box=296,240,1048,660]:
+        - generic [ref=f4e976] [box=296,240,1048,660]:
+          - generic [ref=f4e977] [box=296,240,1048,72]:
+            - heading "Sucursales" [level=2] [ref=f4e978] [box=296,258,140,36]
+            - button "Añadir sucursal" [ref=f4e979] [cursor=pointer] [box=1168,256,176,40]
+          - generic [ref=f4e983] [box=296,312,1048,36]:
+            - generic [ref=f4e985] [box=296,312,932,36]:
+              - textbox "Buscar por nombre de sucursal" [ref=f4e986] [box=296,312,932,36]
+              - button "Buscar" [ref=f4e987] [cursor=pointer] [box=310,312,17,36]
+            - button "Tabla" [ref=f4e990] [cursor=pointer] [box=1244,312,100,36]
+          - generic [ref=f4e994] [box=296,364,1048,536]:
+            - generic [ref=f4e995] [box=296,364,333,256]:
+              - generic [ref=f4e996] [box=313,381,299,29]:
+                - generic "Branch 2" [ref=f4e997] [box=313,381,97,29]
+                - button "Editar la sucursal Branch 2" [ref=f4e998] [cursor=pointer] [box=596,387,16,16]
+              - generic [ref=f4e1000] [box=313,426,222,20]: Configuración del servicio incompleta
+              - generic [ref=f4e1001] [box=313,467,299,70]:
+                - generic [ref=f4e1002] [box=313,467,113,70]:
+                  - generic [ref=f4e1003] [box=313,467,113,16]: Dirección
+                  - generic [ref=f4e1004] [box=313,487,113,50]:
+                    - generic [ref=f4e1005] [box=313,487,113,17]: 123 William Street
+                    - generic [ref=f4e1006] [box=313,504,113,17]: New York, NY, 10038
+                    - generic [ref=f4e1007] [box=313,521,113,17]: US
+                - generic [ref=f4e1008] [box=458,467,102,70]:
+                  - generic [ref=f4e1009] [box=458,467,102,16]: Teléfono
+                  - generic [ref=f4e1010] [box=458,487,102,17]: +1 (771) 626-3636
+              - button "Ver" [ref=f4e1011] [cursor=pointer] [box=313,555,299,48]
+            - generic [ref=f4e1012] [box=653,364,333,256]:
+              - generic [ref=f4e1013] [box=670,381,299,29]:
+                - generic "Branch 3" [ref=f4e1014] [box=670,381,97,29]
+                - button "Editar la sucursal Branch 3" [ref=f4e1015] [cursor=pointer] [box=954,387,16,16]
+              - generic [ref=f4e1017] [box=670,426,222,20]: Configuración del servicio incompleta
+              - generic [ref=f4e1018] [box=670,467,299,70]:
+                - generic [ref=f4e1019] [box=670,467,139,70]:
+                  - generic [ref=f4e1020] [box=670,467,139,16]: Dirección
+                  - generic [ref=f4e1021] [box=670,487,139,50]:
+                    - generic [ref=f4e1022] [box=670,487,139,17]: 12340 Boggy Creek Road
+                    - generic [ref=f4e1023] [box=670,504,139,17]: Orlando, FL, 32824
+                    - generic [ref=f4e1024] [box=670,521,139,17]: US
+                - generic [ref=f4e1025] [box=841,467,102,70]:
+                  - generic [ref=f4e1026] [box=841,467,102,16]: Teléfono
+                  - generic [ref=f4e1027] [box=841,487,102,17]: +1 (771) 627-2727
+              - button "Ver" [ref=f4e1028] [cursor=pointer] [box=670,555,299,48]
+            - generic [ref=f4e1029] [box=1011,364,333,256]:
+              - generic [ref=f4e1030] [box=1028,381,299,29]:
+                - generic "New branch" [ref=f4e1031] [box=1028,381,130,29]
+                - button "Editar la sucursal New branch" [ref=f4e1032] [cursor=pointer] [box=1311,387,16,16]
+              - generic [ref=f4e1034] [box=1028,422,299,70]:
+                - generic [ref=f4e1035] [box=1028,422,122,70]:
+                  - generic [ref=f4e1036] [box=1028,422,122,16]: Dirección
+                  - generic [ref=f4e1037] [box=1028,442,122,50]:
+                    - generic [ref=f4e1038] [box=1028,442,122,17]: 1234 Long Pond Road
+                    - generic [ref=f4e1039] [box=1028,459,122,17]: Long Pond, PA, 18334
+                    - generic [ref=f4e1040] [box=1028,476,122,17]: US
+                - generic [ref=f4e1041] [box=1181,422,102,70]:
+                  - generic [ref=f4e1042] [box=1181,422,102,16]: Teléfono
+                  - generic [ref=f4e1043] [box=1181,442,102,17]: +1 (771) 736-3636
+              - button "Ver" [ref=f4e1044] [cursor=pointer] [box=1028,555,299,48]
+            - generic [ref=f4e1045] [box=296,644,333,256]:
+              - generic [ref=f4e1046] [box=313,661,299,29]:
+                - generic "Test 22 oct stage" [ref=f4e1047] [box=313,661,190,29]
+                - button "Editar la sucursal Test 22 oct stage" [ref=f4e1048] [cursor=pointer] [box=596,667,16,16]
+              - generic [ref=f4e1050] [box=313,702,299,70]:
+                - generic [ref=f4e1051] [box=313,702,113,70]:
+                  - generic [ref=f4e1052] [box=313,702,113,16]: Dirección
+                  - generic [ref=f4e1053] [box=313,722,113,50]:
+                    - generic [ref=f4e1054] [box=313,722,113,17]: 123 William Street
+                    - generic [ref=f4e1055] [box=313,739,113,17]: New York, NY, 10038
+                    - generic [ref=f4e1056] [box=313,756,113,17]: US
+                - generic [ref=f4e1057] [box=458,702,83,70]:
+                  - generic [ref=f4e1058] [box=458,702,83,16]: Teléfono
+                  - generic [ref=f4e1059] [box=458,722,83,17]: "+17716226262"
+              - button "Ver" [ref=f4e1060] [cursor=pointer] [box=313,835,299,48]
+  - contentinfo [ref=f4e230] [box=0,900,1360,75]:
+    - paragraph [ref=f4e231] [box=299,916,763,19]:
+      - link "Resideo.com|" [ref=f4e232] [cursor=pointer] [box=315,917,91,18]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e233] [cursor=pointer] [box=405,917,137,18]:
+        - /url: https://honeywellhome.com
+      - link "Política de privacidad|" [ref=f4e396] [cursor=pointer] [box=542,917,138,18]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Términos y condiciones|" [ref=f4e397] [cursor=pointer] [box=680,917,150,18]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Preguntas frecuentes sobre pedidos" [ref=f4e398] [cursor=pointer] [box=830,917,216,18]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e237] [box=380,947,601,18]: © 2026 Resideo Technologies, Inc. La marca comercial Honeywell Home se utiliza bajo licencia de Honeywell International Inc.

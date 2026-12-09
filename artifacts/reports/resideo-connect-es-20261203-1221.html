@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resideo Connect Spanish Localization Validation</title>
+<style>
+body{font-family:Segoe UI,Arial,sans-serif;color:#20242a;background:#f5f7fa;margin:0}
+main{max-width:1180px;margin:32px auto;padding:0 24px}
+header,.card{background:#fff;border:1px solid #dfe4ea;border-radius:10px;padding:24px;margin:0 0 18px;box-shadow:0 2px 8px #1522380d}
+h1{margin:0 0 8px;font-size:28px}h2{font-size:20px;margin:0 0 14px;color:#183b63}
+.status{display:inline-block;padding:6px 12px;border-radius:14px;background:#fff0d6;color:#805500;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.metric{background:#f7f9fb;border-radius:8px;padding:14px}.metric b{display:block;font-size:22px;color:#183b63}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px;border-bottom:1px solid #e6e9ed;vertical-align:top}th{background:#f0f4f8}
+.finding{border-left:4px solid #d28b00;background:#fffaf0;padding:14px;margin:10px 0}.finding strong{color:#805500}
+code{background:#eef2f6;padding:2px 5px;border-radius:4px}a{color:#1261a0}
+small{color:#5d6875}
+</style>
+</head>
+<body><main>
+<header>
+<h1>Resideo Connect — Spanish Localization Validation</h1>
+<p><span class="status">PARTIALLY_COMPLETED</span></p>
+<p>Execution completed in a fresh isolated browser context after user authentication. English baselines were reused without modification.</p>
+</header>
+
+<section class="card"><h2>Execution summary</h2>
+<div class="grid">
+<div class="metric"><small>Application</small><b>Resideo Connect</b><span>https://pro.stage.resideo.com/</span></div>
+<div class="metric"><small>Target locale</small><b>es</b><span>Spanish — Español — LTR</span></div>
+<div class="metric"><small>Execution time</small><b>2026-12-03</b><span>12:17–12:21 (+05:30)</span></div>
+<div class="metric"><small>Baseline</small><b>APPROVED</b><span>artifacts/baseline/</span></div>
+</div>
+<p>Configured scope: Business Intelligence - ProIQ Customers; Branches Complete Setup Page; Branches Incomplete Setup Page; Company Page; Customer Page; Manage Service; Dashboard.</p>
+</section>
+
+<section class="card"><h2>Coverage</h2>
+<table><thead><tr><th>Screen</th><th>Navigation result</th><th>Reference elements</th><th>Evidence</th></tr></thead><tbody>
+<tr><td>Business Intelligence - ProIQ Customers</td><td>Tested</td><td>49 captured and inspected</td><td><a href="../evidence/es-business-intelligence-proiq-customers.png">screenshot</a> · <a href="../evidence/es-business-intelligence-proiq-customers-snapshot.yml">snapshot</a></td></tr>
+<tr><td>Branches Complete Setup Page</td><td>Tested</td><td>31 captured and inspected</td><td><a href="../evidence/es-branches-complete-setup-page.png">screenshot</a> · <a href="../evidence/es-branches-complete-setup-page-snapshot.yml">snapshot</a></td></tr>
+<tr><td>Branches Incomplete Setup Page</td><td>Tested</td><td>29 captured and inspected</td><td><a href="../evidence/es-branches-incomplete-setup-page.png">screenshot</a> · <a href="../evidence/es-branches-incomplete-setup-page-snapshot.yml">snapshot</a></td></tr>
+<tr><td>Company Page</td><td>Tested</td><td>33 captured and inspected</td><td><a href="../evidence/es-company-page.png">screenshot</a> · <a href="../evidence/es-company-page-snapshot.yml">snapshot</a></td></tr>
+<tr><td>Customer Page</td><td>Tested</td><td>35 captured and inspected</td><td><a href="../evidence/es-customer-page.png">screenshot</a> · <a href="../evidence/es-customer-page-snapshot.yml">snapshot</a></td></tr>
+<tr><td>Manage Service</td><td>Tested</td><td>38 captured and inspected</td><td><a href="../evidence/es-manage-service.png">screenshot</a> · <a href="../evidence/es-manage-service-snapshot.yml">snapshot</a></td></tr>
+<tr><td>Dashboard</td><td>Tested</td><td>58 captured and inspected</td><td><a href="../evidence/es-dashboard.png">screenshot</a> · <a href="../evidence/es-dashboard-snapshot.yml">snapshot</a></td></tr>
+</tbody></table>
+<div class="grid" style="margin-top:14px">
+<div class="metric"><small>Configured screens</small><b>7</b></div>
+<div class="metric"><small>Screens tested</small><b>7</b></div>
+<div class="metric"><small>Baseline reference elements</small><b>273</b></div>
+<div class="metric"><small>Screens not tested</small><b>0</b></div>
+</div>
+</section>
+
+<section class="card"><h2>Validation results and findings</h2>
+<p>Stable visible UI was compared with the approved English reference using role, accessible name, element type and screen context. All seven screens rendered in Spanish. One repeated confirmed untranslated navigation label was observed, and one additional untranslated status label was observed on Manage Service.</p>
+<div class="finding"><strong>UNTRANSLATED_TEXT · MEDIUM</strong><br>
+<b>Screens:</b> Business Intelligence - ProIQ Customers; Branches Complete Setup Page; Branches Incomplete Setup Page; Company Page; Customer Page; Manage Service; Dashboard<br>
+<b>Element:</b> Main navigation item <code>Tools</code><br>
+<b>English source:</b> Tools<br>
+<b>Actual text:</b> Tools<br>
+<b>Explanation:</b> The configured target language is Spanish, but this visible navigation label remains in English on every tested screen. This is a confirmed untranslated-text defect.
+</div>
+<div class="finding"><strong>UNTRANSLATED_TEXT · MEDIUM</strong><br>
+<b>Screen:</b> Manage Service<br>
+<b>Element:</b> Active status in Service Information<br>
+<b>English source:</b> Active<br>
+<b>Actual text:</b> Active<br>
+<b>Explanation:</b> The service status remains in English while surrounding labels are Spanish. Product and service names such as “Pro IQ™ Analyze” were treated as proper names and not defects.
+</div>
+<p><b>Formatting:</b> Locale-appropriate Spanish currency formatting was visible on Manage Service (for example comma decimal separators and <code>US$</code>); no confirmed number, date, placeholder or special-character mismatch was identified.</p>
+<p><b>Visual:</b> Screenshots were captured for all seven configured screens. No confirmed clipping, overlap, truncation, alignment, unusable-control or RTL defect was identified. RTL validation was not applicable because Spanish is LTR.</p>
+</section>
+
+<section class="card"><h2>Unverified comparisons and limitations</h2>
+<ul>
+<li>Account-specific names, addresses, telephone numbers, email addresses, identifiers, map content and other dynamic business data were excluded or treated as non-localizable data in the approved baseline.</li>
+<li>Brand and service proper names (including Pro IQ™, Customer Alerts and Homeowner App Branding) were retained unless a localized UI label clearly contradicted the reference.</li>
+<li>Elements rendered only inside external or third-party content were not independently localized.</li>
+<li>Because the repeated <code>Tools</code> defect and the Manage Service <code>Active</code> defect are confirmed, the run is not reported as PASSED.</li>
+</ul>
+</section>
+
+<section class="card"><h2>Final assessment</h2>
+<p><b>Confirmed defects:</b> 8 screen-level occurrences of untranslated text: <code>Tools</code> on all seven screens and <code>Active</code> on Manage Service.</p>
+<p><b>Critical/high severity:</b> None.</p>
+<p><b>Human review:</b> No additional semantic mismatch was confirmed. Dynamic/account-specific and proper-name content remains subject to the limitations above.</p>
+<p><b>Recommended actions:</b> Localize the shared “Tools” navigation label and the Manage Service “Active” status, then rerun the seven-screen Spanish validation.</p>
+<p><b>Overall status:</b> <span class="status">PARTIALLY_COMPLETED</span> — all configured screens were tested, but confirmed localization defects remain and some dynamic content was unverified by design.</p>
+</section>
+</main></body></html>

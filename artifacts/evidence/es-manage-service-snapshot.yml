@@ -1,0 +1,133 @@
+- generic [ref=f4e3] [box=0,0,1360,1081]:
+  - banner [ref=f4e5] [box=0,0,1360,64]:
+    - generic [ref=f4e7] [box=0,0,1360,64]:
+      - link "Casa" [ref=f4e371] [cursor=pointer] [box=30,10,321,45]:
+        - /url: /
+      - generic [ref=f4e14] [box=1240,16,90,32]:
+        - button "header-notifications-inactive" [ref=f4e16] [cursor=pointer] [box=1245,16,32,32]
+        - button "KB" [ref=f4e20] [cursor=pointer] [box=1298,16,32,32]
+  - generic [ref=f4e794] [box=0,64,1360,942]:
+    - navigation "Navegación principal" [ref=f4e797] [box=0,64,280,334]:
+      - list [ref=f4e798] [box=0,79,280,304]:
+        - listitem [ref=f4e799] [box=0,79,280,38]:
+          - link "Panel de información" [ref=f4e800] [cursor=pointer] [box=0,79,280,38]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f4e801] [box=0,117,280,38]:
+          - link "Cuentas de clientes" [ref=f4e802] [cursor=pointer] [box=0,117,280,38]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f4e804] [box=0,155,280,38]:
+          - link "Gestionar empresa" [ref=f4e805] [cursor=pointer] [box=0,155,280,38]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f4e807] [box=0,193,280,38]:
+          - link "Márketing" [ref=f4e808] [cursor=pointer] [box=0,193,280,38]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f4e810] [box=0,231,280,38]:
+          - link "Tools" [ref=f4e811] [cursor=pointer] [box=0,231,280,38]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f4e813] [box=0,269,280,38]:
+          - link "Servicios" [ref=f4e814] [cursor=pointer] [box=0,269,280,38]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f4e815] [box=0,307,280,38]:
+          - link "Inteligencia empresarial" [ref=f4e816] [cursor=pointer] [box=0,307,280,38]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f4e817] [box=0,345,280,38]:
+          - link "Formación y soporte técnico" [ref=f4e818] [cursor=pointer] [box=0,345,280,38]:
+            - /url: /mybusiness/training
+    - main [ref=f4e820] [box=280,64,1080,942]:
+      - navigation [ref=f4e825] [box=325,88,990,19]:
+        - generic [ref=f4e826] [box=325,88,990,19]:
+          - link "Panel de información" [ref=f4e827] [cursor=pointer] [box=325,89,166,15]:
+            - /url: /
+          - link "Servicios" [ref=f4e828] [cursor=pointer] [box=491,89,88,15]:
+            - /url: /billing/subscription/details
+          - text: Pro IQ™ Analyze
+      - generic [ref=f4e829] [box=325,107,990,130]:
+        - generic [ref=f4e830] [box=325,107,600,130]:
+          - heading "Gestionar Pro IQ™ Analyze" [level=1] [ref=f4e831] [box=325,127,600,36]
+          - generic [ref=f4e832] [box=325,171,600,42]: Revisa el estado de tu plan de suscripción, la información de pago y el historial de facturación.
+        - generic [ref=f4e833] [box=980,107,335,49]:
+          - button "Cambiar forma de pago" [ref=f4e834] [cursor=pointer] [box=980,124,147,16]
+          - button "CAMBIAR SERVICIO" [ref=f4e835] [cursor=pointer] [box=1151,107,164,49]
+      - generic [ref=f4e837] [box=325,261,990,154]:
+        - heading "Información del servicio" [level=2] [ref=f4e838] [box=325,261,990,26]
+        - table "Información del servicio" [ref=f4e840] [box=326,304,988,110]:
+          - rowgroup [ref=f4e847] [box=326,304,988,42]:
+            - row "Nombre Estado Activo desde Método de pago" [ref=f4e848] [box=326,304,988,42]:
+              - columnheader "Nombre" [ref=f4e849] [box=326,304,237,42]
+              - columnheader "Estado" [ref=f4e850] [box=563,304,138,42]
+              - columnheader "Activo desde" [ref=f4e851] [box=701,304,198,42]
+              - columnheader "Método de pago" [ref=f4e852] [box=899,304,217,42]
+              - columnheader [ref=f4e853] [box=1116,304,198,42]
+          - rowgroup [ref=f4e854] [box=326,346,988,68]:
+            - row "Pro IQ™ Analyze Facturación mensual Active 22 oct 2026 Visa ****4242 Cancelar servicio" [ref=f4e855] [box=326,346,988,68]:
+              - cell "Pro IQ™ Analyze Facturación mensual" [ref=f4e856] [box=326,346,237,68]:
+                - text: Pro IQ™ Analyze
+                - generic [ref=f4e857] [box=350,380,189,18]: Facturación mensual
+              - cell "Active" [ref=f4e858] [box=563,346,138,68]
+              - cell "22 oct 2026" [ref=f4e859] [box=701,346,198,68]
+              - cell "Visa ****4242" [ref=f4e860] [box=899,346,217,68]
+              - cell "Cancelar servicio" [ref=f4e861] [box=1116,346,198,68]:
+                - button "Cancelar servicio" [ref=f4e862] [cursor=pointer] [box=1140,371,108,19]
+      - generic [ref=f4e864] [box=325,455,990,241]:
+        - heading "Características del servicio" [level=2] [ref=f4e865] [box=325,455,990,26]
+        - table [ref=f4e867] [box=326,499,988,143]:
+          - rowgroup [ref=f4e868] [box=326,499,988,42]:
+            - row "Características Coste Cantidad Factura estimada" [ref=f4e869] [box=326,499,988,42]:
+              - columnheader "Características" [ref=f4e870] [box=326,499,247,42]
+              - columnheader "Coste" [ref=f4e871] [box=573,499,247,42]
+              - columnheader "Cantidad" [ref=f4e872] [box=820,499,247,42]
+              - columnheader "Factura estimada" [ref=f4e873] [box=1067,499,247,42]
+          - rowgroup [ref=f4e874] [box=326,541,988,101]:
+            - row "Homeowner App Branding 0,08 US$ Ubicación/mes 1 0,08 US$" [ref=f4e875] [box=326,541,988,51]:
+              - cell "Homeowner App Branding" [ref=f4e876] [box=326,541,247,51]
+              - cell "0,08 US$ Ubicación/mes" [ref=f4e877] [box=573,541,247,51]
+              - cell "1" [ref=f4e878] [box=820,541,247,51]
+              - cell "0,08 US$" [ref=f4e879] [box=1067,541,247,51]
+            - row "Customer Alerts 0,16 US$ Ubicación/mes 0 0,00 US$" [ref=f4e880] [box=326,591,988,51]:
+              - cell "Customer Alerts" [ref=f4e881] [box=326,591,247,51]
+              - cell "0,16 US$ Ubicación/mes" [ref=f4e882] [box=573,591,247,51]
+              - cell "0" [ref=f4e883] [box=820,591,247,51]
+              - cell "0,00 US$" [ref=f4e884] [box=1067,591,247,51]
+        - generic [ref=f4e886] [box=992,659,299,38]:
+          - generic [ref=f4e887] [box=996,669,114,18]: "Total estimado:"
+          - generic [ref=f4e888] [box=1122,669,169,18]: 0,08 US$ (+impuestos)
+      - generic [ref=f4e890] [box=325,737,990,205]:
+        - heading "Historial de facturación" [level=2] [ref=f4e891] [box=325,737,990,26]
+        - table "Historial de facturación" [ref=f4e893] [box=326,780,988,145]:
+          - rowgroup [ref=f4e894] [box=326,780,988,42]:
+            - row "Fecha Nombre del servicio Período de servicio Total N.º de factura" [ref=f4e895] [box=326,780,988,42]:
+              - columnheader "Fecha" [ref=f4e896] [box=326,780,155,42]
+              - columnheader "Nombre del servicio" [ref=f4e897] [box=481,780,240,42]
+              - columnheader "Período de servicio" [ref=f4e898] [box=721,780,240,42]
+              - columnheader "Total" [ref=f4e899] [box=961,780,113,42]
+              - columnheader "N.º de factura" [ref=f4e900] [box=1074,780,240,42]
+          - rowgroup [ref=f4e901] [box=326,822,988,103]:
+            - row "25 nov 2026 Pro IQ™ Analyze 22/10/26 - 22/11/26 0,00 US$ 19050750378138" [ref=f4e902] [box=326,822,988,52]:
+              - cell "25 nov 2026" [ref=f4e903] [box=326,822,155,52]
+              - cell "Pro IQ™ Analyze" [ref=f4e904] [box=481,822,240,52]
+              - cell "22/10/26 - 22/11/26" [ref=f4e905] [box=721,822,240,52]
+              - cell "0,00 US$" [ref=f4e906] [box=961,822,113,52]
+              - cell "19050750378138" [ref=f4e907] [box=1074,822,240,52]:
+                - link "19050750378138" [ref=f4e908] [cursor=pointer] [box=1163,836,135,22]:
+                  - /url: /billing/invoice/19050750378138?contractId=51304464538
+            - row "22 oct 2026 - - - - 0,00 US$ 18988968116378" [ref=f4e909] [box=326,873,988,52]:
+              - cell "22 oct 2026" [ref=f4e910] [box=326,873,155,52]
+              - cell "- -" [ref=f4e911] [box=481,873,240,52]
+              - cell "- -" [ref=f4e912] [box=721,873,240,52]
+              - cell "0,00 US$" [ref=f4e913] [box=961,873,113,52]
+              - cell "18988968116378" [ref=f4e914] [box=1074,873,240,52]:
+                - link "18988968116378" [ref=f4e915] [cursor=pointer] [box=1163,888,135,22]:
+                  - /url: /billing/invoice/18988968116378?contractId=51304464538
+  - contentinfo [ref=f4e230] [box=0,1006,1360,75]:
+    - paragraph [ref=f4e231] [box=299,1022,763,19]:
+      - link "Resideo.com|" [ref=f4e232] [cursor=pointer] [box=315,1023,91,18]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e233] [cursor=pointer] [box=405,1023,137,18]:
+        - /url: https://honeywellhome.com
+      - link "Política de privacidad|" [ref=f4e396] [cursor=pointer] [box=542,1023,138,18]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Términos y condiciones|" [ref=f4e397] [cursor=pointer] [box=680,1023,150,18]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Preguntas frecuentes sobre pedidos" [ref=f4e398] [cursor=pointer] [box=830,1023,216,18]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e237] [box=380,1053,601,18]: © 2026 Resideo Technologies, Inc. La marca comercial Honeywell Home se utiliza bajo licencia de Honeywell International Inc.

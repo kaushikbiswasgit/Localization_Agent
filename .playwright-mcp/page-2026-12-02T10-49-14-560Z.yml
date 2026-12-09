@@ -1,0 +1,153 @@
+- generic [ref=f2e7]:
+  - banner [ref=f2e9]:
+    - generic [ref=f2e11]:
+      - button "Mobile Menu Toggle" [ref=f2e12] [cursor=pointer]
+      - link "Home" [ref=f2e14] [cursor=pointer]:
+        - /url: /
+      - button "header-notifications-inactive" [ref=f2e21] [cursor=pointer]
+  - main [ref=f2e28]:
+    - heading "Welcome Kaushik" [level=1] [ref=f2e30]:
+      - generic [ref=f2e31]: Welcome
+      - generic [ref=f2e32]: Kaushik
+    - generic [ref=f2e33]:
+      - generic [ref=f2e34]:
+        - generic [ref=f2e37]:
+          - generic:
+            - button "Keyboard shortcuts"
+          - region "Map" [ref=f2e38]
+          - generic [ref=f2e39]:
+            - generic [ref=f2e86]:
+              - generic:
+                - generic:
+                  - generic:
+                    - button "Customer location" [ref=f2e88] [cursor=pointer]:
+                      - img [ref=f2e89]:
+                        - generic [ref=f2e91]: "1"
+                    - button "Company location" [ref=f2e92] [cursor=pointer]
+                    - button "Branch location" [ref=f2e98] [cursor=pointer]
+                    - button "Branch location" [ref=f2e104] [cursor=pointer]
+            - iframe [aria-hidden] [ref=f2e110]
+            - generic [ref=f2e112] [cursor=pointer]:
+              - button "Zoom in" [disabled] [ref=f2e113]
+              - button "Zoom out" [ref=f2e115]
+            - link "Open this area in Google Maps (opens a new window)" [ref=f2e117] [cursor=pointer]:
+              - /url: https://maps.google.com/maps?ll=40.709378,-74.006647&z=22&t=m&hl=en-US&gl=US&mapclient=apiv3
+              - img "Google" [ref=f2e119]
+            - generic [ref=f2e120]:
+              - button "Keyboard shortcuts" [ref=f2e126] [cursor=pointer]
+              - generic [ref=f2e127]: Map data ©2026 Google
+              - link "Terms (opens in new tab)" [ref=f2e136] [cursor=pointer]:
+                - /url: https://www.google.com/intl/en-US_US/help/terms_maps.html
+                - text: Terms
+              - link "Report a map error (opens in new tab)" [ref=f2e141] [cursor=pointer]:
+                - /url: https://www.google.com/maps/@40.7093776,-74.0066468,22z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3
+                - text: Report a map error
+        - button "Filters" [ref=f2e142] [cursor=pointer]
+      - generic [ref=f2e155]:
+        - heading "Set Up Instructions" [level=2] [ref=f2e156]
+        - paragraph [ref=f2e157]: Simple instructions to help you and your team get started.
+        - generic [ref=f2e161]:
+          - generic [ref=f2e162]:
+            - generic [ref=f2e163]:
+              - generic [ref=f2e164]: Branches Need Attention
+              - generic [ref=f2e165]: Setup Incomplete
+            - generic [ref=f2e166]: Some branches have unfinished service configuration.
+          - button "View Branches" [ref=f2e167] [cursor=pointer]
+      - generic [ref=f2e169]:
+        - generic [ref=f2e170]:
+          - generic [ref=f2e171]: New Customers
+          - generic [ref=f2e172]:
+            - paragraph [ref=f2e173]: Time Period
+            - generic [ref=f2e175]:
+              - log [ref=f2e177]
+              - generic [ref=f2e179] [cursor=pointer]:
+                - generic "Last 7 Days" [ref=f2e182]
+                - combobox "Select an option" [ref=f2e183]
+        - generic [ref=f2e189]:
+          - generic [ref=f2e191]:
+            - generic [ref=f2e192]: "0"
+            - heading "New Customers" [level=4] [ref=f2e193]
+            - generic [ref=f2e194]: "- - % in Last 7 Days"
+          - generic [ref=f2e196]:
+            - generic [ref=f2e197]: "1"
+            - heading "Total Customers" [level=4] [ref=f2e198]
+            - generic [ref=f2e199]:
+              - generic [ref=f2e200]: 0%
+              - text: in Last 7 Days
+          - generic [ref=f2e204]:
+            - generic [ref=f2e205]: "0"
+            - heading "New Devices" [level=4] [ref=f2e206]
+            - generic [ref=f2e207]: "- - % in Last 7 Days"
+          - generic [ref=f2e209]:
+            - generic [ref=f2e210]: "1"
+            - heading "Total Devices" [level=4] [ref=f2e211]
+            - generic [ref=f2e212]:
+              - generic [ref=f2e213]: 0%
+              - text: in Last 7 Days
+        - generic [ref=f2e218]:
+          - table [ref=f2e220]:
+            - rowgroup [ref=f2e221]:
+              - row [ref=f2e222]:
+                - columnheader "Install Date" [ref=f2e223] [cursor=pointer]:
+                  - button "Install Date" [ref=f2e224]
+                - columnheader "Customer" [ref=f2e225] [cursor=pointer]:
+                  - button "Customer" [ref=f2e226]
+                - columnheader "Devices" [ref=f2e227] [cursor=pointer]:
+                  - button "Devices" [ref=f2e228]
+                - columnheader "Installed by" [ref=f2e229] [cursor=pointer]:
+                  - button "Installed by" [ref=f2e230]
+            - rowgroup
+          - generic [ref=f2e231]:
+            - generic [ref=f2e232]: No Results
+            - generic [ref=f2e233]: No new devices found.
+      - generic [ref=f2e236]:
+        - generic [ref=f2e238]:
+          - generic [ref=f2e239]: Pro Tools
+          - generic [ref=f2e240]:
+            - link "AlarmNet 360" [ref=f2e241] [cursor=pointer]:
+              - /url: https://services.alarmnet.com/AlarmNet360/AlarmNetDirectV
+            - generic [ref=f2e242]: A cloud-based security platform designed for business management.
+          - generic [ref=f2e243]:
+            - link "LifeWhere" [ref=f2e244] [cursor=pointer]:
+              - /url: https://portal.lifewhere.com/
+            - generic [ref=f2e245]: Advanced remote monitoring that alerts you of issues with customer’s HVAC equipment.
+        - generic [ref=f2e247]:
+          - generic [ref=f2e248]: Marketing
+          - generic [ref=f2e249]:
+            - link "Products Catalog" [ref=f2e250] [cursor=pointer]:
+              - /url: https://www.resideo.com/us/en/pro/
+            - generic [ref=f2e251]: Browse Resideo products specs, install guides and more.
+        - generic [ref=f2e253]:
+          - generic [ref=f2e254]: Resideo
+          - generic [ref=f2e255]:
+            - link "Pro PERKS" [ref=f2e256] [cursor=pointer]:
+              - /url: https://www.resideo.com/us/en/pro/resideo-pro-perks/
+            - generic [ref=f2e261]: Resideo benefits designed to help your business grow.
+            - link "Enroll in Pro PERKS" [ref=f2e262] [cursor=pointer]:
+              - /url: https://stage-resideodealer.com/register?ppid=UGFydG5lckFjY291bnQ6MDFhMTYyNWMtYzEzMi03MTM2LWIzNzAtNTg1YjdjN2I1Y2Q2
+          - generic [ref=f2e263]:
+            - link "Resideo Academy" [ref=f2e264] [cursor=pointer]:
+              - /url: https://academy.resideo.com/
+            - generic [ref=f2e265]: Choose from available courses to build your skills with Resideo solutions.
+          - generic [ref=f2e266]:
+            - link "Manage Invoices" [ref=f2e267] [cursor=pointer]:
+              - /url: https://login.stage.resideo.com/samlp/ZsH3YJSlCJeXeoExn3rONdA8kRkRTKoz
+            - generic [ref=f2e268]: Manage security invoices and payments with HighRadius.
+            - generic [ref=f2e269]:
+              - text: New to HighRadius?
+              - link "Register" [ref=f2e270] [cursor=pointer]:
+                - /url: https://resideopro.highradius.com/EIPP/eipp/getSelfRegistrationPage.do
+              - text: with the same email used for this portal.
+  - contentinfo [ref=f2e271]:
+    - paragraph [ref=f2e272]:
+      - link "Resideo.com|" [ref=f2e273] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f2e274] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f2e275] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f2e276] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f2e277] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f2e278]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

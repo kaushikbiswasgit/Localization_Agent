@@ -1,0 +1,70 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e5]:
+    - generic [ref=f4e7]:
+      - link "Home" [ref=f4e10] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e15]:
+        - button "header-notifications-inactive" [ref=f4e17] [cursor=pointer]
+        - button "KB" [ref=f4e427] [cursor=pointer]
+  - generic [ref=f4e431]:
+    - navigation "Main navigation" [ref=f4e434]:
+      - list [ref=f4e435]:
+        - listitem [ref=f4e436]:
+          - link "Dashboard" [ref=f4e437] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f4e438]:
+          - link "Customer Accounts" [ref=f4e439] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f4e441]:
+          - link "Manage Company" [ref=f4e442] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f4e444]:
+          - link "Marketing" [ref=f4e445] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f4e447]:
+          - link "Tools" [ref=f4e448] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f4e450]:
+          - link "Services" [ref=f4e451] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f4e452]:
+          - link "Business Intelligence" [ref=f4e453] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f4e454]:
+          - link "Training & Support" [ref=f4e455] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f4e457]:
+      - heading "Services" [level=1] [ref=f4e458]
+      - generic [ref=f4e459]:
+        - heading "Active Services" [level=2] [ref=f4e460]
+        - generic [ref=f4e462]:
+          - generic [ref=f4e463]:
+            - heading "Pro IQ™ Analyze" [level=2] [ref=f4e464]
+            - generic [ref=f4e465]:
+              - generic [ref=f4e466]: Action Required
+              - button "Options" [ref=f4e468] [cursor=pointer]
+          - generic [ref=f4e471]:
+            - generic [ref=f4e472]: Billed monthly
+            - link "Manage Service" [ref=f4e473] [cursor=pointer]:
+              - /url: /billing/manage-plan/51304464538
+      - heading "Available Services" [level=2] [ref=f4e474]
+      - generic [ref=f4e477]:
+        - heading "Pro-IQ™ Predict" [level=2] [ref=f4e484]
+        - generic [ref=f4e485]: Pro-IQ™ Predict is our most advanced plan and part of the Resideo Pro-IQ™ connected suite of services. It delivers predictive diagnostics and real-tim...
+        - button "more..." [ref=f4e486] [cursor=pointer]
+        - generic [ref=f4e487]:
+          - button "View Service" [ref=f4e488] [cursor=pointer]
+          - button "Change Service" [ref=f4e489] [cursor=pointer]
+  - contentinfo [ref=f4e267]:
+    - paragraph [ref=f4e268]:
+      - link "Resideo.com|" [ref=f4e269] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e270] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f4e271] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f4e272] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f4e273] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e274]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

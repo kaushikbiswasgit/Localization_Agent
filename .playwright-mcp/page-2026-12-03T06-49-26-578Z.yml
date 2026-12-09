@@ -1,0 +1,117 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e5]:
+    - generic [ref=f4e7]:
+      - link "Casa" [ref=f4e371] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e14]:
+        - button "header-notifications-inactive" [ref=f4e16] [cursor=pointer]
+        - button "KB" [ref=f4e20] [cursor=pointer]
+  - generic [ref=f4e241]:
+    - navigation "Navegación principal" [ref=f4e372]:
+      - list [ref=f4e245]:
+        - listitem [ref=f4e246]:
+          - link "Panel de información" [ref=f4e373] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f4e248]:
+          - link "Cuentas de clientes" [ref=f4e374] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f4e251]:
+          - link "Gestionar empresa" [ref=f4e375] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f4e254]:
+          - link "Márketing" [ref=f4e376] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f4e257]:
+          - link "Tools" [ref=f4e258] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f4e260]:
+          - link "Servicios" [ref=f4e377] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f4e262]:
+          - link "Inteligencia empresarial" [ref=f4e378] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f4e264]:
+          - link "Formación y soporte técnico" [ref=f4e379] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - main [ref=f4e268]:
+      - heading "Mi perfil" [level=2] [ref=f4e380]
+      - navigation "Mi perfil" [ref=f4e381]:
+        - list [ref=f4e272]:
+          - listitem "Visión general" [ref=f4e382]:
+            - link "Visión general" [ref=f4e383] [cursor=pointer]:
+              - /url: "#profile-overview"
+          - listitem "Configuraciones" [ref=f4e384]:
+            - link "Configuraciones" [ref=f4e385] [cursor=pointer]:
+              - /url: "#profile-settings"
+      - tabpanel "Configuraciones" [ref=f4e386]:
+        - generic [ref=f4e315]:
+          - generic [ref=f4e316]: Configuraciones
+          - generic [ref=f4e317]:
+            - generic [ref=f4e318]:
+              - generic [ref=f4e319]: Idioma
+              - combobox "Idioma" [ref=f4e387]:
+                - option "български"
+                - option "Čeština"
+                - option "Deutsch"
+                - option "English"
+                - option "Español" [selected]
+                - option "Español - América Latina"
+                - option "Español - México"
+                - option "Français"
+                - option "Français - Canada"
+                - option "Ελληνικά"
+                - option "Hrvatski"
+                - option "Italiano"
+                - option "Magyar"
+                - option "Nederlands"
+                - option "Norsk bokmål"
+                - option "Polski"
+                - option "Português"
+                - option "Português - Brasil"
+                - option "Slovenčina"
+                - option "Slovene"
+                - option "Suomi"
+                - option "Română"
+            - generic [ref=f4e323]:
+              - generic [ref=f4e324]: País
+              - generic [ref=f4e326]:
+                - generic [ref=f4e327]: País
+                - generic [ref=f4e329]:
+                  - log [ref=f4e331]
+                  - generic [ref=f4e333]:
+                    - generic [ref=f4e334]: Estados Unidos de América
+                    - combobox "País Estados Unidos de América" [ref=f4e388]
+            - generic [ref=f4e341]:
+              - generic [ref=f4e342]: Formato del reloj
+              - group "Formato del reloj" [ref=f4e389]:
+                - generic [ref=f4e344]:
+                  - button "12 horas" [ref=f4e390] [cursor=pointer]
+                  - button "24 horas" [ref=f4e391] [cursor=pointer]
+            - generic [ref=f4e347]:
+              - generic [ref=f4e348]: Unidades de temperatura
+              - group "Unidades de temperatura" [ref=f4e392]:
+                - generic [ref=f4e350]:
+                  - button "Fahrenheit (°F)" [ref=f4e351] [cursor=pointer]
+                  - button "Celsius (°C)" [ref=f4e352] [cursor=pointer]
+            - generic [ref=f4e353]:
+              - generic [ref=f4e354]:
+                - generic [ref=f4e355]: Unidades de medida
+                - generic [ref=f4e356]: Cambia las unidades de volumen.
+              - group "Unidades de medida" [ref=f4e393]:
+                - generic [ref=f4e358]:
+                  - button "Sistema imperial" [ref=f4e394] [cursor=pointer]
+                  - button "Métrico" [ref=f4e395] [cursor=pointer]
+                - status [ref=f4e361]: Sistema imperial
+  - contentinfo [ref=f4e230]:
+    - paragraph [ref=f4e231]:
+      - link "Resideo.com|" [ref=f4e232] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e233] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Política de privacidad|" [ref=f4e396] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Términos y condiciones|" [ref=f4e397] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Preguntas frecuentes sobre pedidos" [ref=f4e398] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e237]: © 2026 Resideo Technologies, Inc. La marca comercial Honeywell Home se utiliza bajo licencia de Honeywell International Inc.

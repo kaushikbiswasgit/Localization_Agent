@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Resideo Connect – Spanish Localization Validation</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;color:#1f2937;margin:32px;line-height:1.45}h1{color:#123b63}h2{border-bottom:2px solid #dbe5ef;padding-bottom:6px;margin-top:28px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.card{border:1px solid #d7dee7;border-radius:8px;padding:12px;background:#f8fafc}.label{font-size:12px;color:#64748b}.value{font-size:20px;font-weight:600}.ok{color:#087f5b}.warn{color:#9a6700}.bad{color:#b42318}table{border-collapse:collapse;width:100%;margin-top:10px}th,td{border:1px solid #d7dee7;padding:8px;vertical-align:top;text-align:left}th{background:#eef4f8}.small{font-size:13px;color:#475569}.pill{display:inline-block;padding:3px 8px;border-radius:10px;background:#fee2e2;color:#991b1b;font-size:12px;font-weight:600}.pill.review{background:#fef3c7;color:#92400e}.pill.info{background:#e0f2fe;color:#075985}code{background:#f1f5f9;padding:2px 4px;border-radius:3px}</style></head>
+<body><h1>Resideo Connect — Spanish Localization Validation</h1>
+<p class="small">Fresh isolated browser/session. Authentication was completed by the user directly in the browser; no credentials were requested, received, or recorded.</p>
+<h2>Execution summary</h2><div class="grid">
+<div class="card"><div class="label">Application</div><div class="value">Resideo Connect</div></div>
+<div class="card"><div class="label">Target</div><div class="value">Spanish (es)</div><div>Native name: Español · Direction: LTR</div></div>
+<div class="card"><div class="label">Execution</div><div class="value">2026-12-03 12:07 +05:30</div></div>
+<div class="card"><div class="label">Overall status</div><div class="value bad">FAILED</div><div>Confirmed defect identified</div></div></div>
+<p><b>Baseline:</b> <code>artifacts/baseline/english-baseline-businessintelligenceproiqcustomers.json</code> — <span class="ok"><b>APPROVED</b></span> (approved 2026-12-02T11:04:29.188Z). Source language: English (<code>en</code>). Application URL matched configuration.</p>
+<h2>Scope and coverage</h2><table><tr><th>Configured scope</th><th>Screens tested</th><th>Not tested</th><th>Baseline elements</th><th>Matched</th><th>Validated</th><th>Unverified</th></tr><tr><td>Business Intelligence - ProIQ Customers</td><td>1</td><td>0</td><td>49</td><td>49</td><td>49</td><td>0</td></tr></table>
+<p>Navigation followed the configured steps: Business Intelligence at Sidebar Navigation; the default ProIQ Customers view was displayed. Profile/Settings was used only for language setup and was not counted as a test screen. Evidence screenshot captured after Spanish activation.</p>
+<h2>Validation results — Business Intelligence - ProIQ Customers</h2>
+<table><tr><th>Element / context</th><th>English baseline</th><th>Actual Spanish UI</th><th>Language</th><th>Semantic / formatting / visual result</th></tr>
+<tr><td>Page heading</td><td>Business Intelligence</td><td>Inteligencia empresarial</td><td class="ok">PASS</td><td>Meaning preserved; visible and usable.</td></tr>
+<tr><td>Pro-IQ tab</td><td>Pro-IQ Customers</td><td>Clientes Pro-IQ</td><td class="ok">PASS</td><td>Meaning preserved.</td></tr>
+<tr><td>New Construction tab</td><td>New Construction</td><td>Nueva construcción</td><td class="ok">PASS</td><td>Meaning preserved.</td></tr>
+<tr><td>Employee Installs tab</td><td>Employee Installs</td><td>Instalaciones de empleados</td><td class="ok">PASS</td><td>Meaning preserved.</td></tr>
+<tr><td>Branch filter</td><td>All Branches</td><td>Todas las ramas</td><td class="ok">PASS</td><td>Meaning preserved.</td></tr>
+<tr><td>Customer insights heading</td><td>Pro-IQ Customer Insights</td><td>Información del cliente de Pro-IQ</td><td><span class="pill review">NEEDS_HUMAN_REVIEW</span></td><td>Potential terminology nuance: “Insights” rendered as “Información”; no confirmed defect.</td></tr>
+<tr><td>Timeframe</td><td>Timeframe</td><td>Plazo</td><td class="ok">PASS</td><td>Meaning preserved in this dashboard context.</td></tr>
+<tr><td>Service summary</td><td>Service Summary</td><td>Resumen del servicio</td><td class="ok">PASS</td><td>Meaning preserved.</td></tr>
+<tr><td>Time period</td><td>Time Period / Last 7 Days</td><td>Período de tiempo / Últimos 7 días</td><td class="ok">PASS</td><td>Meaning preserved; date/time formatting usable.</td></tr>
+<tr><td>Brand Profile metric</td><td>Locations with Brand Profile Services</td><td>Ubicaciones con servicios de perfil de marca</td><td class="ok">PASS</td><td>Meaning preserved.</td></tr>
+<tr><td>Customer Alerts metric</td><td>Locations with Customer Alerts Services</td><td>Ubicaciones con servicios de alertas al cliente</td><td class="ok">PASS</td><td>Meaning preserved.</td></tr>
+<tr><td>Device registration breakdown</td><td>DEVICE REGISTRATION BREAKDOWN</td><td>DESGLOSE DE REGISTRO DE DISPOSITIVO</td><td class="ok">PASS</td><td>Meaning preserved.</td></tr>
+<tr><td>No data</td><td>No Data Available</td><td>No hay datos disponibles</td><td class="ok">PASS</td><td>Meaning preserved.</td></tr>
+<tr><td>Unregistered devices</td><td>Locations with Unregistered Devices / View List</td><td>Ubicaciones con dispositivos no registrados / Ver lista</td><td class="ok">PASS</td><td>Meaning preserved; control usable.</td></tr>
+<tr><td>Registered devices</td><td>Locations with Registered Devices</td><td>Ubicaciones con dispositivos registrados</td><td class="ok">PASS</td><td>Meaning preserved.</td></tr>
+<tr><td>Navigation item</td><td>Tools</td><td>Tools</td><td><span class="pill">FAIL</span></td><td><b>Confirmed untranslated English text</b> remains in the Spanish UI.</td></tr>
+<tr><td>Footer</td><td>Privacy Policy / Terms &amp; Conditions / Order FAQ</td><td>Política de privacidad / Términos y condiciones / Preguntas frecuentes sobre pedidos</td><td class="ok">PASS</td><td>Meaning preserved; no clipping or overlap observed.</td></tr>
+</table>
+<h2>Defect summary</h2><table><tr><th>Category</th><th>Severity</th><th>Screen</th><th>Element</th><th>Finding</th></tr><tr><td>UNTRANSLATED_TEXT</td><td><b>MEDIUM</b></td><td>Business Intelligence - ProIQ Customers</td><td>Tools — sidebar navigation</td><td>English text “Tools” remains visible while the surrounding navigation is Spanish. This is a confirmed mixed-language/untranslated UI defect.</td></tr></table>
+<h2>Evidence</h2><p>Screenshot: <code>artifacts/evidence/localitest-es-business-intelligence-proiq-customers-20261203-1207.png</code></p>
+<h2>Final assessment</h2><p>The configured screen was navigated and inspected in Spanish after successful language activation. 49 baseline-aligned elements were matched and validated; no elements were unverified. One confirmed medium-severity untranslated-text defect was found (“Tools”). One terminology comparison (“Pro-IQ Customer Insights” → “Información del cliente de Pro-IQ”) is retained for human review rather than reported as a confirmed defect. No clipping, overlap, truncation, or RTL issues were observed; RTL validation was not applicable because Spanish is LTR.</p>
+<p><b>Recommended actions:</b> translate the sidebar label “Tools” in the Spanish locale, then rerun this screen validation. Review the Pro-IQ “Insights” terminology for product-approved Spanish wording.</p>
+</body></html>

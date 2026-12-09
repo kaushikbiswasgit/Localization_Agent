@@ -1,0 +1,89 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e5]:
+    - generic [ref=f4e7]:
+      - button "Mobile Menu Toggle" [ref=f4e8] [cursor=pointer]
+      - link "Home" [ref=f4e10] [cursor=pointer]:
+        - /url: /
+      - button "header-notifications-inactive" [ref=f4e17] [cursor=pointer]
+  - main [ref=f4e306]:
+    - heading "My Profile" [level=2] [ref=f4e307]
+    - navigation "My Profile" [ref=f4e308]:
+      - list [ref=f4e310]:
+        - listitem "Overview" [ref=f4e311]:
+          - link "Overview" [ref=f4e313] [cursor=pointer]:
+            - /url: "#profile-overview"
+        - listitem "Settings" [ref=f4e314]:
+          - link "Settings" [ref=f4e316] [cursor=pointer]:
+            - /url: "#profile-settings"
+    - tabpanel "Settings" [ref=f4e352]:
+      - generic [ref=f4e353]:
+        - generic [ref=f4e354]: Settings
+        - generic [ref=f4e355]:
+          - generic [ref=f4e356]:
+            - generic [ref=f4e357]: Language
+            - combobox "Language" [active] [ref=f4e360]:
+              - option "български"
+              - option "Čeština"
+              - option "Deutsch"
+              - option "English" [selected]
+              - option "Español"
+              - option "Español - América Latina"
+              - option "Español - México"
+              - option "Français"
+              - option "Français - Canada"
+              - option "Ελληνικά"
+              - option "Hrvatski"
+              - option "Italiano"
+              - option "Magyar"
+              - option "Nederlands"
+              - option "Norsk bokmål"
+              - option "Polski"
+              - option "Português"
+              - option "Português - Brasil"
+              - option "Slovenčina"
+              - option "Slovene"
+              - option "Suomi"
+              - option "Română"
+          - generic [ref=f4e361]:
+            - generic [ref=f4e362]: Country
+            - generic [ref=f4e364]:
+              - generic [ref=f4e365]: Country
+              - generic [ref=f4e367]:
+                - log [ref=f4e369]
+                - generic [ref=f4e371]:
+                  - generic [ref=f4e372]: United States of America
+                  - combobox "Country United States of America" [ref=f4e374]
+          - generic [ref=f4e379]:
+            - generic [ref=f4e380]: Clock Format
+            - group "Clock Format" [ref=f4e381]:
+              - generic [ref=f4e382]:
+                - button "12 Hour" [ref=f4e383] [cursor=pointer]
+                - button "24 Hour" [ref=f4e384] [cursor=pointer]
+          - generic [ref=f4e385]:
+            - generic [ref=f4e386]: Temperature Units
+            - group "Temperature Units" [ref=f4e387]:
+              - generic [ref=f4e388]:
+                - button "Fahrenheit (°F)" [ref=f4e389] [cursor=pointer]
+                - button "Celsius (°C)" [ref=f4e390] [cursor=pointer]
+          - generic [ref=f4e391]:
+            - generic [ref=f4e392]:
+              - generic [ref=f4e393]: Measuring Units
+              - generic [ref=f4e394]: Change the units for volume.
+            - group "Measuring Units" [ref=f4e395]:
+              - generic [ref=f4e396]:
+                - button "Imperial" [ref=f4e397] [cursor=pointer]
+                - button "Metric" [ref=f4e398] [cursor=pointer]
+              - status [ref=f4e399]: Imperial
+  - contentinfo [ref=f4e267]:
+    - paragraph [ref=f4e268]:
+      - link "Resideo.com|" [ref=f4e269] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e270] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f4e271] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f4e272] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f4e273] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e274]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

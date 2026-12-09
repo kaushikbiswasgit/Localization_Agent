@@ -1,0 +1,42 @@
+{
+  "navigation": {
+    "Dashboard": [
+      "Navigate to Dashboard"
+    ],
+    "Manage Service": [
+      "Click on Services at Sidebar Navigation",
+      "Click on Manage Service"
+    ],
+    "Customer Page":[
+        "Click on Customer Account at Sidebar Navigation",
+        "Under Account lookup, Click on Customer Name in Blue to seen customer details"
+    ],
+    "Company Page": [
+        "Click on Manage Company at Sidebar Navigation",
+        "Company details displayed under Company Info"
+    ],
+    "Branches Incomplete Setup Page": [    
+        "Click on Manage Company at Sidebar Navigation",
+        "Company details displayed under Company Info",
+        "Click on View button on the desired branch which has Service Setup Incomplete status"
+    ],
+
+    "Branches Complete Setup Page": [    
+        "Click on Manage Company at Sidebar Navigation",
+        "Company details displayed under Company Info",
+        "Click on View button on the desired branch which does not have Service Setup Incomplete status"
+    ],
+
+    "Brand profile setup Page": [
+        "Click on Manage Company at Sidebar Navigation",
+        "Company details displayed under Company Info",
+        "Click on View button on the desired branch which has Brand profile setup Incomplete status",
+        "Click on Brand Profile Start Setup"
+    ],
+    "Business Intelligence - ProIQ Customers": [
+        "Click on Business Intelligence at Sidebar Navigation",
+        "By default ProIQ Customers view is displayed"
+    ]
+
+  }
+}

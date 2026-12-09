@@ -1,0 +1,347 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": [
+      "Branches Complete Setup Page"
+    ],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-02T10:55:53.679Z",
+    "approvedAt": "2026-12-02T10:55:53.679Z",
+    "validation": {
+      "sourceLanguageVerified": true,
+      "screenCoverage": "complete",
+      "duplicateReview": "completed",
+      "screenshotRequired": true,
+      "screenshotEvidenceCollected": true
+    },
+    "limitations": [
+      "The configured workflow was followed from Dashboard through Manage Company to the first branch without Service Setup Incomplete status.",
+      "Branch name, address, telephone number and other account-specific business data were intentionally excluded.",
+      "The application version or build identifier was not exposed in the inspected UI.",
+      "The screenshot targets the Services content area to avoid retaining account-specific header data."
+    ]
+  },
+  "screens": [
+    {
+      "screenId": "branchescompletesetuppage",
+      "screenName": "Branches Complete Setup Page",
+      "screenUrl": "https://pro.stage.resideo.com/mybusiness/company/contact/branch/<branch>",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Home",
+          "elementType": "link",
+          "sourceText": "Home",
+          "accessibleName": "Home",
+          "placeholder": null,
+          "context": "Global header navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Notifications",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "header-notifications-inactive",
+          "placeholder": null,
+          "context": "Global header notification control; no visible text label.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Dashboard",
+          "elementType": "link",
+          "sourceText": "Dashboard",
+          "accessibleName": "Dashboard",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Accounts",
+          "elementType": "link",
+          "sourceText": "Customer Accounts",
+          "accessibleName": "Customer Accounts",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Manage Company",
+          "elementType": "link",
+          "sourceText": "Manage Company",
+          "accessibleName": "Manage Company",
+          "placeholder": null,
+          "context": "Main navigation section.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Company Info",
+          "elementType": "link",
+          "sourceText": "Company Info",
+          "accessibleName": "Company Info",
+          "placeholder": null,
+          "context": "Manage Company submenu item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees",
+          "elementType": "link",
+          "sourceText": "Employees",
+          "accessibleName": "Employees",
+          "placeholder": null,
+          "context": "Manage Company submenu item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Integrations",
+          "elementType": "link",
+          "sourceText": "Integrations",
+          "accessibleName": "Integrations",
+          "placeholder": null,
+          "context": "Manage Company submenu item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Partners",
+          "elementType": "link",
+          "sourceText": "Partners",
+          "accessibleName": "Partners",
+          "placeholder": null,
+          "context": "Manage Company submenu item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Marketing",
+          "elementType": "link",
+          "sourceText": "Marketing",
+          "accessibleName": "Marketing",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Tools",
+          "elementType": "link",
+          "sourceText": "Tools",
+          "accessibleName": "Tools",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Services",
+          "elementType": "link",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Business Intelligence",
+          "elementType": "link",
+          "sourceText": "Business Intelligence",
+          "accessibleName": "Business Intelligence",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Training & Support",
+          "elementType": "link",
+          "sourceText": "Training & Support",
+          "accessibleName": "Training & Support",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Services tab",
+          "elementType": "link",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Branch details tab navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees tab",
+          "elementType": "link",
+          "sourceText": "Employees",
+          "accessibleName": "Employees",
+          "placeholder": null,
+          "context": "Branch details tab navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Brand Profile status",
+          "elementType": "status",
+          "sourceText": "Active",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Branch summary status for Brand Profile; account-specific branch header data excluded.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Alerts status",
+          "elementType": "status",
+          "sourceText": "Active",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Branch summary status for Alerts; account-specific branch header data excluded.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Services heading",
+          "elementType": "heading",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Primary content heading on the branch details page.",
+          "screenshotReference": "artifacts/baseline/branchescompletesetuppage.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Brand Profile heading",
+          "elementType": "heading",
+          "sourceText": "Brand Profile",
+          "accessibleName": "Brand Profile",
+          "placeholder": null,
+          "context": "First completed service card.",
+          "screenshotReference": "artifacts/baseline/branchescompletesetuppage.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Brand Profile description",
+          "elementType": "paragraph",
+          "sourceText": "Customize how your brand appears to customers and set service preferences.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Description in the Brand Profile card.",
+          "screenshotReference": "artifacts/baseline/branchescompletesetuppage.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Brand Profile View",
+          "elementType": "button",
+          "sourceText": "View",
+          "accessibleName": "View",
+          "placeholder": null,
+          "context": "Action in the Brand Profile card.",
+          "screenshotReference": "artifacts/baseline/branchescompletesetuppage.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Alerts heading",
+          "elementType": "heading",
+          "sourceText": "Customer Alerts",
+          "accessibleName": "Customer Alerts",
+          "placeholder": null,
+          "context": "Second completed service card.",
+          "screenshotReference": "artifacts/baseline/branchescompletesetuppage.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Alerts description",
+          "elementType": "paragraph",
+          "sourceText": "Customize alerts, how service is applied and notifications.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Description in the Customer Alerts card.",
+          "screenshotReference": "artifacts/baseline/branchescompletesetuppage.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Alerts View",
+          "elementType": "button",
+          "sourceText": "View",
+          "accessibleName": "View",
+          "placeholder": null,
+          "context": "Action in the Customer Alerts card.",
+          "screenshotReference": "artifacts/baseline/branchescompletesetuppage.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resideo.com",
+          "elementType": "link",
+          "sourceText": "Resideo.com|",
+          "accessibleName": "Resideo.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "HoneywellHome.com",
+          "elementType": "link",
+          "sourceText": "HoneywellHome.com|",
+          "accessibleName": "HoneywellHome.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Privacy Policy",
+          "elementType": "link",
+          "sourceText": "Privacy Policy|",
+          "accessibleName": "Privacy Policy|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Terms & Conditions",
+          "elementType": "link",
+          "sourceText": "Terms & Conditions|",
+          "accessibleName": "Terms & Conditions|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Order FAQ",
+          "elementType": "link",
+          "sourceText": "Order FAQ",
+          "accessibleName": "Order FAQ",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Copyright notice",
+          "elementType": "text",
+          "sourceText": "© 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Global footer copyright notice.",
+          "screenshotReference": null
+        }
+      ]
+    }
+  ]
+}

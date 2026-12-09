@@ -3,8 +3,10 @@
   "applicationUrl": "https://pro.stage.resideo.com/",
   "sourceLanguage": "en",
   "sourceLanguageName": "English",
-  "targetLanguage": "es",
-  "testingScope": ["Dashboard"],
+  "targetLanguage": "fr",
+  "testingScope": ["Business Intelligence - ProIQ Customers",
+"Branches Complete Setup Page", "Branches Incomplete Setup Page", "Company Page", 
+"Customer Page", "Manage Service", "Dashboard"],
   "authentication": {
     "mode": "manual"
   },
@@ -14,7 +16,7 @@
     "reuseExistingBaseline": true
   },
   "baseline": {
-    "filePath": "artifacts/baseline/english-baseline.json",
+    "filePath": "artifacts/baseline/",
     "required": true,
     "sourceLanguage": "en",
     "approvalRequired": true,

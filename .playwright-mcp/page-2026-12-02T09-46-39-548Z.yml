@@ -1,0 +1,107 @@
+- generic [ref=f10e7]:
+  - banner [ref=f10e9]:
+    - generic [ref=f10e11]:
+      - button "Mobile Menu Toggle" [ref=f10e12] [cursor=pointer]
+      - link "Home" [ref=f10e14] [cursor=pointer]:
+        - /url: /
+      - button "header-notifications-inactive" [ref=f10e21] [cursor=pointer]
+  - generic [ref=f10e86]:
+    - generic [ref=f10e88]:
+      - generic [ref=f10e89]:
+        - generic [ref=f10e90]:
+          - button "Go Back" [ref=f10e91] [cursor=pointer]
+          - heading "Kaushik Biswas" [level=1] [ref=f10e94]
+        - link "kaushik.biswas+22octcust@resideo.com" [ref=f10e96] [cursor=pointer]:
+          - /url: mailto:kaushik.biswas+22octcust@resideo.com
+      - generic [ref=f10e99]: Options
+    - generic [ref=f10e104]:
+      - generic [ref=f10e105]: Home
+      - generic [ref=f10e109]:
+        - generic [ref=f10e110]: 123 William Street
+        - generic [ref=f10e111]: New York, NY 10038
+        - generic [ref=f10e112]: United States
+        - generic [ref=f10e113]: 40.709378, -74.006647
+        - generic [ref=f10e114] [cursor=pointer]: Test 22 oct stage
+    - generic [ref=f10e135]:
+      - region "Map" [ref=f10e136]
+      - iframe [aria-hidden] [ref=f10e141]
+    - generic [ref=f10e143]:
+      - generic [ref=f10e149]:
+        - generic [ref=f10e150]: Customer Invite Sent
+        - generic [ref=f10e151]: Customer Invited on 10/22/2026.
+      - button "Resend Invite" [ref=f10e152] [cursor=pointer]
+    - heading "Alerts" [level=2] [ref=f10e154]
+    - generic [ref=f10e156]:
+      - generic [ref=f10e157]: Consent Pending
+      - generic [ref=f10e158]: A request to gain access to this locations data was sent and approval is pending. Once the customer grants consent, Pro-IQ Customer Alerts will be fully activated for this location.
+    - generic [ref=f10e159]:
+      - heading "Devices" [level=2] [ref=f10e160]
+      - button "Add Device" [ref=f10e162] [cursor=pointer]
+    - table [ref=f10e169]:
+      - rowgroup [ref=f10e170]:
+        - row [ref=f10e171]:
+          - columnheader "Device Type" [ref=f10e172]
+          - columnheader "Device Name" [ref=f10e173]
+          - columnheader "MAC ID" [ref=f10e174]
+          - columnheader "Status" [ref=f10e175]
+          - columnheader "Customer Access" [ref=f10e176]
+          - columnheader [ref=f10e177]
+      - rowgroup [ref=f10e178]:
+        - row [ref=f10e179]:
+          - cell "ElitePro S1000 Thermostat" [ref=f10e180]
+          - cell "- -" [ref=f10e182]
+          - cell "5CFCE1BD848A" [ref=f10e183]
+          - cell "Registered" [ref=f10e184]
+          - cell "Invited" [ref=f10e185]
+          - cell [ref=f10e186]:
+            - button "Delete" [ref=f10e188] [cursor=pointer]
+    - generic [ref=f10e190]:
+      - heading "Services" [level=2] [ref=f10e191]
+      - button "Add Service" [disabled] [ref=f10e193] [cursor=pointer]
+    - table [ref=f10e199]:
+      - rowgroup [ref=f10e200]:
+        - row [ref=f10e201]:
+          - columnheader "Service Type" [ref=f10e202]
+          - columnheader "Associated Device" [ref=f10e203]
+          - columnheader "Service Status" [ref=f10e204]:
+            - text: Service Status
+            - img [ref=f10e206] [cursor=pointer]
+          - columnheader "Customer Consent" [ref=f10e209]:
+            - text: Customer Consent
+            - img [ref=f10e211] [cursor=pointer]
+          - columnheader [ref=f10e214]
+      - rowgroup [ref=f10e215]:
+        - row [ref=f10e216]:
+          - cell "Brand Profile" [ref=f10e217]
+          - cell "ElitePro S1000 Thermostat" [ref=f10e218]
+          - cell "Active" [ref=f10e219]
+          - cell "Approved (10/23/2026)" [ref=f10e220]
+          - cell [ref=f10e221]:
+            - button "Remove" [ref=f10e223] [cursor=pointer]
+        - row [ref=f10e225]:
+          - cell "Customer Alerts" [ref=f10e226]
+          - cell "ElitePro S1000 Thermostat" [ref=f10e227]
+          - cell "Pending" [ref=f10e228]
+          - 'cell "Pending (sent: 10/23/2026)" [ref=f10e229]'
+          - cell [ref=f10e230]:
+            - button "Resend Consent" [ref=f10e232] [cursor=pointer]
+        - row [ref=f10e233]:
+          - cell "Customer Alerts" [ref=f10e234]
+          - cell "ElitePro S1000 Thermostat" [ref=f10e235]
+          - cell "Pending" [ref=f10e236]
+          - 'cell "Pending (sent: 10/23/2026)" [ref=f10e237]'
+          - cell [ref=f10e238]:
+            - button "Resend Consent" [ref=f10e240] [cursor=pointer]
+  - contentinfo [ref=f10e78]:
+    - paragraph [ref=f10e79]:
+      - link "Resideo.com|" [ref=f10e80] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f10e81] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f10e82] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f10e83] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f10e84] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f10e85]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

@@ -1,0 +1,415 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": [
+      "Manage Service"
+    ],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-02T12:58:30.214+05:30",
+    "approvedAt": "2026-12-02T12:58:30.214+05:30",
+    "validation": {
+      "sourceLanguageVerified": true,
+      "screenCoverage": "complete",
+      "duplicateReview": "completed",
+      "screenshotRequired": true,
+      "screenshotEvidenceCollected": true
+    },
+    "limitations": [
+      "Application version or build identifier was not exposed in the inspected UI.",
+      "Account-specific payment details, dates, amounts, and invoice numbers were excluded from the translation baseline as dynamic or sensitive data."
+    ]
+  },
+  "screens": [
+    {
+      "screenId": "manageservice",
+      "screenName": "Manage Service",
+      "screenUrl": "https://pro.stage.resideo.com/billing/manage-plan/51304464538",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Home",
+          "elementType": "link",
+          "sourceText": "Home",
+          "accessibleName": "Home",
+          "placeholder": null,
+          "context": "Global header navigation.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dashboard",
+          "elementType": "link",
+          "sourceText": "Dashboard",
+          "accessibleName": "Dashboard",
+          "placeholder": null,
+          "context": "Manage Service breadcrumb navigation.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services",
+          "elementType": "link",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Manage Service breadcrumb navigation.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Current service breadcrumb",
+          "elementType": "text",
+          "sourceText": "Pro IQ™ Analyze",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Current page item in breadcrumb navigation.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Page heading",
+          "elementType": "heading",
+          "sourceText": "Manage Pro IQ™ Analyze",
+          "accessibleName": "Manage Pro IQ™ Analyze",
+          "placeholder": null,
+          "context": "Primary heading for the Manage Service screen.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Subscription summary",
+          "elementType": "text",
+          "sourceText": "Review your subscription plan status, payment information and billing history.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Introductory description below the page heading.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Change Payment",
+          "elementType": "button",
+          "sourceText": "Change Payment",
+          "accessibleName": "Change Payment",
+          "placeholder": null,
+          "context": "Subscription actions near the page heading.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Change service",
+          "elementType": "button",
+          "sourceText": "CHANGE SERVICE",
+          "accessibleName": "CHANGE SERVICE",
+          "placeholder": null,
+          "context": "Subscription actions near the page heading.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service Information",
+          "elementType": "heading",
+          "sourceText": "Service Information",
+          "accessibleName": "Service Information",
+          "placeholder": null,
+          "context": "Heading for the service information table.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service Information table",
+          "elementType": "table",
+          "sourceText": null,
+          "accessibleName": "Service Information",
+          "placeholder": null,
+          "context": "Table containing service status and account service details.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Name column",
+          "elementType": "columnheader",
+          "sourceText": "Name",
+          "accessibleName": "Name",
+          "placeholder": null,
+          "context": "Service Information table header.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Status column",
+          "elementType": "columnheader",
+          "sourceText": "Status",
+          "accessibleName": "Status",
+          "placeholder": null,
+          "context": "Service Information table header.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active Since column",
+          "elementType": "columnheader",
+          "sourceText": "Active Since",
+          "accessibleName": "Active Since",
+          "placeholder": null,
+          "context": "Service Information table header.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Payment Method column",
+          "elementType": "columnheader",
+          "sourceText": "Payment Method",
+          "accessibleName": "Payment Method",
+          "placeholder": null,
+          "context": "Service Information table header.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service name",
+          "elementType": "text",
+          "sourceText": "Pro IQ™ Analyze",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service Information table service row.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Billing frequency",
+          "elementType": "text",
+          "sourceText": "Billed monthly",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service Information table service row.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active status",
+          "elementType": "text",
+          "sourceText": "Active",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service Information table service row.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancel Service",
+          "elementType": "button",
+          "sourceText": "Cancel Service",
+          "accessibleName": "Cancel Service",
+          "placeholder": null,
+          "context": "Service Information table action.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service Features",
+          "elementType": "heading",
+          "sourceText": "Service Features",
+          "accessibleName": "Service Features",
+          "placeholder": null,
+          "context": "Heading for the service features table.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Features column",
+          "elementType": "columnheader",
+          "sourceText": "Features",
+          "accessibleName": "Features",
+          "placeholder": null,
+          "context": "Service Features table header.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cost column",
+          "elementType": "columnheader",
+          "sourceText": "Cost",
+          "accessibleName": "Cost",
+          "placeholder": null,
+          "context": "Service Features table header.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Quantity column",
+          "elementType": "columnheader",
+          "sourceText": "Quantity",
+          "accessibleName": "Quantity",
+          "placeholder": null,
+          "context": "Service Features table header.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Estimated Bill column",
+          "elementType": "columnheader",
+          "sourceText": "Estimated Bill",
+          "accessibleName": "Estimated Bill",
+          "placeholder": null,
+          "context": "Service Features table header.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Homeowner App Branding",
+          "elementType": "text",
+          "sourceText": "Homeowner App Branding",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service Features table feature row.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Alerts",
+          "elementType": "text",
+          "sourceText": "Customer Alerts",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service Features table feature row.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Estimated Total",
+          "elementType": "text",
+          "sourceText": "Estimated Total:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Summary below the Service Features table; account-specific amount excluded.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Billing History",
+          "elementType": "heading",
+          "sourceText": "Billing History",
+          "accessibleName": "Billing History",
+          "placeholder": null,
+          "context": "Heading for the billing history table.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Billing History table",
+          "elementType": "table",
+          "sourceText": null,
+          "accessibleName": "Billing History",
+          "placeholder": null,
+          "context": "Table containing historical billing records; dynamic records excluded.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Date column",
+          "elementType": "columnheader",
+          "sourceText": "Date",
+          "accessibleName": "Date",
+          "placeholder": null,
+          "context": "Billing History table header.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service Name column",
+          "elementType": "columnheader",
+          "sourceText": "Service Name",
+          "accessibleName": "Service Name",
+          "placeholder": null,
+          "context": "Billing History table header.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service Period column",
+          "elementType": "columnheader",
+          "sourceText": "Service Period",
+          "accessibleName": "Service Period",
+          "placeholder": null,
+          "context": "Billing History table header.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Total column",
+          "elementType": "columnheader",
+          "sourceText": "Total",
+          "accessibleName": "Total",
+          "placeholder": null,
+          "context": "Billing History table header.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invoice number column",
+          "elementType": "columnheader",
+          "sourceText": "Invoice #",
+          "accessibleName": "Invoice #",
+          "placeholder": null,
+          "context": "Billing History table header.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resideo.com",
+          "elementType": "link",
+          "sourceText": "Resideo.com|",
+          "accessibleName": "Resideo.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "HoneywellHome.com",
+          "elementType": "link",
+          "sourceText": "HoneywellHome.com|",
+          "accessibleName": "HoneywellHome.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Privacy Policy",
+          "elementType": "link",
+          "sourceText": "Privacy Policy|",
+          "accessibleName": "Privacy Policy|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Terms & Conditions",
+          "elementType": "link",
+          "sourceText": "Terms & Conditions|",
+          "accessibleName": "Terms & Conditions|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Order FAQ",
+          "elementType": "link",
+          "sourceText": "Order FAQ",
+          "accessibleName": "Order FAQ",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/manageservice.png"
+        }
+      ]
+    }
+  ]
+}

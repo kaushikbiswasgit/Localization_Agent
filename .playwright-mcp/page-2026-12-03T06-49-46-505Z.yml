@@ -1,0 +1,65 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e5]:
+    - generic [ref=f4e7]:
+      - link "Casa" [ref=f4e371] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e14]:
+        - button "header-notifications-inactive" [ref=f4e16] [cursor=pointer]
+        - button "KB" [ref=f4e20] [cursor=pointer]
+  - generic [ref=f4e399]:
+    - navigation "Navegación principal" [ref=f4e402]:
+      - list [ref=f4e403]:
+        - listitem [ref=f4e404]:
+          - link "Panel de información" [ref=f4e405] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f4e406]:
+          - link "Cuentas de clientes" [ref=f4e407] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f4e409]:
+          - link "Gestionar empresa" [ref=f4e410] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f4e412]:
+          - link "Márketing" [ref=f4e413] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f4e415]:
+          - link "Tools" [ref=f4e416] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f4e418]:
+          - link "Servicios" [ref=f4e419] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f4e420]:
+          - link "Inteligencia empresarial" [active] [ref=f4e421] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f4e422]:
+          - link "Formación y soporte técnico" [ref=f4e423] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f4e424]:
+      - generic [ref=f4e603]:
+        - generic [ref=f4e604]:
+          - heading "Inteligencia empresarial" [level=1] [ref=f4e606]
+          - generic [ref=f4e610]:
+            - log [ref=f4e612]
+            - generic [ref=f4e615]:
+              - button "Borrar Todas las ramas" [ref=f4e616]:
+                - generic [ref=f4e617]:
+                  - generic [ref=f4e618]: Todas las ramas
+                  - generic [aria-hidden] [ref=f4e619] [cursor=pointer]
+              - combobox [ref=f4e622]
+        - generic [ref=f4e628]:
+          - button "Clientes Pro-IQ" [ref=f4e629] [cursor=pointer]
+          - button "Nueva construcción" [ref=f4e630] [cursor=pointer]
+          - button "Instalaciones de empleados" [ref=f4e631] [cursor=pointer]
+      - main [ref=f4e632]
+  - contentinfo [ref=f4e230]:
+    - paragraph [ref=f4e231]:
+      - link "Resideo.com|" [ref=f4e232] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e233] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Política de privacidad|" [ref=f4e396] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Términos y condiciones|" [ref=f4e397] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Preguntas frecuentes sobre pedidos" [ref=f4e398] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e237]: © 2026 Resideo Technologies, Inc. La marca comercial Honeywell Home se utiliza bajo licencia de Honeywell International Inc.

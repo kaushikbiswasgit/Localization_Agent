@@ -1,0 +1,59 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e5]:
+    - generic [ref=f4e7]:
+      - link "Home" [ref=f4e10] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e15]:
+        - button "header-notifications-inactive" [ref=f4e17] [cursor=pointer]
+        - button "KB" [ref=f4e427] [cursor=pointer]
+  - generic [ref=f4e722]:
+    - navigation "Main navigation" [ref=f4e725]:
+      - list [ref=f4e726]:
+        - listitem [ref=f4e727]:
+          - link "Dashboard" [ref=f4e728] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f4e729]:
+          - link "Customer Accounts" [ref=f4e730] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f4e732]:
+          - link "Manage Company" [ref=f4e733] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f4e735]:
+          - link "Marketing" [ref=f4e736] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f4e738]:
+          - link "Tools" [ref=f4e739] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f4e741]:
+          - link "Services" [ref=f4e742] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f4e743]:
+          - link "Business Intelligence" [ref=f4e744] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f4e745]:
+          - link "Training & Support" [ref=f4e746] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f4e748]:
+      - navigation [ref=f4e749]:
+        - generic [ref=f4e750]:
+          - link "Dashboard" [ref=f4e751] [cursor=pointer]:
+            - /url: /
+          - link "Services" [ref=f4e752] [cursor=pointer]:
+            - /url: /billing/subscription/details
+          - text: Change Service
+      - heading "Change Service" [level=2] [ref=f4e753]
+      - generic [ref=f4e754]: Choose the Service that works best for your business
+      - generic [ref=f4e755]: Loading...
+  - contentinfo [ref=f4e267]:
+    - paragraph [ref=f4e268]:
+      - link "Resideo.com|" [ref=f4e269] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e270] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f4e271] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f4e272] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f4e273] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e274]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

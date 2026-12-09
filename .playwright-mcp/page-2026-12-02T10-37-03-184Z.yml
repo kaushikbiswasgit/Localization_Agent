@@ -1,0 +1,184 @@
+- generic [ref=f4e2]:
+  - generic [ref=f4e3]:
+    - banner [ref=f4e5]:
+      - generic [ref=f4e7]:
+        - link "Home" [ref=f4e10] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f4e15]:
+          - button "header-notifications-inactive" [ref=f4e17] [cursor=pointer]
+          - button "KB" [ref=f4e427] [cursor=pointer]
+    - generic [ref=f4e722]:
+      - navigation "Main navigation" [ref=f4e725]:
+        - list [ref=f4e726]:
+          - listitem [ref=f4e727]:
+            - link "Dashboard" [ref=f4e728] [cursor=pointer]:
+              - /url: /mybusiness/dashboard
+          - listitem [ref=f4e729]:
+            - link "Customer Accounts" [ref=f4e730] [cursor=pointer]:
+              - /url: /mybusiness/customers/account-lookup
+          - listitem [ref=f4e732]:
+            - link "Manage Company" [ref=f4e733] [cursor=pointer]:
+              - /url: /mybusiness/company/contact
+          - listitem [ref=f4e735]:
+            - link "Marketing" [ref=f4e736] [cursor=pointer]:
+              - /url: /mybusiness/services/brand-profile
+          - listitem [ref=f4e738]:
+            - link "Tools" [ref=f4e739] [cursor=pointer]:
+              - /url: /mybusiness/configuration-templates
+          - listitem [ref=f4e741]:
+            - link "Services" [ref=f4e742] [cursor=pointer]:
+              - /url: /billing/subscription/details
+          - listitem [ref=f4e743]:
+            - link "Business Intelligence" [ref=f4e744] [cursor=pointer]:
+              - /url: /mybusiness/business-intelligence
+          - listitem [ref=f4e745]:
+            - link "Training & Support" [ref=f4e746] [cursor=pointer]:
+              - /url: /mybusiness/training
+      - generic [ref=f4e748]:
+        - navigation [ref=f4e749]:
+          - generic [ref=f4e750]:
+            - link "Dashboard" [ref=f4e751] [cursor=pointer]:
+              - /url: /
+            - link "Services" [ref=f4e752] [cursor=pointer]:
+              - /url: /billing/subscription/details
+            - text: Change Service
+        - heading "Change Service" [level=2] [ref=f4e753]
+        - generic [ref=f4e754]: Choose the Service that works best for your business
+        - generic [ref=f4e756]:
+          - generic [ref=f4e757]:
+            - generic [ref=f4e759]:
+              - heading "Pro-IQ™ Engage" [level=2] [ref=f4e760]
+              - generic [ref=f4e761]:
+                - generic [ref=f4e762]: $0.08
+                - generic [ref=f4e763]: per household / month
+              - button "SELECT SERVICE" [ref=f4e764] [cursor=pointer]
+            - generic [ref=f4e765]:
+              - heading "Pro IQ™ Analyze" [level=2] [ref=f4e766]
+              - generic [ref=f4e767]:
+                - generic [ref=f4e768]: $0.24
+                - generic [ref=f4e769]: per household / month
+              - generic [ref=f4e770]: CURRENT SERVICE
+            - generic [ref=f4e771]:
+              - heading "Pro-IQ™ Predict" [level=2] [ref=f4e772]
+              - generic [ref=f4e773]:
+                - generic [ref=f4e774]: $5.00
+                - generic [ref=f4e775]: per household / month
+              - button "SELECT SERVICE" [ref=f4e776] [cursor=pointer]
+          - table [ref=f4e778]:
+            - rowgroup [ref=f4e779]:
+              - row [ref=f4e780]:
+                - columnheader [ref=f4e781]
+                - columnheader "Pro-IQ Engage" [ref=f4e782]
+                - columnheader "Pro-IQ Analyze" [ref=f4e783]
+                - columnheader "Pro-IQ Predict" [ref=f4e784]
+            - rowgroup [ref=f4e785]:
+              - row [ref=f4e786]:
+                - cell "Company Management Create My Company Add/Remove employees" [ref=f4e787]:
+                  - generic [ref=f4e788]: Company Management
+                  - list [ref=f4e789]:
+                    - listitem [ref=f4e790]: Create My Company
+                    - listitem [ref=f4e791]: Add/Remove employees
+                - cell [ref=f4e792]
+                - cell [ref=f4e796]
+                - cell [ref=f4e800]
+              - row [ref=f4e804]:
+                - cell "Resideo Technician App Device configuration Save install templates Parts & training resources" [ref=f4e805]:
+                  - generic [ref=f4e806]: Resideo Technician App
+                  - list [ref=f4e807]:
+                    - listitem [ref=f4e808]: Device configuration
+                    - listitem [ref=f4e809]: Save install templates
+                    - listitem [ref=f4e810]: Parts & training resources
+                - cell [ref=f4e811]
+                - cell [ref=f4e815]
+                - cell [ref=f4e819]
+              - row [ref=f4e823]:
+                - cell "Customer Management Record of customer / location / device RNC claiming option" [ref=f4e824]:
+                  - generic [ref=f4e825]: Customer Management
+                  - list [ref=f4e826]:
+                    - listitem [ref=f4e827]: Record of customer / location / device
+                    - listitem [ref=f4e828]: RNC claiming option
+                - cell [ref=f4e829]
+                - cell [ref=f4e833]
+                - cell [ref=f4e837]
+              - row [ref=f4e841]:
+                - cell "Homeowner App Branding Pro brand impressions in Resideo Connect app Custom messaging Click to book options Ability to send custom alerts" [ref=f4e842]:
+                  - generic [ref=f4e843]: Homeowner App Branding
+                  - list [ref=f4e844]:
+                    - listitem [ref=f4e845]: Pro brand impressions in Resideo Connect app
+                    - listitem [ref=f4e846]: Custom messaging
+                    - listitem [ref=f4e847]: Click to book options
+                    - listitem [ref=f4e848]: Ability to send custom alerts
+                - cell [ref=f4e849]
+                - cell [ref=f4e853]
+                - cell [ref=f4e857]
+              - row [ref=f4e861]:
+                - cell "Remote Configuration and Control Remotely edit ISUs Remotely edit thermostats Remotely edit installer setup configurations" [ref=f4e862]:
+                  - generic [ref=f4e863]: Remote Configuration and Control
+                  - list [ref=f4e864]:
+                    - listitem [ref=f4e865]: Remotely edit ISUs
+                    - listitem [ref=f4e866]: Remotely edit thermostats
+                    - listitem [ref=f4e867]: Remotely edit installer setup configurations
+                - cell [ref=f4e868]
+                - cell [ref=f4e869]
+                - cell [ref=f4e873]
+              - row [ref=f4e877]:
+                - cell "Customer Alerts Device & data alerts Trends & history Device current status" [ref=f4e878]:
+                  - generic [ref=f4e879]: Customer Alerts
+                  - list [ref=f4e880]:
+                    - listitem [ref=f4e881]: Device & data alerts
+                    - listitem [ref=f4e882]: Trends & history
+                    - listitem [ref=f4e883]: Device current status
+                - cell [ref=f4e884]
+                - cell [ref=f4e885]
+                - cell [ref=f4e889]
+              - row [ref=f4e893]:
+                - cell "Predictive Component-Level Alerts Prevent equipment failures Optimize operational efficiency Diagnose component issues remotely" [ref=f4e894]:
+                  - generic [ref=f4e895]: Predictive Component-Level Alerts
+                  - list [ref=f4e896]:
+                    - listitem [ref=f4e897]: Prevent equipment failures
+                    - listitem [ref=f4e898]: Optimize operational efficiency
+                    - listitem [ref=f4e899]: Diagnose component issues remotely
+                - cell [ref=f4e900]
+                - cell [ref=f4e901]
+                - cell [ref=f4e902]
+    - contentinfo [ref=f4e267]:
+      - paragraph [ref=f4e268]:
+        - link "Resideo.com|" [ref=f4e269] [cursor=pointer]:
+          - /url: https://resideo.com
+        - link "HoneywellHome.com|" [ref=f4e270] [cursor=pointer]:
+          - /url: https://honeywellhome.com
+        - link "Privacy Policy|" [ref=f4e271] [cursor=pointer]:
+          - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+        - link "Terms & Conditions|" [ref=f4e272] [cursor=pointer]:
+          - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+        - link "Order FAQ" [ref=f4e273] [cursor=pointer]:
+          - /url: https://www.resideo.com/us/en/pro/order-faq/
+      - paragraph [ref=f4e274]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.
+  - dialog [active] [ref=f4e907]:
+    - generic [ref=f4e908]:
+      - generic [ref=f4e909]: Change Service
+      - button "×" [ref=f4e910] [cursor=pointer]
+    - generic [ref=f4e912]:
+      - generic [ref=f4e913]:
+        - paragraph [ref=f4e914]: Changing to Pro-IQ™ Engage will cancel Pro IQ™ Analyze and eliminate your ability to access Customer Alerts.
+        - paragraph [ref=f4e915]: Changes to your billing will be reflected on the payment method shown below.
+        - generic [ref=f4e916]:
+          - generic [ref=f4e917]: Visa
+          - generic [ref=f4e918]: Visa •••• 4242
+          - generic [ref=f4e919]: "Expires: 06/27"
+        - paragraph [ref=f4e920]: It may take a few minutes to process the change. Once the change is completed, you will receive a confirmation email.
+      - generic [ref=f4e921]:
+        - text: By clicking Agree and Complete, I confirm that I have read and agree to the Resideo Technologies, Inc.
+        - generic [ref=f4e922]:
+          - link "Terms of Sale" [ref=f4e923] [cursor=pointer]:
+            - /url: https://shop.firstalert.com/policies/terms-of-service
+          - text: ","
+        - link "Privacy Policy" [ref=f4e924] [cursor=pointer]:
+          - /url: https://www.resideo.com/us/en/corporate/legal/privacy/en/
+        - text: and the
+        - link "Auto-Renewal Service Terms" [ref=f4e925] [cursor=pointer]:
+          - /url: https://resideo-pro.myshopify.com/pages/subscription-terms
+        - text: .
+      - generic [ref=f4e926]:
+        - button "Back" [ref=f4e927] [cursor=pointer]
+        - button "AGREE & COMPLETE" [ref=f4e928] [cursor=pointer]
