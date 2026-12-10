@@ -1,0 +1,537 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": [
+      "Services - Change Service"
+    ],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-09T17:22:00.000+05:30",
+    "approvedAt": "2026-12-09T17:22:00.000+05:30",
+    "validation": {
+      "sourceLanguageVerified": true,
+      "screenCoverage": "complete",
+      "duplicateReview": "completed",
+      "screenshotRequired": true,
+      "screenshotEvidenceCollected": true
+    },
+    "limitations": [
+      "Application version or build identifier was not exposed in the inspected UI.",
+      "Checkmark icon cells in the feature comparison matrix contain no text content and were excluded as non-textual UI.",
+      "The user avatar/initials button in the global header was excluded as account-specific data.",
+      "The product name 'Pro IQ\u2122 Analyze' is rendered with a space instead of a hyphen, unlike 'Pro-IQ\u2122 Engage' and 'Pro-IQ\u2122 Predict'; the comparison table column header renders all three without the trademark symbol ('Pro-IQ Engage', 'Pro-IQ Analyze', 'Pro-IQ Predict'). These variants are preserved verbatim as distinct source strings rather than normalized, consistent with the same finding on the Services -View Service screen."
+    ]
+  },
+  "screens": [
+    {
+      "screenId": "services-changeservice",
+      "screenName": "Services - Change Service",
+      "screenUrl": "https://pro.stage.resideo.com/billing/change-plan",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Home",
+          "elementType": "link",
+          "sourceText": "Home",
+          "accessibleName": "Home",
+          "placeholder": null,
+          "context": "Global header navigation.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Notifications control",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "header-notifications-inactive",
+          "placeholder": null,
+          "context": "Global header notification icon. The exposed accessible name appears to be a technical key rather than user-facing English.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dashboard",
+          "elementType": "link",
+          "sourceText": "Dashboard",
+          "accessibleName": "Dashboard",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Accounts",
+          "elementType": "link",
+          "sourceText": "Customer Accounts",
+          "accessibleName": "Customer Accounts",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Manage Company",
+          "elementType": "link",
+          "sourceText": "Manage Company",
+          "accessibleName": "Manage Company",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Marketing",
+          "elementType": "link",
+          "sourceText": "Marketing",
+          "accessibleName": "Marketing",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Tools",
+          "elementType": "link",
+          "sourceText": "Tools",
+          "accessibleName": "Tools",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services",
+          "elementType": "link",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Main navigation item; active/current section.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Business Intelligence",
+          "elementType": "link",
+          "sourceText": "Business Intelligence",
+          "accessibleName": "Business Intelligence",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Training & Support",
+          "elementType": "link",
+          "sourceText": "Training & Support",
+          "accessibleName": "Training & Support",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Breadcrumb Dashboard",
+          "elementType": "link",
+          "sourceText": "Dashboard",
+          "accessibleName": "Dashboard",
+          "placeholder": null,
+          "context": "Change Service page breadcrumb navigation.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Breadcrumb Services",
+          "elementType": "link",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Change Service page breadcrumb navigation.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Breadcrumb current item",
+          "elementType": "text",
+          "sourceText": "Change Service",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Current page item in breadcrumb navigation.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Page heading",
+          "elementType": "heading",
+          "sourceText": "Change Service",
+          "accessibleName": "Change Service",
+          "placeholder": null,
+          "context": "Primary heading for the Change Service screen.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Page subheading",
+          "elementType": "text",
+          "sourceText": "Choose the Service that works best for your business",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Introductory description below the page heading.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card heading - Engage",
+          "elementType": "heading",
+          "sourceText": "Pro-IQ\u2122 Engage",
+          "accessibleName": "Pro-IQ\u2122 Engage",
+          "placeholder": null,
+          "context": "Pro-IQ Engage plan card.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card price - Engage",
+          "elementType": "text",
+          "sourceText": "USD $0.08",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Pro-IQ Engage plan card price.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card price unit - Engage",
+          "elementType": "text",
+          "sourceText": "per household / month",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Pro-IQ Engage plan card price unit.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Select Service - Engage",
+          "elementType": "button",
+          "sourceText": "SELECT SERVICE",
+          "accessibleName": "SELECT SERVICE",
+          "placeholder": null,
+          "context": "Pro-IQ Engage plan card action.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card heading - Analyze",
+          "elementType": "heading",
+          "sourceText": "Pro IQ\u2122 Analyze",
+          "accessibleName": "Pro IQ\u2122 Analyze",
+          "placeholder": null,
+          "context": "Pro IQ Analyze plan card. Note: rendered with a space instead of a hyphen ('Pro IQ') unlike the other plan headings.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card price - Analyze",
+          "elementType": "text",
+          "sourceText": "USD $0.24",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Pro IQ Analyze plan card price.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card price unit - Analyze",
+          "elementType": "text",
+          "sourceText": "per household / month",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Pro IQ Analyze plan card price unit.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Current Service badge - Analyze",
+          "elementType": "text",
+          "sourceText": "CURRENT SERVICE",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Pro IQ Analyze plan card status badge indicating the subscriber's active plan.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card heading - Predict",
+          "elementType": "heading",
+          "sourceText": "Pro-IQ\u2122 Predict",
+          "accessibleName": "Pro-IQ\u2122 Predict",
+          "placeholder": null,
+          "context": "Pro-IQ Predict plan card.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card price - Predict",
+          "elementType": "text",
+          "sourceText": "USD $5.00",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Pro-IQ Predict plan card price.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card price unit - Predict",
+          "elementType": "text",
+          "sourceText": "per household / month",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Pro-IQ Predict plan card price unit.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Select Service - Predict",
+          "elementType": "button",
+          "sourceText": "SELECT SERVICE",
+          "accessibleName": "SELECT SERVICE",
+          "placeholder": null,
+          "context": "Pro-IQ Predict plan card action.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Comparison table column - Engage",
+          "elementType": "columnheader",
+          "sourceText": "Pro-IQ Engage",
+          "accessibleName": "Pro-IQ Engage",
+          "placeholder": null,
+          "context": "Feature comparison table header. Note: rendered without the trademark symbol, unlike the 'Pro-IQ\u2122 Engage' plan card heading.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Comparison table column - Analyze",
+          "elementType": "columnheader",
+          "sourceText": "Pro-IQ Analyze",
+          "accessibleName": "Pro-IQ Analyze",
+          "placeholder": null,
+          "context": "Feature comparison table header. Note: rendered without the trademark symbol and with a hyphen, unlike the 'Pro IQ\u2122 Analyze' plan card heading.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Comparison table column - Predict",
+          "elementType": "columnheader",
+          "sourceText": "Pro-IQ Predict",
+          "accessibleName": "Pro-IQ Predict",
+          "placeholder": null,
+          "context": "Feature comparison table header. Note: rendered without the trademark symbol, unlike the 'Pro-IQ\u2122 Predict' plan card heading.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row - Company Management",
+          "elementType": "text",
+          "sourceText": "Company Management",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Feature comparison table row label.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row detail - Company Management",
+          "elementType": "text",
+          "sourceText": "Create My Company; Add/Remove employees",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Feature comparison table, Company Management sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row - Resideo Technician App",
+          "elementType": "text",
+          "sourceText": "Resideo Technician App",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Feature comparison table row label.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row detail - Resideo Technician App",
+          "elementType": "text",
+          "sourceText": "Device configuration; Save install templates; Parts & training resources",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Feature comparison table, Resideo Technician App sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row - Customer Management",
+          "elementType": "text",
+          "sourceText": "Customer Management",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Feature comparison table row label.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row detail - Customer Management",
+          "elementType": "text",
+          "sourceText": "Record of customer / location / device; RNC claiming option",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Feature comparison table, Customer Management sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row - Homeowner App Branding",
+          "elementType": "text",
+          "sourceText": "Homeowner App Branding",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Feature comparison table row label.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row detail - Homeowner App Branding",
+          "elementType": "text",
+          "sourceText": "Pro brand impressions in Resideo Connect app; Custom messaging; Click to book options; Ability to send custom alerts",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Feature comparison table, Homeowner App Branding sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row - Remote Configuration and Control",
+          "elementType": "text",
+          "sourceText": "Remote Configuration and Control",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Feature comparison table row label.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row detail - Remote Configuration and Control",
+          "elementType": "text",
+          "sourceText": "Remotely edit ISUs; Remotely edit thermostats; Remotely edit installer setup configurations",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Feature comparison table, Remote Configuration and Control sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row - Customer Alerts",
+          "elementType": "text",
+          "sourceText": "Customer Alerts",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Feature comparison table row label.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row detail - Customer Alerts",
+          "elementType": "text",
+          "sourceText": "Device & data alerts; Trends & history; Device current status",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Feature comparison table, Customer Alerts sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row - Predictive Component-Level Alerts",
+          "elementType": "text",
+          "sourceText": "Predictive Component-Level Alerts",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Feature comparison table row label.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row detail - Predictive Component-Level Alerts",
+          "elementType": "text",
+          "sourceText": "Prevent equipment failures; Optimize operational efficiency; Diagnose component issues remotely",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Feature comparison table, Predictive Component-Level Alerts sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resideo.com",
+          "elementType": "link",
+          "sourceText": "Resideo.com|",
+          "accessibleName": "Resideo.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "HoneywellHome.com",
+          "elementType": "link",
+          "sourceText": "HoneywellHome.com|",
+          "accessibleName": "HoneywellHome.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Privacy Policy",
+          "elementType": "link",
+          "sourceText": "Privacy Policy|",
+          "accessibleName": "Privacy Policy|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Terms & Conditions",
+          "elementType": "link",
+          "sourceText": "Terms & Conditions|",
+          "accessibleName": "Terms & Conditions|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Order FAQ",
+          "elementType": "link",
+          "sourceText": "Order FAQ",
+          "accessibleName": "Order FAQ",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Copyright notice",
+          "elementType": "text",
+          "sourceText": "\u00a9 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Global footer copyright text.",
+          "screenshotReference": "artifacts/baseline/services-changeservice.png"
+        }
+      ]
+    }
+  ]
+}

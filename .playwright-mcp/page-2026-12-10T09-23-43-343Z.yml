@@ -1,0 +1,120 @@
+- generic [ref=f10e2]:
+  - generic: Changes Saved
+  - generic [ref=f10e1585]:
+    - banner [ref=f10e1587]:
+      - generic [ref=f10e1589]:
+        - link "Home" [ref=f10e1590] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f10e1596]:
+          - button "header-notifications-inactive" [ref=f10e1598] [cursor=pointer]
+          - button "KB" [ref=f10e1602] [cursor=pointer]
+    - generic [ref=f10e1608]:
+      - navigation "Main navigation" [ref=f10e1611]:
+        - list [ref=f10e1612]:
+          - listitem [ref=f10e1613]:
+            - link "Dashboard" [ref=f10e1614] [cursor=pointer]:
+              - /url: /mybusiness/dashboard
+          - listitem [ref=f10e1615]:
+            - link "Customer Accounts" [ref=f10e1616] [cursor=pointer]:
+              - /url: /mybusiness/customers/account-lookup
+            - list [ref=f10e1618]:
+              - listitem [ref=f10e1619]:
+                - link "Account Lookup" [ref=f10e1620] [cursor=pointer]:
+                  - /url: /mybusiness/customers/account-lookup
+              - listitem [ref=f10e1621]:
+                - link "Customer Alerts" [ref=f10e1622] [cursor=pointer]:
+                  - /url: /mybusiness/alerts/dashboard
+              - listitem [ref=f10e1623]:
+                - link "Device Lookup" [ref=f10e1624] [cursor=pointer]:
+                  - /url: /mybusiness/customers/device-lookup
+          - listitem [ref=f10e1625]:
+            - link "Manage Company" [ref=f10e1626] [cursor=pointer]:
+              - /url: /mybusiness/company/contact
+          - listitem [ref=f10e1628]:
+            - link "Marketing" [ref=f10e1629] [cursor=pointer]:
+              - /url: /mybusiness/services/brand-profile
+          - listitem [ref=f10e1631]:
+            - link "Tools" [ref=f10e1632] [cursor=pointer]:
+              - /url: /mybusiness/configuration-templates
+          - listitem [ref=f10e1634]:
+            - link "Services" [ref=f10e1635] [cursor=pointer]:
+              - /url: /billing/subscription/details
+          - listitem [ref=f10e1636]:
+            - link "Business Intelligence" [ref=f10e1637] [cursor=pointer]:
+              - /url: /mybusiness/business-intelligence
+          - listitem [ref=f10e1638]:
+            - link "Training & Support" [ref=f10e1639] [cursor=pointer]:
+              - /url: /mybusiness/training
+      - generic [ref=f10e2125]:
+        - generic [ref=f10e2127]:
+          - generic [ref=f10e2128]:
+            - generic [ref=f10e2129]:
+              - button "Go Back" [ref=f10e2130] [cursor=pointer]
+              - heading "Kaushik Biswas" [level=1] [ref=f10e2133]
+            - link "kaushik.biswas+22octcust@resideo.com" [ref=f10e2135] [cursor=pointer]:
+              - /url: mailto:kaushik.biswas+22octcust@resideo.com
+          - generic [ref=f10e2138]: Options
+        - generic [ref=f10e2143]:
+          - generic [ref=f10e2144]: Home
+          - generic [ref=f10e2148]:
+            - generic [ref=f10e2149]: 123 William Street
+            - generic [ref=f10e2150]: New York, NY 10038
+            - generic [ref=f10e2151]: United States
+            - generic [ref=f10e2152] [cursor=pointer]: Test 22 oct stage
+        - generic [ref=f10e2176]:
+          - generic [ref=f10e2182]:
+            - generic [ref=f10e2183]: Customer Invite Sent
+            - generic [ref=f10e2184]: Customer Invited on 10/22/2026.
+          - button "Resend Invite" [ref=f10e2185] [cursor=pointer]
+        - heading "Alerts" [level=2] [ref=f10e2187]
+        - generic [ref=f10e2189]:
+          - generic [ref=f10e2190]: Consent Pending
+          - generic [ref=f10e2191]: A request to gain access to this locations data was sent and approval is pending. Once the customer grants consent, Pro-IQ Customer Alerts will be fully activated for this location.
+        - generic [ref=f10e2192]:
+          - heading "Devices" [level=2] [ref=f10e2193]
+          - button "Add Device" [ref=f10e2195] [cursor=pointer]
+        - table [ref=f10e2202]:
+          - rowgroup [ref=f10e2203]:
+            - row [ref=f10e2204]:
+              - columnheader "Device Type" [ref=f10e2205]
+              - columnheader "Device Name" [ref=f10e2206]
+              - columnheader "MAC ID" [ref=f10e2207]
+              - columnheader "Status" [ref=f10e2208]
+              - columnheader "Customer Access" [ref=f10e2209]
+              - columnheader [ref=f10e2210]
+        - generic [ref=f10e2215]:
+          - heading "Services" [level=2] [ref=f10e2216]
+          - button "Add Service" [ref=f10e2218] [cursor=pointer]
+        - table [ref=f10e2224]:
+          - rowgroup [ref=f10e2225]:
+            - row [ref=f10e2226]:
+              - columnheader "Service Type" [ref=f10e2227]
+              - columnheader "Associated Device" [ref=f10e2228]
+              - columnheader "Service Status" [ref=f10e2229]:
+                - text: Service Status
+                - img [ref=f10e2231] [cursor=pointer]
+              - columnheader "Customer Consent" [ref=f10e2234]:
+                - text: Customer Consent
+                - img [ref=f10e2236] [cursor=pointer]
+              - columnheader [ref=f10e2239]
+          - rowgroup [ref=f10e2240]:
+            - row [ref=f10e2241]:
+              - cell "Customer Alerts" [ref=f10e2242]
+              - cell "ElitePro S1200 Thermostat" [ref=f10e2243]
+              - cell "Pending" [ref=f10e2244]
+              - 'cell "Pending (sent: 12/10/2026)" [ref=f10e2245]'
+              - cell [ref=f10e2246]:
+                - button "Resend Consent" [ref=f10e2248] [cursor=pointer]
+    - contentinfo [ref=f10e1711]:
+      - paragraph [ref=f10e1712]:
+        - link "Resideo.com|" [ref=f10e1713] [cursor=pointer]:
+          - /url: https://resideo.com
+        - link "HoneywellHome.com|" [ref=f10e1714] [cursor=pointer]:
+          - /url: https://honeywellhome.com
+        - link "Privacy Policy|" [ref=f10e1715] [cursor=pointer]:
+          - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+        - link "Terms & Conditions|" [ref=f10e1716] [cursor=pointer]:
+          - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+        - link "Order FAQ" [ref=f10e1717] [cursor=pointer]:
+          - /url: https://www.resideo.com/us/en/pro/order-faq/
+      - paragraph [ref=f10e1718]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

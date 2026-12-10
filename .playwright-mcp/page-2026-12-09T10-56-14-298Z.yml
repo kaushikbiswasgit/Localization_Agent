@@ -1,0 +1,110 @@
+- generic [ref=f4e19]:
+  - banner [ref=f4e21]:
+    - generic [ref=f4e23]:
+      - link "Home" [ref=f4e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e30]:
+        - button "header-notifications-inactive" [ref=f4e32] [cursor=pointer]
+        - button "KB" [ref=f4e36] [cursor=pointer]
+  - generic [ref=f4e42]:
+    - navigation "Main navigation" [ref=f4e45]:
+      - list [ref=f4e46]:
+        - listitem [ref=f4e47]:
+          - link "Dashboard" [ref=f4e48] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f4e49]:
+          - link "Customer Accounts" [ref=f4e50] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f4e52]:
+          - link "Manage Company" [ref=f4e53] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f4e55]:
+          - link "Marketing" [ref=f4e56] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f4e58]:
+          - link "Tools" [ref=f4e59] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f4e61]:
+          - link "Services" [ref=f4e62] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f4e63]:
+          - link "Business Intelligence" [ref=f4e64] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f4e65]:
+          - link "Training & Support" [ref=f4e66] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f4e251]:
+      - heading "Training & Support" [level=1] [ref=f4e252]
+      - main [ref=f4e253]:
+        - generic [ref=f4e254]:
+          - generic [ref=f4e255]:
+            - generic [ref=f4e256]:
+              - heading "Resideo Academy" [level=2] [ref=f4e257]
+              - generic [ref=f4e258]: The right training for the right job, delivered the right way. Resideo Academy supports HVAC, plumbing, and security professionals with hands-on training and demonstrations.
+            - link "Go to Training" [ref=f4e259] [cursor=pointer]:
+              - /url: https://academy.resideo.com/
+          - generic [ref=f4e260]:
+            - heading "Support Resources" [level=2] [ref=f4e261]
+            - generic [ref=f4e262]:
+              - heading "Pro-IQ HVAC Service Support" [level=3] [ref=f4e263]
+              - link "1-855-539-4373" [ref=f4e264] [cursor=pointer]:
+                - /url: tel:18555394373
+              - link "ProIQsupport@resideo.com" [ref=f4e265] [cursor=pointer]:
+                - /url: mailto:ProIQsupport@resideo.com?subject=Pro-IQ HVAC Service Support
+              - generic [ref=f4e266]: Monday - Friday
+              - generic [ref=f4e267]: 8:00AM - 5:30PM CT
+              - link "HVAC Support Resources" [ref=f4e268] [cursor=pointer]:
+                - /url: https://www.resideo.com/us/en/pro/HVAC/
+            - generic [ref=f4e269]:
+              - heading "Pro-IQ Security Service Support" [level=3] [ref=f4e270]
+              - link "1-800-645-7492" [ref=f4e271] [cursor=pointer]:
+                - /url: tel:18006457492
+              - link "ProIQsupport@resideo.com" [ref=f4e272] [cursor=pointer]:
+                - /url: mailto:ProIQsupport@resideo.com?subject=Pro-IQ Security Service Support
+              - generic [ref=f4e273]: Monday - Friday
+              - generic [ref=f4e274]: 7:30AM - 7:30PM CT
+              - link "Security Support Resources" [ref=f4e275] [cursor=pointer]:
+                - /url: https://www.resideo.com/us/en/pro/Security-dealer/
+        - heading "Frequently Asked Questions" [level=2] [ref=f4e276]
+        - generic [ref=f4e277]:
+          - generic [ref=f4e278]:
+            - heading [level=3] [ref=f4e279]:
+              - button "What is Homeowner App Branding?" [expanded] [ref=f4e280] [cursor=pointer]
+            - list [ref=f4e308]:
+              - listitem [ref=f4e309]:
+                - generic [ref=f4e310]: The Homeowner App Branding service allows your Brand to be front and center while your customer views their connected devices in their Resideo App.
+          - generic [ref=f4e282]:
+            - heading [level=3] [ref=f4e283]:
+              - button "What if my Homeowners aren't using the Resideo App?" [expanded] [ref=f4e284] [cursor=pointer]
+            - list [ref=f4e313]:
+              - listitem [ref=f4e314]:
+                - generic [ref=f4e315]: All legacy devices using the Total Connect Comfort (TCC) App are now able to import their thermostat into the Resideo App. Click link1 to find out more
+          - generic [ref=f4e286]:
+            - heading [level=3] [ref=f4e287]:
+              - button "As an HVAC Contractor, how do I associate my brand to my customers?" [expanded] [active] [ref=f4e288] [cursor=pointer]
+            - list [ref=f4e318]:
+              - listitem [ref=f4e319]:
+                - generic [ref=f4e320]: Within the Pro Portal during onboarding, you will provide your preferred logo, website address, and customer support phone number.
+              - listitem [ref=f4e321]:
+                - generic [ref=f4e322]: As your field technicians install new Resideo WiFi thermostats using the Resideo Pro App, your business will be linked to each home automatically within Resideo’s cloud. We’ll keep track of the devices in your homes for you, allowing you to keep in contact with your customers more seamlessly.
+          - heading [level=3] [ref=f4e291]:
+            - button "What if I have more than one branch location?" [ref=f4e292] [cursor=pointer]
+          - heading [level=3] [ref=f4e295]:
+            - button "What is the cost of the Homeowner App Branding service and how will I be billed?" [ref=f4e296] [cursor=pointer]
+          - heading [level=3] [ref=f4e299]:
+            - button "What happens if I cancel my subscription?" [ref=f4e300] [cursor=pointer]
+          - heading [level=3] [ref=f4e303]:
+            - button "Will my homeowners have the option to decline or turn off the service?" [ref=f4e304] [cursor=pointer]
+  - contentinfo [ref=f4e176]:
+    - paragraph [ref=f4e177]:
+      - link "Resideo.com|" [ref=f4e178] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e179] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f4e180] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f4e181] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f4e182] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e183]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

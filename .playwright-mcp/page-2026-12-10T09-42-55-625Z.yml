@@ -1,0 +1,125 @@
+- generic [ref=f10e1585]:
+  - banner [ref=f10e1587]:
+    - generic [ref=f10e1589]:
+      - link "Home" [ref=f10e1590] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f10e1596]:
+        - button "header-notifications-inactive" [ref=f10e1598] [cursor=pointer]
+        - button "KB" [ref=f10e1602] [cursor=pointer]
+  - generic [ref=f10e1608]:
+    - navigation "Main navigation" [ref=f10e1611]:
+      - list [ref=f10e1612]:
+        - listitem [ref=f10e1613]:
+          - link "Dashboard" [ref=f10e1614] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f10e1615]:
+          - link "Customer Accounts" [ref=f10e1616] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+          - list [ref=f10e1618]:
+            - listitem [ref=f10e1619]:
+              - link "Account Lookup" [ref=f10e1620] [cursor=pointer]:
+                - /url: /mybusiness/customers/account-lookup
+            - listitem [ref=f10e1621]:
+              - link "Customer Alerts" [ref=f10e1622] [cursor=pointer]:
+                - /url: /mybusiness/alerts/dashboard
+            - listitem [ref=f10e1623]:
+              - link "Device Lookup" [ref=f10e1624] [cursor=pointer]:
+                - /url: /mybusiness/customers/device-lookup
+        - listitem [ref=f10e1625]:
+          - link "Manage Company" [ref=f10e1626] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f10e1628]:
+          - link "Marketing" [ref=f10e1629] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f10e1631]:
+          - link "Tools" [ref=f10e1632] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f10e1634]:
+          - link "Services" [ref=f10e1635] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f10e1636]:
+          - link "Business Intelligence" [ref=f10e1637] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f10e1638]:
+          - link "Training & Support" [ref=f10e1639] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f10e1640]:
+      - generic [ref=f10e2421]:
+        - heading "Customer Alerts" [level=1] [ref=f10e2423]
+        - generic [ref=f10e2424]:
+          - generic [ref=f10e2426]:
+            - generic [ref=f10e2427]: Branches
+            - generic [ref=f10e2428]:
+              - log [ref=f10e2430]
+              - generic [ref=f10e2612]:
+                - text: All Branches
+                - combobox "Branches" [ref=f10e2613]
+          - button "Alert Settings" [ref=f10e2439] [cursor=pointer]
+      - list [ref=f10e2445]:
+        - listitem "Active" [ref=f10e2446]:
+          - link "Active" [ref=f10e2448] [cursor=pointer]:
+            - /url: /mybusiness/alerts/dashboard
+        - listitem "Flagged" [ref=f10e2449]:
+          - link "Flagged" [ref=f10e2451] [cursor=pointer]:
+            - /url: /mybusiness/alerts/dashboard/flagged
+        - listitem "Dismissed" [ref=f10e2452]:
+          - link "Dismissed" [active] [ref=f10e2454] [cursor=pointer]:
+            - /url: /mybusiness/alerts/dashboard/dismissed
+      - generic [ref=f10e2455]:
+        - generic [ref=f10e2614]:
+          - heading "Dismissed Alerts" [level=3] [ref=f10e2615]
+          - img [ref=f10e2617] [cursor=pointer]
+          - tooltip "Data stored for 30 days, then moved to Customer’s Alert History."
+        - generic [ref=f10e2620]:
+          - generic [ref=f10e2621]:
+            - button "0 Urgent" [ref=f10e2622] [cursor=pointer]:
+              - generic [ref=f10e2623]: "0"
+              - generic [ref=f10e2624]: Urgent
+            - button "0 Warning" [ref=f10e2629] [cursor=pointer]:
+              - generic [ref=f10e2630]: "0"
+              - generic [ref=f10e2631]: Warning
+            - button "0 Notice" [ref=f10e2636] [cursor=pointer]:
+              - generic [ref=f10e2637]: "0"
+              - generic [ref=f10e2638]: Notice
+          - generic [ref=f10e2643]:
+            - paragraph [ref=f10e2645]: Recent Activity
+            - generic [ref=f10e2646]:
+              - generic [ref=f10e2647]:
+                - generic [ref=f10e2648]: "0"
+                - generic [ref=f10e2649]: Total Dismissed
+              - generic [ref=f10e2650]:
+                - generic [ref=f10e2651]: "0"
+                - generic [ref=f10e2652]: Dismissed in Last 24 Hours
+              - generic [ref=f10e2653]:
+                - generic [ref=f10e2654]: "0"
+                - generic [ref=f10e2655]: Dismissed in Last 7 Days
+        - generic [ref=f10e2656]:
+          - table [ref=f10e2660]:
+            - rowgroup [ref=f10e2661]:
+              - row [ref=f10e2662]:
+                - columnheader "Row selection" [ref=f10e2663]:
+                  - generic [ref=f10e2664] [cursor=pointer]:
+                    - checkbox "Select all rows"
+                - columnheader "Severity" [ref=f10e2669] [cursor=pointer]:
+                  - button "Severity" [ref=f10e2670]
+                - columnheader "Alert" [ref=f10e2671]
+                - columnheader "Customer" [ref=f10e2672] [cursor=pointer]:
+                  - button "Customer" [ref=f10e2673]
+                - columnheader "Branch" [ref=f10e2674]
+                - columnheader "Dismissed by" [ref=f10e2675]
+                - columnheader [ref=f10e2676]
+            - rowgroup
+          - heading "No Alerts Available" [level=3] [ref=f10e2682]
+  - contentinfo [ref=f10e1711]:
+    - paragraph [ref=f10e1712]:
+      - link "Resideo.com|" [ref=f10e1713] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f10e1714] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f10e1715] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f10e1716] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f10e1717] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f10e1718]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

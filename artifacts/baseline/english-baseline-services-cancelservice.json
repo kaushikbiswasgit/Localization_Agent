@@ -1,0 +1,169 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": [
+      "Services - Cancel Service"
+    ],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-09T17:30:00.000+05:30",
+    "approvedAt": "2026-12-09T17:30:00.000+05:30",
+    "validation": {
+      "sourceLanguageVerified": true,
+      "screenCoverage": "complete",
+      "duplicateReview": "completed",
+      "screenshotRequired": true,
+      "screenshotEvidenceCollected": true
+    },
+    "limitations": [
+      "Application version or build identifier was not exposed in the inspected UI.",
+      "This baseline focuses on the 'Cancel Service' confirmation dialog reached via Services > Manage Service > Cancel Service; the underlying Manage Service page content is already covered by the existing 'Manage Service' baseline (english-baseline-manageservice.json) and was not re-captured here to avoid duplication.",
+      "The subscription plan name ('Pro IQ\u2122 Analyze') and the service end date ('Dec 22, 2026') shown in the dialog's intro text are dynamic, account-specific values captured as rendered.",
+      "Selecting the 'Other (please specify)' reason checkbox did not reveal any additional free-text field in this build; only the existing optional Comments box remained available.",
+      "The 'CANCEL SERVICE' button remained disabled throughout inspection since no cancellation reason was submitted; the cancellation flow was not completed, to avoid actually cancelling the test account's subscription.",
+      "The user avatar/initials button in the global header was excluded as account-specific data."
+    ]
+  },
+  "screens": [
+    {
+      "screenId": "services-cancelservice",
+      "screenName": "Services - Cancel Service",
+      "screenUrl": "https://pro.stage.resideo.com/billing/manage-plan/51304464538",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Dialog title",
+          "elementType": "heading",
+          "sourceText": "Cancel Service",
+          "accessibleName": "Cancel Service",
+          "placeholder": null,
+          "context": "Title of the Cancel Service confirmation dialog.",
+          "screenshotReference": "artifacts/baseline/services-cancelservice-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Close dialog",
+          "elementType": "button",
+          "sourceText": "\u00d7",
+          "accessibleName": "\u00d7",
+          "placeholder": null,
+          "context": "Close icon button in the dialog header.",
+          "screenshotReference": "artifacts/baseline/services-cancelservice-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancellation intro text",
+          "elementType": "text",
+          "sourceText": "We're sorry you are thinking of canceling. If you choose to proceed {servicePlanName} will be removed from all customer locations. You will have access to {servicePlanName} until {serviceEndDate}.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Templated introductory text in the dialog. In this capture, '{servicePlanName}' (rendered in bold, twice) was 'Pro IQ\u2122 Analyze' and '{serviceEndDate}' (rendered in bold) was 'Dec 22, 2026'; both are dynamic, account-specific values whose structure is preserved.",
+          "screenshotReference": "artifacts/baseline/services-cancelservice-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancellation reason prompt",
+          "elementType": "text",
+          "sourceText": "Before you go, we would like to know why you are canceling.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Prompt text above the cancellation reason checkboxes.",
+          "screenshotReference": "artifacts/baseline/services-cancelservice-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Reason checkbox - no longer using",
+          "elementType": "checkbox",
+          "sourceText": "I am no longer using this service.",
+          "accessibleName": "I am no longer using this service.",
+          "placeholder": null,
+          "context": "Cancellation reason option in the dialog.",
+          "screenshotReference": "artifacts/baseline/services-cancelservice-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Reason checkbox - too expensive",
+          "elementType": "checkbox",
+          "sourceText": "Too Expensive",
+          "accessibleName": "Too Expensive",
+          "placeholder": null,
+          "context": "Cancellation reason option in the dialog.",
+          "screenshotReference": "artifacts/baseline/services-cancelservice-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Reason checkbox - technical issues",
+          "elementType": "checkbox",
+          "sourceText": "Technical issues",
+          "accessibleName": "Technical issues",
+          "placeholder": null,
+          "context": "Cancellation reason option in the dialog.",
+          "screenshotReference": "artifacts/baseline/services-cancelservice-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Reason checkbox - temporary",
+          "elementType": "checkbox",
+          "sourceText": "Temporary, I will be back.",
+          "accessibleName": "Temporary, I will be back.",
+          "placeholder": null,
+          "context": "Cancellation reason option in the dialog.",
+          "screenshotReference": "artifacts/baseline/services-cancelservice-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Reason checkbox - other",
+          "elementType": "checkbox",
+          "sourceText": "Other (please specify)",
+          "accessibleName": "Other (please specify)",
+          "placeholder": null,
+          "context": "Cancellation reason option in the dialog. Selecting this option did not reveal an additional free-text field in this build.",
+          "screenshotReference": "artifacts/baseline/services-cancelservice-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Comments label",
+          "elementType": "label",
+          "sourceText": "Comments (optional)",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label for the optional comments textbox in the dialog.",
+          "screenshotReference": "artifacts/baseline/services-cancelservice-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Comments textbox",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "We value your opinion and would appreciate any feedback you could provide.",
+          "placeholder": "We value your opinion and would appreciate any feedback you could provide.",
+          "context": "Optional free-text feedback box in the dialog.",
+          "screenshotReference": "artifacts/baseline/services-cancelservice-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Back",
+          "elementType": "button",
+          "sourceText": "Back",
+          "accessibleName": "Back",
+          "placeholder": null,
+          "context": "Action button to dismiss the dialog without cancelling.",
+          "screenshotReference": "artifacts/baseline/services-cancelservice-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancel Service confirm",
+          "elementType": "button",
+          "sourceText": "CANCEL SERVICE",
+          "accessibleName": "CANCEL SERVICE",
+          "placeholder": null,
+          "context": "Primary confirmation button in the dialog; remains disabled until a cancellation reason is selected.",
+          "screenshotReference": "artifacts/baseline/services-cancelservice-dialog.png"
+        }
+      ]
+    }
+  ]
+}

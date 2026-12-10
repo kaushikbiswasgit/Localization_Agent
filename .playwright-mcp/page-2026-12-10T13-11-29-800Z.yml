@@ -1,0 +1,117 @@
+- generic [ref=f24e19]:
+  - banner [ref=f24e21]:
+    - generic [ref=f24e23]:
+      - link "Home" [ref=f24e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f24e30]:
+        - button "header-notifications-inactive" [ref=f24e32] [cursor=pointer]
+        - button "KB" [ref=f24e36] [cursor=pointer]
+  - generic [ref=f24e42]:
+    - navigation "Main navigation" [ref=f24e45]:
+      - list [ref=f24e46]:
+        - listitem [ref=f24e47]:
+          - link "Dashboard" [ref=f24e48] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f24e49]:
+          - link "Customer Accounts" [ref=f24e50] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f24e52]:
+          - link "Manage Company" [ref=f24e53] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+          - list [ref=f24e55]:
+            - listitem [ref=f24e56]:
+              - link "Company Info" [ref=f24e57] [cursor=pointer]:
+                - /url: /mybusiness/company/contact
+            - listitem [ref=f24e58]:
+              - link "Employees" [ref=f24e59] [cursor=pointer]:
+                - /url: /mybusiness/company/employees
+            - listitem [ref=f24e60]:
+              - link "Integrations" [ref=f24e61] [cursor=pointer]:
+                - /url: /mybusiness/integrations
+            - listitem [ref=f24e62]:
+              - link "Partners" [ref=f24e63] [cursor=pointer]:
+                - /url: /mybusiness/company/partners
+        - listitem [ref=f24e64]:
+          - link "Marketing" [ref=f24e65] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f24e67]:
+          - link "Tools" [ref=f24e68] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f24e70]:
+          - link "Services" [ref=f24e71] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f24e72]:
+          - link "Business Intelligence" [ref=f24e73] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f24e74]:
+          - link "Training & Support" [ref=f24e75] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f24e76]:
+      - generic [ref=f24e4328]:
+        - generic [ref=f24e4330]:
+          - heading "Employees" [level=1] [ref=f24e4331]
+          - paragraph [ref=f24e4332]: Manage employee access across all statuses—active, invited, archived, and pending requests.
+        - list [ref=f24e4334]:
+          - listitem "Active" [ref=f24e4335]:
+            - link "Active" [ref=f24e4337] [cursor=pointer]:
+              - /url: /mybusiness/company/employees
+          - listitem "Invited" [ref=f24e4338]:
+            - link "Invited" [ref=f24e4340] [cursor=pointer]:
+              - /url: /mybusiness/company/employees/invited
+          - listitem "Archived" [ref=f24e4341]:
+            - link "Archived" [ref=f24e4343] [cursor=pointer]:
+              - /url: /mybusiness/company/employees/archived
+          - listitem "Requested Access" [ref=f24e4344]:
+            - link "Requested Access" [ref=f24e4346] [cursor=pointer]:
+              - /url: /mybusiness/company/employees/requested
+      - main [ref=f24e4348]:
+        - generic [ref=f24e4349]:
+          - generic [ref=f24e4350]:
+            - generic [ref=f24e4351]:
+              - heading "Invited Employees" [level=2] [ref=f24e4352]
+              - button "Invite Employee" [ref=f24e4353] [cursor=pointer]
+            - generic [ref=f24e4357]:
+              - generic [ref=f24e4359]:
+                - textbox "Search" [ref=f24e4360]
+                - button "Search" [ref=f24e4361] [cursor=pointer]
+              - button "Filters" [ref=f24e4364] [cursor=pointer]
+          - table [ref=f24e4371]:
+            - rowgroup [ref=f24e4372]:
+              - row [ref=f24e4373]:
+                - columnheader "Email" [ref=f24e4374] [cursor=pointer]:
+                  - button "Email" [ref=f24e4375]
+                - columnheader "Phone" [ref=f24e4376]
+                - columnheader "Invite Type" [ref=f24e4377]
+                - columnheader "Role" [ref=f24e4378]
+                - columnheader "Branch" [ref=f24e4379]
+                - columnheader "Sent" [ref=f24e4380] [cursor=pointer]:
+                  - button "Sent" [ref=f24e4381]
+                - columnheader "Expires" [ref=f24e4382] [cursor=pointer]:
+                  - button "Expires" [ref=f24e4383]
+                - columnheader "Actions" [ref=f24e4384]
+            - rowgroup [ref=f24e4385]:
+              - row [ref=f24e4386]:
+                - cell "kaushik.biswas+newemp@resideo.com" [ref=f24e4387]
+                - cell "- -" [ref=f24e4389]
+                - cell "Email" [ref=f24e4391]
+                - cell "Admin" [ref=f24e4392]
+                - cell "New branch" [ref=f24e4394]
+                - cell "10/26/2026" [ref=f24e4397]
+                - cell "11/2/2026" [ref=f24e4399]
+                - cell "Resend Cancel" [ref=f24e4401]:
+                  - generic [ref=f24e4402]:
+                    - button "Resend" [ref=f24e4403] [cursor=pointer]
+                    - generic [ref=f24e4404]: Cancel
+  - contentinfo [ref=f24e187]:
+    - paragraph [ref=f24e188]:
+      - link "Resideo.com|" [ref=f24e189] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f24e190] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f24e191] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f24e192] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f24e193] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f24e194]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

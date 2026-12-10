@@ -23,8 +23,7 @@ You must never use translated content as the source baseline.
 Before execution, read:
 
 1. `config/applications.json`
-2. `config/locales.json`
-3. `config/rules.json`
+2. `config/screens.json`
 
 Use these files to determine:
 
@@ -42,7 +41,7 @@ If the source language is not English or required configuration is missing, stop
 
 Save the generated baseline to:
 
-`artifacts/baseline/english-baseline-businessintelligenceproiqcustomers.json`
+`artifacts/baseline/english-baseline-manage-company-audit-log.json`
 
 The baseline must follow this JSON structure:
 
@@ -52,7 +51,7 @@ The baseline must follow this JSON structure:
     "applicationUrl": "https://pro.stage.resideo.com/",
     "sourceLanguage": "en",
     "sourceLanguageName": "English",
-    "testingScope": ["Business Intelligence - ProIQ Customers"],
+    "testingScope": ["Manage Company - Audit Log"],
     "baselineStatus": "PENDING_REVIEW",
     "applicationVersion": null,
     "generatedAt": null,
@@ -60,15 +59,15 @@ The baseline must follow this JSON structure:
   },
   "screens": [
     {
-      "screenId": "businessintelligence-proiqcustomers",
-      "screenName": "Business Intelligence - ProIQ Customers",
+      "screenId": "manage-company-audit-log",
+      "screenName": "Manage Company - Audit Log",
       "elements": [
         {
           "elementId": null,
-          "elementName": null,
-          "elementType": null,
-          "sourceText": null,
-          "accessibleName": null,
+          "elementName": "Manage Company - Audit Log",
+          "elementType": "heading",
+          "sourceText": "Manage Company - Audit Log",
+          "accessibleName": "Manage Company - Audit Log",
           "placeholder": null,
           "context": null,
           "screenshotReference": null
@@ -131,7 +130,7 @@ Verify the language before capturing every configured screen.
 
 ## 7. Testing Scope
 
-Explore only the screens configured in `config/applications.json`. and follow the steps mentioned in `config/screens.json`.
+Explore only the screens configured in `config/applications.json` and follow the steps mentioned in `config/screens.json`.
 
 For each screen:
 

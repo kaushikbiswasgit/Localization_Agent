@@ -1,0 +1,391 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": ["Manage Company - Add Branch"],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-10T18:17:00+05:30",
+    "approvedAt": "2026-12-10T18:17:00+05:30"
+  },
+  "screens": [
+    {
+      "screenId": "manage-company-add-branch",
+      "screenName": "Manage Company - Add Branch",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Manage Company Navigation Link",
+          "elementType": "link",
+          "sourceText": "Manage Company",
+          "accessibleName": "Manage Company",
+          "placeholder": null,
+          "context": "Sidebar Main Navigation",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-company-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Company Info Sub-navigation Link",
+          "elementType": "link",
+          "sourceText": "Company Info",
+          "accessibleName": "Company Info",
+          "placeholder": null,
+          "context": "Sidebar sub-navigation under Manage Company",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-company-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Company Name Heading",
+          "elementType": "heading",
+          "sourceText": "Test 22 oct stage",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Company Info page header (company-specific name; captured as-is from the test account, not a static UI label)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-company-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Edit Company Button",
+          "elementType": "button",
+          "sourceText": "Edit",
+          "accessibleName": "Edit",
+          "placeholder": null,
+          "context": "Company Info page header, next to company name",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-company-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Company Address Field Label",
+          "elementType": "label",
+          "sourceText": "Address",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Company Info page, company contact details block",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-company-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Company Phone Field Label",
+          "elementType": "label",
+          "sourceText": "Phone",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Company Info page, company contact details block",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-company-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branches Tab",
+          "elementType": "tab",
+          "sourceText": "Branches",
+          "accessibleName": "Branches",
+          "placeholder": null,
+          "context": "Company Info page tab navigation (Branches / Audit Log)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-company-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Audit Log Tab",
+          "elementType": "tab",
+          "sourceText": "Audit Log",
+          "accessibleName": "Audit Log",
+          "placeholder": null,
+          "context": "Company Info page tab navigation (Branches / Audit Log)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-company-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branches Section Heading",
+          "elementType": "heading",
+          "sourceText": "Branches",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Main content area heading above the branches list",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-company-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Branch Button",
+          "elementType": "button",
+          "sourceText": "Add Branch",
+          "accessibleName": "Add Branch",
+          "placeholder": null,
+          "context": "Branches section header, opens the Add Branch dialog",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-company-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch Search Field",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Search by Branch Name",
+          "placeholder": "Search by Branch Name",
+          "context": "Branches section toolbar, above the branch cards",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-company-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search Button",
+          "elementType": "button",
+          "sourceText": "Search",
+          "accessibleName": "Search",
+          "placeholder": null,
+          "context": "Branches section toolbar, next to the branch search field",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-company-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Table View Toggle Button",
+          "elementType": "button",
+          "sourceText": "Table",
+          "accessibleName": "Table",
+          "placeholder": null,
+          "context": "Branches section toolbar, toggles between card and table view",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-company-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch Card Status Badge",
+          "elementType": "label",
+          "sourceText": "Service Setup Incomplete",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Status badge shown on branch cards (e.g. Branch 2, Branch 3) when service setup is not complete",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-company-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch Card View Button",
+          "elementType": "button",
+          "sourceText": "View",
+          "accessibleName": "View",
+          "placeholder": null,
+          "context": "Each branch card in the Branches list",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-company-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Branch Dialog Title",
+          "elementType": "heading",
+          "sourceText": "Add Branch",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Title of the modal dialog opened by clicking Add Branch",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Branch Dialog Close Button",
+          "elementType": "button",
+          "sourceText": "×",
+          "accessibleName": "×",
+          "placeholder": null,
+          "context": "Top-right close ('X') control of the Add Branch dialog",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch Name Field Label",
+          "elementType": "label",
+          "sourceText": "Name *",
+          "accessibleName": "Name *",
+          "placeholder": null,
+          "context": "Add Branch dialog, first field (required, indicated by asterisk)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch Name Input",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Name *",
+          "placeholder": "Branch Name",
+          "context": "Add Branch dialog, text input under the Name * label",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Address Field Label",
+          "elementType": "label",
+          "sourceText": "Address *",
+          "accessibleName": "Address *",
+          "placeholder": null,
+          "context": "Add Branch dialog, required field label for the address lookup control",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": "address1",
+          "elementName": "Address Autocomplete Input",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Address *",
+          "placeholder": null,
+          "context": "Add Branch dialog; implemented as a Google Places autocomplete web component (<gmp-place-autocomplete id=\"address1\">) with no static placeholder text exposed in the accessibility tree",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Suite Field Label",
+          "elementType": "label",
+          "sourceText": "Suite (optional)",
+          "accessibleName": "Suite (optional)",
+          "placeholder": null,
+          "context": "Add Branch dialog, optional field label",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Suite Input",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Suite (optional)",
+          "placeholder": null,
+          "context": "Add Branch dialog, text input under the Suite (optional) label; no placeholder text present",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Zip / Postal Code Field Label",
+          "elementType": "label",
+          "sourceText": "Zip / Postal Code *",
+          "accessibleName": "Zip / Postal Code *",
+          "placeholder": null,
+          "context": "Add Branch dialog, required field label",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Zip / Postal Code Input",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Zip / Postal Code *",
+          "placeholder": null,
+          "context": "Add Branch dialog, text input under the Zip / Postal Code * label; no placeholder text present",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "City Field Label",
+          "elementType": "label",
+          "sourceText": "City *",
+          "accessibleName": "City *",
+          "placeholder": null,
+          "context": "Add Branch dialog, required field label",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "City Input",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "City *",
+          "placeholder": null,
+          "context": "Add Branch dialog, text input under the City * label; no placeholder text present",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "State / Province / Region Field Label",
+          "elementType": "label",
+          "sourceText": "State / Province / Region *",
+          "accessibleName": "State / Province / Region *",
+          "placeholder": null,
+          "context": "Add Branch dialog, required field label for the state dropdown",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "State / Province / Region Dropdown",
+          "elementType": "dropdown",
+          "sourceText": "Select...",
+          "accessibleName": "State / Province / Region *",
+          "placeholder": "Select...",
+          "context": "Add Branch dialog, combobox default/placeholder option text before a state is chosen",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "State / Province / Region Dropdown Options",
+          "elementType": "dropdown-options",
+          "sourceText": "Alabama, Alaska, American Samoa, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, District of Columbia, Florida, Georgia, Guam, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Northern Mariana Islands, Ohio, Oklahoma, Oregon, Pennsylvania, Puerto Rico, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, United States Minor Outlying Islands, United States Virgin Islands, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin, Wyoming",
+          "accessibleName": "State / Province / Region *",
+          "placeholder": null,
+          "context": "Full enumerated list of 57 options in the State / Province / Region dropdown (US states, territories and D.C.); screen reader announced '57 results available. Use Up and Down to choose options, press Enter to select the currently focused option, press Escape to exit the menu, press Tab to select the option and exit the menu.'",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Country Field Label",
+          "elementType": "label",
+          "sourceText": "Country",
+          "accessibleName": "Country",
+          "placeholder": null,
+          "context": "Add Branch dialog, field label (no asterisk; appears pre-filled/non-required to edit)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Country Dropdown Value",
+          "elementType": "dropdown",
+          "sourceText": "United States of America",
+          "accessibleName": "Country",
+          "placeholder": null,
+          "context": "Add Branch dialog, default/pre-selected value of the Country dropdown",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Phone Field Label",
+          "elementType": "label",
+          "sourceText": "Phone *",
+          "accessibleName": "Phone *",
+          "placeholder": null,
+          "context": "Add Branch dialog, required field label",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Phone Input",
+          "elementType": "input",
+          "sourceText": "+1",
+          "accessibleName": "Phone *",
+          "placeholder": "1 (702) 123-4567",
+          "context": "Add Branch dialog, phone number input with pre-filled '+1' country-code prefix text and example-format placeholder",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Phone Country Code Selector Button",
+          "elementType": "button",
+          "sourceText": "United States: + 1",
+          "accessibleName": "United States: + 1",
+          "placeholder": null,
+          "context": "Add Branch dialog, button next to the Phone input for selecting the country calling code",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancel Button",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Add Branch dialog footer, closes the dialog without saving",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Save Button",
+          "elementType": "button",
+          "sourceText": "Save",
+          "accessibleName": "Save",
+          "placeholder": null,
+          "context": "Add Branch dialog footer; disabled by default until required fields (Name, Address, Zip, City, State, Phone) are filled",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-add-branch-form.png"
+        }
+      ]
+    }
+  ]
+}

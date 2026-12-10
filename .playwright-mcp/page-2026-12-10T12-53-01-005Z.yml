@@ -1,0 +1,107 @@
+- generic [ref=f24e19]:
+  - banner [ref=f24e21]:
+    - generic [ref=f24e23]:
+      - link "Home" [ref=f24e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f24e30]:
+        - button "header-notifications-inactive" [ref=f24e32] [cursor=pointer]
+        - button "KB" [ref=f24e36] [cursor=pointer]
+  - generic [ref=f24e42]:
+    - navigation "Main navigation" [ref=f24e45]:
+      - list [ref=f24e46]:
+        - listitem [ref=f24e47]:
+          - link "Dashboard" [ref=f24e48] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f24e49]:
+          - link "Customer Accounts" [ref=f24e50] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f24e52]:
+          - link "Manage Company" [ref=f24e53] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f24e64]:
+          - link "Marketing" [ref=f24e65] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+          - list [ref=f24e778]:
+            - listitem [ref=f24e779]:
+              - link "Brand Profile" [ref=f24e780] [cursor=pointer]:
+                - /url: /mybusiness/services/brand-profile
+            - listitem [ref=f24e781]:
+              - link "Audiences" [ref=f24e782] [cursor=pointer]:
+                - /url: /mybusiness/marketing/audiences
+            - listitem [ref=f24e783]:
+              - link "Campaigns" [ref=f24e784] [cursor=pointer]:
+                - /url: /mybusiness/marketing/campaigns
+        - listitem [ref=f24e67]:
+          - link "Tools" [ref=f24e68] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f24e70]:
+          - link "Services" [ref=f24e71] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f24e72]:
+          - link "Business Intelligence" [ref=f24e73] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f24e74]:
+          - link "Training & Support" [ref=f24e75] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - main [ref=f24e1418]:
+      - generic [ref=f24e1419]:
+        - 'heading "Brand Profile: Branch 2" [level=1] [ref=f24e1420]'
+        - paragraph [ref=f24e1421]: Review your Brand Profile on devices and apps. Make changes and publish when ready.
+      - generic "Select Branch" [ref=f24e1423]:
+        - generic [ref=f24e1424]:
+          - log [ref=f24e1426]
+          - generic [ref=f24e1428]:
+            - generic [ref=f24e1429]: Branch 2
+            - combobox [ref=f24e1431]
+      - generic [ref=f24e1436]:
+        - heading "Brand Profile Not Set Up" [level=2] [ref=f24e1437]
+        - paragraph [ref=f24e1438]: A Brand Profile is required to unlock this page.
+        - button "Start Setup" [ref=f24e1439] [cursor=pointer]
+      - generic [ref=f24e1442]:
+        - heading "Sample Branded Experience:" [level=2] [ref=f24e1444]
+        - list [ref=f24e1446]:
+          - listitem "Mobile Apps" [ref=f24e1447]
+          - listitem "Thermostats" [ref=f24e1450]
+        - heading "Resideo Connect" [level=3] [ref=f24e1453]
+        - generic [ref=f24e1454]:
+          - img [ref=f24e1455]:
+            - img [ref=f24e1457]:
+              - generic [ref=f24e1465]:
+                - generic [ref=f24e1466]:
+                  - generic [ref=f24e1467]: HomeCo
+                  - generic [ref=f24e1468]: Your Custom Message Here
+                - img "HomeCo" [ref=f24e1469]
+          - img [ref=f24e1472]:
+            - img [ref=f24e1474]:
+              - generic [ref=f24e1476]:
+                - generic [ref=f24e1478]:
+                  - generic [ref=f24e1480]: HomeCo
+                  - generic [ref=f24e1481]: Your Custom Message Here
+                - generic [ref=f24e1482]:
+                  - generic [ref=f24e1483]: 5-555-555-5555
+                  - generic [ref=f24e1487]: support@HomeCo.com
+                  - generic [ref=f24e1494]: www.HomeCo.com
+                - generic [ref=f24e1500]: Resources
+        - heading "Resideo Home" [level=3] [ref=f24e1504]
+        - img [ref=f24e1520]:
+          - img [ref=f24e1522]:
+            - generic [ref=f24e1524]:
+              - generic [ref=f24e1527]: Your Custom Message Here
+              - generic [ref=f24e1528]: HomeCo
+              - generic [ref=f24e1529]:
+                - generic [ref=f24e1530]: 5-555-555-5555
+                - generic [ref=f24e1533]: support@HomeCo.com
+                - generic [ref=f24e1539]: www.HomeCo.com
+  - contentinfo [ref=f24e187]:
+    - paragraph [ref=f24e188]:
+      - link "Resideo.com|" [ref=f24e189] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f24e190] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f24e191] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f24e192] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f24e193] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f24e194]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

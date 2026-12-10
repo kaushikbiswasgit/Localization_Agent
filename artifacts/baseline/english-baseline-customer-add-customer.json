@@ -1,0 +1,1088 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": [
+      "Customer - Add Customer"
+    ],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-10T12:54:10.537+05:30",
+    "approvedAt": "2026-12-10T12:54:10.537+05:30",
+    "validation": {
+      "sourceLanguageVerified": true,
+      "screenCoverage": "complete",
+      "duplicateReview": "completed",
+      "screenshotRequired": true,
+      "screenshotEvidenceCollected": true
+    },
+    "limitations": [
+      "This baseline was generated using an already-authenticated browser session (user 'KB') per operator instruction; no login/credential flow was exercised or captured.",
+      "The configured steps were followed in order: 'Click on Customer Account at Sidebar Navigation' (already on Account Lookup), 'Click on Add Customer button', 'Fetch all the text under Customer Info', 'Enter United states customer details under Customer Info', 'Click on Next button', 'Fetch all the text under Location Info', 'Enter United states location details under Location Info', 'Click on Next button', 'Fetch all the text under Review', 'Click on save button', 'Fetch all the default customer details page'.",
+      "A real customer record was created in the staging environment using operator-approved test data (First Name: Kaushik, Last Name: Biswas, Email: kaushik.biswas+baselinetest@resideo.com, Phone: 7716262626, Customer Type: Residential, Street: 123 Main St, City: New York, State: New York, ZIP: 10001, Country: United States). The email and phone are synthetic test data created solely for this baseline run, not real customer PII, but per standard field-level capture rules the actual values entered/displayed (name, email, phone, address) were still excluded from sourceText/context as account-specific data; only reusable labels, headings, buttons and static instructional copy were captured as translatable strings.",
+      "'Location Name' was not specified in the test data provided by the operator; the value 'Kaushik Biswas Residence' was used as a reasonable assumption/default for this required field. This is documented here as an assumption, not a captured baseline string.",
+      "The 'Address' field is a custom autocomplete/typeahead control (not a native textbox) backed by an address-suggestion service. Its live suggestion dropdown (e.g. '123 Main Street, Queens, NY, USA') is dynamic, account/session-independent search-result data tied to the exact characters typed and was not captured as static baseline content; only the field's label and required-marker were captured.",
+      "After entering the address and clicking Next, the application displayed a 'Verify Location Address' dialog because the entered street address could not be verified, offering 'Original Address' and 'Suggested Address' choices. Both option labels and the dialog's static text were captured. The underlying address VALUES shown in that dialog (street/city/zip) are dynamic, account-specific content and were excluded from sourceText; only the static labels/headings were captured. 'Original Address' was selected to proceed, consistent with the operator-supplied test data.",
+      "The address-verification service normalized the typed house number '123 Main St' to '1-23 Main St' in both the 'Original Address' and 'Suggested Address' options; this is a dynamic data artifact of the (stage) verification service and not a static translatable string, so it was not captured as sourceText.",
+      "On the Review step, field VALUES (customer name, email, phone, location name, address) are account-specific data and were excluded from sourceText; only section headings, field labels and button text were captured.",
+      "On the final default customer details page, the customer's name, email, phone, location name, full address, and the embedded Google Map (including its geocoordinates and Google-owned UI text such as 'Keyboard shortcuts', 'Map data \u00a92026 Google', 'Terms', 'Report a map error') were excluded/noted as account-specific or third-party (Google Maps) content respectively; only Resideo-owned static headings, labels, empty-state messages and buttons were captured as baseline strings. Google Maps third-party UI text is listed separately below for transparency but is NOT part of the translatable baseline scope for this application.",
+      "The 'Setup Pro-IQ Services' alert/banner on the customer details page is a conditional/dynamic notification shown only while Pro-IQ activation is incomplete; its text was captured since it is static English copy, but its presence on this screen may vary by account/service state over time.",
+      "The 'Devices' and 'Services' tables on the customer details page were empty for this newly created customer (no devices/services yet); their column headers and empty-state messages were captured, but no row-level data existed to inspect.",
+      "The 'KB' header avatar button (user initials) was excluded as personally identifiable information, consistent with prior baselines.",
+      "No application version, build number, or release identifier was exposed anywhere in the inspected UI; applicationVersion is recorded as null.",
+      "Global header, sidebar navigation, and footer elements were captured once on the first sub-step (Account Lookup entry point) since they are shared chrome visible throughout this screen's multi-step wizard and the resulting customer details page, and were not re-captured per step to avoid duplication.",
+      "This baseline deliberately created one new customer record as instructed; LocaliTest AI must not repeat customer creation during translated-language validation runs of this screen unless separately authorized."
+    ]
+  },
+  "screens": [
+    {
+      "screenId": "customer-add-customer",
+      "screenName": "Customer - Add Customer",
+      "screenUrl": "https://pro.stage.resideo.com/mybusiness/customers/account-lookup/new",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Home",
+          "elementType": "link",
+          "sourceText": "Home",
+          "accessibleName": "Home",
+          "placeholder": null,
+          "context": "Global header logo/home link, visible throughout the Add Customer wizard and customer details page.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Notifications",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "header-notifications-inactive",
+          "placeholder": null,
+          "context": "Global header notification control; no visible text label, only an accessible name that appears to be a technical key rather than user-facing English.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dashboard",
+          "elementType": "link",
+          "sourceText": "Dashboard",
+          "accessibleName": "Dashboard",
+          "placeholder": null,
+          "context": "Main sidebar navigation item.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Accounts",
+          "elementType": "link",
+          "sourceText": "Customer Accounts",
+          "accessibleName": "Customer Accounts",
+          "placeholder": null,
+          "context": "Main sidebar navigation item; expands to show Account Lookup, Customer Alerts, Device Lookup.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Account Lookup",
+          "elementType": "link",
+          "sourceText": "Account Lookup",
+          "accessibleName": "Account Lookup",
+          "placeholder": null,
+          "context": "Sidebar sub-navigation item under Customer Accounts.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Alerts",
+          "elementType": "link",
+          "sourceText": "Customer Alerts",
+          "accessibleName": "Customer Alerts",
+          "placeholder": null,
+          "context": "Sidebar sub-navigation item under Customer Accounts.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device Lookup",
+          "elementType": "link",
+          "sourceText": "Device Lookup",
+          "accessibleName": "Device Lookup",
+          "placeholder": null,
+          "context": "Sidebar sub-navigation item under Customer Accounts.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Manage Company",
+          "elementType": "link",
+          "sourceText": "Manage Company",
+          "accessibleName": "Manage Company",
+          "placeholder": null,
+          "context": "Main sidebar navigation item.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Marketing",
+          "elementType": "link",
+          "sourceText": "Marketing",
+          "accessibleName": "Marketing",
+          "placeholder": null,
+          "context": "Main sidebar navigation item.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Tools",
+          "elementType": "link",
+          "sourceText": "Tools",
+          "accessibleName": "Tools",
+          "placeholder": null,
+          "context": "Main sidebar navigation item.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services",
+          "elementType": "link",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Main sidebar navigation item.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Business Intelligence",
+          "elementType": "link",
+          "sourceText": "Business Intelligence",
+          "accessibleName": "Business Intelligence",
+          "placeholder": null,
+          "context": "Main sidebar navigation item.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Training & Support",
+          "elementType": "link",
+          "sourceText": "Training & Support",
+          "accessibleName": "Training & Support",
+          "placeholder": null,
+          "context": "Main sidebar navigation item.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Account Lookup page heading",
+          "elementType": "heading",
+          "sourceText": "Account Lookup",
+          "accessibleName": "Account Lookup",
+          "placeholder": null,
+          "context": "Page heading on the Account Lookup screen, entry point for this flow.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Customer",
+          "elementType": "button",
+          "sourceText": "Add Customer",
+          "accessibleName": "Add Customer",
+          "placeholder": null,
+          "context": "Button on the Account Lookup page that launches the Add Customer wizard.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Customer wizard heading",
+          "elementType": "heading",
+          "sourceText": "Add Customer",
+          "accessibleName": "Add Customer",
+          "placeholder": null,
+          "context": "Page heading shown across all three steps of the Add Customer wizard (Customer Info, Location Info, Review).",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 1 indicator label",
+          "elementType": "label",
+          "sourceText": "Customer Info",
+          "accessibleName": "Step 1 of 3, Customer Info",
+          "placeholder": null,
+          "context": "Wizard step indicator/stepper label for step 1 of 3.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 2 indicator label",
+          "elementType": "label",
+          "sourceText": "Location Info",
+          "accessibleName": "Step 2 of 3, Location Info",
+          "placeholder": null,
+          "context": "Wizard step indicator/stepper label for step 2 of 3.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 3 indicator label",
+          "elementType": "label",
+          "sourceText": "Review",
+          "accessibleName": "Step 3 of 3, Review",
+          "placeholder": null,
+          "context": "Wizard step indicator/stepper label for step 3 of 3.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Info section heading",
+          "elementType": "heading",
+          "sourceText": "Customer Info",
+          "accessibleName": "Customer Info",
+          "placeholder": null,
+          "context": "Section heading for step 1 of the Add Customer wizard.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Info section instructions",
+          "elementType": "text",
+          "sourceText": "Enter customer details and select their Customer Type.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Instructional subtext directly under the 'Customer Info' heading.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Type field label",
+          "elementType": "label",
+          "sourceText": "Customer Type *",
+          "accessibleName": "Customer Type *",
+          "placeholder": null,
+          "context": "Required-field label for the Customer Type dropdown in Customer Info.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Type - Select... placeholder option",
+          "elementType": "option",
+          "sourceText": "Select...",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Default unselected placeholder option in the Customer Type dropdown.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Type - Residential option",
+          "elementType": "option",
+          "sourceText": "Residential",
+          "accessibleName": "Residential",
+          "placeholder": null,
+          "context": "Selectable option in the Customer Type dropdown; also reused as the Customer Type value label shown later on Review and the customer details page.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Type - Commercial option",
+          "elementType": "option",
+          "sourceText": "Commercial",
+          "accessibleName": "Commercial",
+          "placeholder": null,
+          "context": "Selectable option in the Customer Type dropdown (not selected for this run).",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "First Name field label",
+          "elementType": "label",
+          "sourceText": "First Name *",
+          "accessibleName": "First Name *",
+          "placeholder": null,
+          "context": "Required-field label for the First Name textbox in Customer Info.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Last Name field label",
+          "elementType": "label",
+          "sourceText": "Last Name *",
+          "accessibleName": "Last Name *",
+          "placeholder": null,
+          "context": "Required-field label for the Last Name textbox in Customer Info.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Email field label",
+          "elementType": "label",
+          "sourceText": "Email *",
+          "accessibleName": "Email *",
+          "placeholder": null,
+          "context": "Required-field label for the Email textbox in Customer Info.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Phone field label",
+          "elementType": "label",
+          "sourceText": "Phone",
+          "accessibleName": "Phone",
+          "placeholder": null,
+          "context": "Optional-field label (no asterisk) for the Phone textbox in Customer Info.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Phone field placeholder",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Phone",
+          "placeholder": "1 (702) 123-4567",
+          "context": "Placeholder text shown in the empty Phone input illustrating the expected format.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Phone country code selector",
+          "elementType": "button",
+          "sourceText": "United States: + 1",
+          "accessibleName": "United States: + 1",
+          "placeholder": null,
+          "context": "Country/dialing-code selector button attached to the Phone field; defaulted to United States (+1).",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Phone Number",
+          "elementType": "link",
+          "sourceText": "Add Phone Number",
+          "accessibleName": "Add Phone Number",
+          "placeholder": null,
+          "context": "Link/button under the Phone field to add an additional phone number entry.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancel (Customer Info step)",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Cancel button on the Customer Info step, exits the Add Customer wizard.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Next (Customer Info step)",
+          "elementType": "button",
+          "sourceText": "Next",
+          "accessibleName": "Next",
+          "placeholder": null,
+          "context": "Primary action button on the Customer Info step; disabled until required fields are valid.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-02-customer-info-filled.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Location Info section heading",
+          "elementType": "heading",
+          "sourceText": "Location Info",
+          "accessibleName": "Location Info",
+          "placeholder": null,
+          "context": "Section heading for step 2 of the Add Customer wizard.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Location Info section instructions",
+          "elementType": "text",
+          "sourceText": "Enter customer location details.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Instructional subtext directly under the 'Location Info' heading.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Location Name field label",
+          "elementType": "label",
+          "sourceText": "Location Name *",
+          "accessibleName": "Location Name *",
+          "placeholder": null,
+          "context": "Required-field label for the Location Name textbox in Location Info. No value was supplied in the operator's test data; 'Kaushik Biswas Residence' was used as a documented assumption.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Address field label",
+          "elementType": "label",
+          "sourceText": "Address *",
+          "accessibleName": "Address *",
+          "placeholder": null,
+          "context": "Required-field label for the Address autocomplete control in Location Info.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Address 2 field label",
+          "elementType": "label",
+          "sourceText": "Address 2",
+          "accessibleName": "Address 2",
+          "placeholder": null,
+          "context": "Optional-field label (no asterisk) for the secondary address line in Location Info.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Address 2 field placeholder",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Address 2",
+          "placeholder": "Apartment, unit, suite, or other address details",
+          "context": "Placeholder text shown in the empty Address 2 input.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "City field label",
+          "elementType": "label",
+          "sourceText": "City *",
+          "accessibleName": "City *",
+          "placeholder": null,
+          "context": "Required-field label for the City textbox in Location Info.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "State / Province / Region field label",
+          "elementType": "label",
+          "sourceText": "State / Province / Region *",
+          "accessibleName": "State / Province / Region *",
+          "placeholder": null,
+          "context": "Required-field label for the State/Province/Region dropdown. This dropdown is disabled until a Country is selected.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "State dropdown - Select... placeholder",
+          "elementType": "placeholder",
+          "sourceText": "Select...",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Default unselected placeholder text shown in the State/Province/Region dropdown before a value is chosen.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-09-state-dropdown-check.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "State dropdown - full US state/territory list",
+          "elementType": "option-list",
+          "sourceText": "Alabama, Alaska, American Samoa, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, ... (full US state/territory list; New York selected for this run)",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Scrollable option list of US states/territories in the State/Province/Region dropdown once Country = United States of America is selected. Captured as a representative sample (first visible options plus the selected value); the full list was not exhaustively enumerated as it is a standard, unmodified US state/territory reference list.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-09-state-dropdown-check.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Zip / Postal Code field label",
+          "elementType": "label",
+          "sourceText": "Zip / Postal Code *",
+          "accessibleName": "Zip / Postal Code *",
+          "placeholder": null,
+          "context": "Required-field label for the Zip/Postal Code textbox in Location Info.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Country field label",
+          "elementType": "label",
+          "sourceText": "Country *",
+          "accessibleName": "Country *",
+          "placeholder": null,
+          "context": "Required-field label for the Country dropdown in Location Info; defaulted automatically to 'United States of America' for this account/branch.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Country value - United States of America",
+          "elementType": "option",
+          "sourceText": "United States of America",
+          "accessibleName": "United States of America",
+          "placeholder": null,
+          "context": "Default/selected value of the Country dropdown.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-10-state-filtered.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch field label",
+          "elementType": "label",
+          "sourceText": "Branch *",
+          "accessibleName": "Branch *",
+          "placeholder": null,
+          "context": "Required-field label for the Branch dropdown in Location Info; determines which company branch the new customer/location is assigned to.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch option - Branch 2",
+          "elementType": "option",
+          "sourceText": "Branch 2",
+          "accessibleName": "Branch 2",
+          "placeholder": null,
+          "context": "Pre-selected/default option in the Branch dropdown. Branch names are account-specific/configurable data; captured here as the value present during this run, not as generic reusable UI copy.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch option - Branch 3",
+          "elementType": "option",
+          "sourceText": "Branch 3",
+          "accessibleName": "Branch 3",
+          "placeholder": null,
+          "context": "Additional Branch dropdown option; account-specific/configurable data.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch option - New branch",
+          "elementType": "option",
+          "sourceText": "New branch",
+          "accessibleName": "New branch",
+          "placeholder": null,
+          "context": "Additional Branch dropdown option; appears to be a generic/placeholder branch label rather than purely account-specific data, so captured as reusable copy.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancel (Location Info step)",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Cancel button on the Location Info step, exits the Add Customer wizard.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Previous (Location Info step)",
+          "elementType": "button",
+          "sourceText": "Previous",
+          "accessibleName": "Previous",
+          "placeholder": null,
+          "context": "Button to go back to the Customer Info step.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Next (Location Info step)",
+          "elementType": "button",
+          "sourceText": "Next",
+          "accessibleName": "Next",
+          "placeholder": null,
+          "context": "Primary action button on the Location Info step; disabled until required fields are valid.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-05-location-info-filled.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Verify Location Address dialog title",
+          "elementType": "heading",
+          "sourceText": "Verify Location Address",
+          "accessibleName": "Verify Location Address",
+          "placeholder": null,
+          "context": "Title of the modal dialog shown when the entered address could not be automatically verified.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-11-verify-address-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Verify Location Address dialog close button",
+          "elementType": "button",
+          "sourceText": "×",
+          "accessibleName": "×",
+          "placeholder": null,
+          "context": "Close ('X') button in the top-right corner of the Verify Location Address dialog.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-11-verify-address-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Verify Location Address dialog body message",
+          "elementType": "text",
+          "sourceText": "We are not able to verify the address you provided.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Explanatory message in the Verify Location Address dialog.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-11-verify-address-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Verify Location Address dialog instruction",
+          "elementType": "text",
+          "sourceText": "Choose one of the following:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Instruction text in the Verify Location Address dialog, preceding the two address choice options.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-11-verify-address-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Original Address option label",
+          "elementType": "label",
+          "sourceText": "Original Address",
+          "accessibleName": "Original Address",
+          "placeholder": null,
+          "context": "Label for the first selectable address option (the address as typed by the user) in the Verify Location Address dialog.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-11-verify-address-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Suggested Address option label",
+          "elementType": "label",
+          "sourceText": "Suggested Address",
+          "accessibleName": "Suggested Address",
+          "placeholder": null,
+          "context": "Label for the second selectable address option (the service's corrected suggestion) in the Verify Location Address dialog.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-11-verify-address-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Verify Location Address dialog - Back",
+          "elementType": "button",
+          "sourceText": "Back",
+          "accessibleName": "Back",
+          "placeholder": null,
+          "context": "Button in the Verify Location Address dialog to return to editing the Location Info form without confirming an address choice.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-11-verify-address-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Verify Location Address dialog - Save",
+          "elementType": "button",
+          "sourceText": "Save",
+          "accessibleName": "Save",
+          "placeholder": null,
+          "context": "Confirm button in the Verify Location Address dialog; disabled until one of the two address options is selected.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-11-verify-address-dialog-selected.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review section heading",
+          "elementType": "heading",
+          "sourceText": "Review",
+          "accessibleName": "Review",
+          "placeholder": null,
+          "context": "Section heading for step 3 of the Add Customer wizard.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-12-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review section instructions",
+          "elementType": "text",
+          "sourceText": "Confirm customer information before finalizing the customer account.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Instructional subtext directly under the 'Review' heading.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-12-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Information sub-heading",
+          "elementType": "heading",
+          "sourceText": "Customer Information",
+          "accessibleName": "Customer Information",
+          "placeholder": null,
+          "context": "Sub-section heading on the Review step summarizing the data entered in the Customer Info step.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-12-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Edit (Customer Information section)",
+          "elementType": "button",
+          "sourceText": "Edit",
+          "accessibleName": "Edit",
+          "placeholder": null,
+          "context": "Edit button next to the 'Customer Information' sub-heading on Review; returns to the Customer Info step.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-12-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review - Customer Type value label",
+          "elementType": "label",
+          "sourceText": "Customer Type",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Field label on Review, 'Customer Information' sub-section (value 'Residential' shown beneath; value is reused option text already captured above, not duplicated as account-specific data).",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-12-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review - Customer value label",
+          "elementType": "label",
+          "sourceText": "Customer",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Field label on Review, 'Customer Information' sub-section, above the customer's full name. Name value excluded as account-specific data.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-12-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review - Email value label",
+          "elementType": "label",
+          "sourceText": "Email",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Field label on Review, 'Customer Information' sub-section, above the customer's email address. Email value excluded as account-specific data.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-12-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review - Phone value label",
+          "elementType": "label",
+          "sourceText": "Phone",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Field label on Review, 'Customer Information' sub-section, above the customer's phone number. Phone value excluded as account-specific data.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-12-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Location Information sub-heading",
+          "elementType": "heading",
+          "sourceText": "Location Information",
+          "accessibleName": "Location Information",
+          "placeholder": null,
+          "context": "Sub-section heading on the Review step summarizing the data entered in the Location Info step.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-12-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Edit (Location Information section)",
+          "elementType": "button",
+          "sourceText": "Edit",
+          "accessibleName": "Edit",
+          "placeholder": null,
+          "context": "Edit button next to the 'Location Information' sub-heading on Review; returns to the Location Info step.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-12-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review - Location Name value label",
+          "elementType": "label",
+          "sourceText": "Location Name",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Field label on Review, 'Location Information' sub-section, above the location name value. Value excluded as account-specific data.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-12-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review - Address value label",
+          "elementType": "label",
+          "sourceText": "Address",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Field label on Review, 'Location Information' sub-section, above the full street/city/zip/country address value. Value excluded as account-specific data.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-12-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancel (Review step)",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Cancel button on the Review step, exits the Add Customer wizard.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-12-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Previous (Review step)",
+          "elementType": "button",
+          "sourceText": "Previous",
+          "accessibleName": "Previous",
+          "placeholder": null,
+          "context": "Button to go back to the Location Info step.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-12-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Save (Review step)",
+          "elementType": "button",
+          "sourceText": "Save",
+          "accessibleName": "Save",
+          "placeholder": null,
+          "context": "Final action button on the Review step; submits the new customer record.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-12-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Go Back (customer details page)",
+          "elementType": "button",
+          "sourceText": "Go Back",
+          "accessibleName": "Go Back",
+          "placeholder": null,
+          "context": "Back navigation button on the resulting default customer details page shown after Save.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer name heading (value)",
+          "elementType": "heading",
+          "sourceText": null,
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Page heading on the customer details page displaying the newly created customer's full name; excluded as account-specific personal data (not a static translatable string).",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Options",
+          "elementType": "button",
+          "sourceText": "Options",
+          "accessibleName": "Options",
+          "placeholder": null,
+          "context": "Options/actions control in the customer details page header.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Alerts section heading",
+          "elementType": "heading",
+          "sourceText": "Alerts",
+          "accessibleName": "Alerts",
+          "placeholder": null,
+          "context": "Section heading on the customer details page for customer/device alerts.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Setup Pro-IQ Services alert title",
+          "elementType": "text",
+          "sourceText": "Setup Pro-IQ Services",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Title of a conditional alert banner on the customer details page, shown because Pro-IQ service activation is incomplete for this newly created customer.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Setup Pro-IQ Services alert body",
+          "elementType": "text",
+          "sourceText": "Your Pro-IQ service is not fully activated yet. Finish setting up your service and maximize your impact.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Body copy of the conditional Pro-IQ setup alert banner.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Setup Pro-IQ Services button",
+          "elementType": "button",
+          "sourceText": "Setup Pro-IQ Services",
+          "accessibleName": "Setup Pro-IQ Services",
+          "placeholder": null,
+          "context": "Call-to-action button within the conditional Pro-IQ setup alert banner.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices section heading",
+          "elementType": "heading",
+          "sourceText": "Devices",
+          "accessibleName": "Devices",
+          "placeholder": null,
+          "context": "Section heading on the customer details page listing devices associated with this customer's location.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Device",
+          "elementType": "button",
+          "sourceText": "Add Device",
+          "accessibleName": "Add Device",
+          "placeholder": null,
+          "context": "Button in the Devices section of the customer details page to begin adding a device.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices table - Device Type column header",
+          "elementType": "label",
+          "sourceText": "Device Type",
+          "accessibleName": "Device Type",
+          "placeholder": null,
+          "context": "Column header in the Devices table on the customer details page.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices table - Device Name column header",
+          "elementType": "label",
+          "sourceText": "Device Name",
+          "accessibleName": "Device Name",
+          "placeholder": null,
+          "context": "Column header in the Devices table on the customer details page.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices table - MAC ID column header",
+          "elementType": "label",
+          "sourceText": "MAC ID",
+          "accessibleName": "MAC ID",
+          "placeholder": null,
+          "context": "Column header in the Devices table on the customer details page.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices table - Status column header",
+          "elementType": "label",
+          "sourceText": "Status",
+          "accessibleName": "Status",
+          "placeholder": null,
+          "context": "Column header in the Devices table on the customer details page.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices table - Customer Access column header",
+          "elementType": "label",
+          "sourceText": "Customer Access",
+          "accessibleName": "Customer Access",
+          "placeholder": null,
+          "context": "Column header in the Devices table on the customer details page.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices table empty state",
+          "elementType": "text",
+          "sourceText": "There are no devices associated with this location.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty-state message shown in the Devices table since this newly created customer has no devices yet.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services section heading",
+          "elementType": "heading",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Section heading on the customer details page listing services associated with this customer's location.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table - Service Type column header",
+          "elementType": "label",
+          "sourceText": "Service Type",
+          "accessibleName": "Service Type",
+          "placeholder": null,
+          "context": "Column header in the Services table on the customer details page.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table - Associated Device column header",
+          "elementType": "label",
+          "sourceText": "Associated Device",
+          "accessibleName": "Associated Device",
+          "placeholder": null,
+          "context": "Column header in the Services table on the customer details page.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table - Service Status column header",
+          "elementType": "label",
+          "sourceText": "Service Status",
+          "accessibleName": "Service Status",
+          "placeholder": null,
+          "context": "Column header (with an associated info icon) in the Services table on the customer details page.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table - Customer Consent column header",
+          "elementType": "label",
+          "sourceText": "Customer Consent",
+          "accessibleName": "Customer Consent",
+          "placeholder": null,
+          "context": "Column header (with an associated info icon) in the Services table on the customer details page.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table empty state",
+          "elementType": "text",
+          "sourceText": "There are no services associated with this location.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty-state message shown in the Services table since this newly created customer has no services yet.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-13-customer-details.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resideo.com",
+          "elementType": "link",
+          "sourceText": "Resideo.com|",
+          "accessibleName": "Resideo.com|",
+          "placeholder": null,
+          "context": "Footer corporate link.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "HoneywellHome.com",
+          "elementType": "link",
+          "sourceText": "HoneywellHome.com|",
+          "accessibleName": "HoneywellHome.com|",
+          "placeholder": null,
+          "context": "Footer corporate link.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Privacy Policy",
+          "elementType": "link",
+          "sourceText": "Privacy Policy|",
+          "accessibleName": "Privacy Policy|",
+          "placeholder": null,
+          "context": "Footer legal link.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Terms & Conditions",
+          "elementType": "link",
+          "sourceText": "Terms & Conditions|",
+          "accessibleName": "Terms & Conditions|",
+          "placeholder": null,
+          "context": "Footer legal link.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Order FAQ",
+          "elementType": "link",
+          "sourceText": "Order FAQ",
+          "accessibleName": "Order FAQ",
+          "placeholder": null,
+          "context": "Footer support link.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Copyright notice",
+          "elementType": "text",
+          "sourceText": "\u00a9 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Footer copyright/legal notice text.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-customer-01-account-lookup.png"
+        }
+      ]
+    }
+  ]
+}

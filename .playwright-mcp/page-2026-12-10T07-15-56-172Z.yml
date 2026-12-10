@@ -1,0 +1,38 @@
+- generic [active] [ref=f4e1]:
+  - main [ref=f4e2]:
+    - main [ref=f4e3]:
+      - generic [ref=f4e6]:
+        - generic [ref=f4e7]:
+          - img "Resideo" [ref=f4e8]
+          - heading "Why Create a Passkey?" [level=1] [ref=f4e9]
+        - generic [ref=f4e10]:
+          - generic [ref=f4e11]:
+            - generic [ref=f4e13]:
+              - generic [ref=f4e17]:
+                - paragraph [ref=f4e18]: No need to remember a password
+                - paragraph [ref=f4e19]: With passkeys, you can use things like your fingerprint or face to login.
+              - generic [ref=f4e24]:
+                - paragraph [ref=f4e25]: Works on all of your devices
+                - paragraph [ref=f4e26]: Passkeys will automatically be available across your synced devices.
+              - generic [ref=f4e31]:
+                - paragraph [ref=f4e32]: Keep your account safer
+                - paragraph [ref=f4e33]: Passkeys offer state-of-the-art phishing resistance.
+            - generic [ref=f4e34]:
+              - checkbox "Don't show me this again" [ref=f4e35]
+              - generic [ref=f4e36] [cursor=pointer]: Don't show me this again
+          - button "Create a Passkey" [ref=f4e38] [cursor=pointer]
+          - button "Continue without a Passkey" [ref=f4e42] [cursor=pointer]
+  - contentinfo [ref=f4e43]:
+    - generic [ref=f4e44]:
+      - link "Resideo.com" [ref=f4e45] [cursor=pointer]:
+        - /url: https://resideo.com
+      - text: "|"
+      - link "HoneywellHome.com" [ref=f4e46] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - text: "|"
+      - link "Privacy Policy" [ref=f4e47] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/en/
+      - text: "|"
+      - link "Terms & Conditions" [ref=f4e48] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us/
+    - generic [ref=f4e49]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

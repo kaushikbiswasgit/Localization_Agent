@@ -1,0 +1,411 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": [
+      "Customer - Account Lookup"
+    ],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-10T12:44:42.190+05:30",
+    "approvedAt": "2026-12-10T12:44:42.190+05:30",
+    "validation": {
+      "sourceLanguageVerified": true,
+      "screenCoverage": "complete",
+      "duplicateReview": "completed",
+      "screenshotRequired": true,
+      "screenshotEvidenceCollected": true
+    },
+    "limitations": [
+      "The configured steps were followed: 'Click on Customer Account at Sidebar Navigation' then 'Fetch the text under Account lookup'.",
+      "Both sub-views reachable directly from the Account Lookup landing page (the 'Customers' tab and the 'Companies' tab) were inspected since both render under the same Account Lookup screen/URL path.",
+      "Customer names, email addresses, and customer-specific row values (e.g. the two existing customer records) were excluded as sensitive/account-specific data; only reusable column headers, labels, buttons and empty-state messages were captured.",
+      "'Residential' was captured as a reusable Customer Type classification label rather than account-specific data, consistent with how status labels (e.g. Active/Pending) were treated in prior baselines.",
+      "The 'KB' header avatar button (user initials) was excluded as personally identifiable information.",
+      "'Showing 1 - 2 Items' was captured with its current dynamic counts; the numeric values are expected to vary per account and are not static translatable content themselves, only the surrounding template text is.",
+      "No application version, build number, or release identifier was exposed anywhere in the inspected UI; applicationVersion is recorded as null.",
+      "Global header, sidebar navigation, and footer elements were captured once since they are shared chrome visible throughout the Account Lookup screen and were not duplicated per tab."
+    ]
+  },
+  "screens": [
+    {
+      "screenId": "customer-account-lookup",
+      "screenName": "Customer - Account Lookup",
+      "screenUrl": "https://pro.stage.resideo.com/mybusiness/customers/account-lookup",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Home",
+          "elementType": "link",
+          "sourceText": "Home",
+          "accessibleName": "Home",
+          "placeholder": null,
+          "context": "Global header logo/home link, visible on the Account Lookup screen.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Notifications",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "header-notifications-inactive",
+          "placeholder": null,
+          "context": "Global header notification control; no visible text label was present, only an accessible name.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dashboard",
+          "elementType": "link",
+          "sourceText": "Dashboard",
+          "accessibleName": "Dashboard",
+          "placeholder": null,
+          "context": "Main sidebar navigation item.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Accounts",
+          "elementType": "link",
+          "sourceText": "Customer Accounts",
+          "accessibleName": "Customer Accounts",
+          "placeholder": null,
+          "context": "Main sidebar navigation item; active/current section for the Account Lookup screen.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Account Lookup (sidebar sub-nav)",
+          "elementType": "link",
+          "sourceText": "Account Lookup",
+          "accessibleName": "Account Lookup",
+          "placeholder": null,
+          "context": "Sidebar sub-navigation item under Customer Accounts.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Alerts",
+          "elementType": "link",
+          "sourceText": "Customer Alerts",
+          "accessibleName": "Customer Alerts",
+          "placeholder": null,
+          "context": "Sidebar sub-navigation item under Customer Accounts.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device Lookup",
+          "elementType": "link",
+          "sourceText": "Device Lookup",
+          "accessibleName": "Device Lookup",
+          "placeholder": null,
+          "context": "Sidebar sub-navigation item under Customer Accounts.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Manage Company",
+          "elementType": "link",
+          "sourceText": "Manage Company",
+          "accessibleName": "Manage Company",
+          "placeholder": null,
+          "context": "Main sidebar navigation item.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Marketing",
+          "elementType": "link",
+          "sourceText": "Marketing",
+          "accessibleName": "Marketing",
+          "placeholder": null,
+          "context": "Main sidebar navigation item.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Tools",
+          "elementType": "link",
+          "sourceText": "Tools",
+          "accessibleName": "Tools",
+          "placeholder": null,
+          "context": "Main sidebar navigation item.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services",
+          "elementType": "link",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Main sidebar navigation item.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Business Intelligence",
+          "elementType": "link",
+          "sourceText": "Business Intelligence",
+          "accessibleName": "Business Intelligence",
+          "placeholder": null,
+          "context": "Main sidebar navigation item.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Training & Support",
+          "elementType": "link",
+          "sourceText": "Training & Support",
+          "accessibleName": "Training & Support",
+          "placeholder": null,
+          "context": "Main sidebar navigation item.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Account Lookup",
+          "elementType": "heading",
+          "sourceText": "Account Lookup",
+          "accessibleName": "Account Lookup",
+          "placeholder": null,
+          "context": "Page heading (level 1) for the Account Lookup screen.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Customer",
+          "elementType": "button",
+          "sourceText": "Add Customer",
+          "accessibleName": "Add Customer",
+          "placeholder": null,
+          "context": "Primary action button on the Account Lookup screen header.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customers",
+          "elementType": "tab",
+          "sourceText": "Customers",
+          "accessibleName": "Customers",
+          "placeholder": null,
+          "context": "Tab control on the Account Lookup screen; default selected view listing customer records.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Companies",
+          "elementType": "tab",
+          "sourceText": "Companies",
+          "accessibleName": "Companies",
+          "placeholder": null,
+          "context": "Tab control on the Account Lookup screen; alternate view listing company records.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup-companies.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search field",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Search",
+          "placeholder": "Search",
+          "context": "Search textbox above the Customers/Companies tables on the Account Lookup screen.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "Search",
+          "placeholder": null,
+          "context": "Search submit button adjacent to the search textbox.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Clear search",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "Clear search",
+          "placeholder": null,
+          "context": "Button that appears next to the search textbox once search text has been entered, used to clear the query.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup-no-results.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Name",
+          "elementType": "columnheader",
+          "sourceText": "Name",
+          "accessibleName": "Name",
+          "placeholder": null,
+          "context": "Customers table column header (sortable) on the Account Lookup screen.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Email Address",
+          "elementType": "columnheader",
+          "sourceText": "Email Address",
+          "accessibleName": "Email Address",
+          "placeholder": null,
+          "context": "Customers table column header (sortable) on the Account Lookup screen.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Phone",
+          "elementType": "columnheader",
+          "sourceText": "Phone",
+          "accessibleName": "Phone",
+          "placeholder": null,
+          "context": "Customers table column header (sortable) on the Account Lookup screen.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Type",
+          "elementType": "columnheader",
+          "sourceText": "Customer Type",
+          "accessibleName": "Customer Type",
+          "placeholder": null,
+          "context": "Customers table column header (sortable) on the Account Lookup screen.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Residential",
+          "elementType": "text",
+          "sourceText": "Residential",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer Type classification label shown in the Customers table; a reusable enum-style value rather than account-specific data.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Showing X - Y Items",
+          "elementType": "text",
+          "sourceText": "Showing 1 - 2 Items",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Pagination summary text below the Customers table. The template is 'Showing {start} - {end} Items'; the numeric values (1, 2) are dynamic and were the actual counts at capture time, not static translatable content.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "No customers found.",
+          "elementType": "text",
+          "sourceText": "No customers found.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty-state message shown in the Customers table when a search query returns no matching records.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup-no-results.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Company Name",
+          "elementType": "columnheader",
+          "sourceText": "Company Name",
+          "accessibleName": "Company Name",
+          "placeholder": null,
+          "context": "Companies table column header (sortable) on the Account Lookup screen, Companies tab.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup-companies.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Owner",
+          "elementType": "columnheader",
+          "sourceText": "Owner",
+          "accessibleName": "Owner",
+          "placeholder": null,
+          "context": "Companies table column header (sortable) on the Account Lookup screen, Companies tab.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup-companies.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Location",
+          "elementType": "columnheader",
+          "sourceText": "Location",
+          "accessibleName": "Location",
+          "placeholder": null,
+          "context": "Companies table column header (non-sortable) on the Account Lookup screen, Companies tab.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup-companies.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "No companies found.",
+          "elementType": "text",
+          "sourceText": "No companies found.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty-state message shown in the Companies table; this account currently has no company records.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup-companies.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resideo.com",
+          "elementType": "link",
+          "sourceText": "Resideo.com|",
+          "accessibleName": "Resideo.com|",
+          "placeholder": null,
+          "context": "Footer corporate link.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "HoneywellHome.com",
+          "elementType": "link",
+          "sourceText": "HoneywellHome.com|",
+          "accessibleName": "HoneywellHome.com|",
+          "placeholder": null,
+          "context": "Footer corporate link.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Privacy Policy",
+          "elementType": "link",
+          "sourceText": "Privacy Policy|",
+          "accessibleName": "Privacy Policy|",
+          "placeholder": null,
+          "context": "Footer legal link.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Terms & Conditions",
+          "elementType": "link",
+          "sourceText": "Terms & Conditions|",
+          "accessibleName": "Terms & Conditions|",
+          "placeholder": null,
+          "context": "Footer legal link.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Order FAQ",
+          "elementType": "link",
+          "sourceText": "Order FAQ",
+          "accessibleName": "Order FAQ",
+          "placeholder": null,
+          "context": "Footer support link.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Copyright notice",
+          "elementType": "text",
+          "sourceText": "© 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Footer copyright/legal notice text.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-account-lookup.png"
+        }
+      ]
+    }
+  ]
+}

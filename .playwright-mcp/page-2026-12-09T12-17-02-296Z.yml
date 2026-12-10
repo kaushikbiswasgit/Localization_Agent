@@ -1,0 +1,92 @@
+- generic [ref=f25e3]:
+  - banner [ref=f25e5]:
+    - generic [ref=f25e7]:
+      - link "Home" [ref=f25e8] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f25e14]:
+        - button "header-notifications-inactive" [ref=f25e16] [cursor=pointer]
+        - button "KB" [ref=f25e20] [cursor=pointer]
+  - generic [ref=f25e257]:
+    - navigation "Main navigation" [ref=f25e260]:
+      - list [ref=f25e261]:
+        - listitem [ref=f25e262]:
+          - link "Dashboard" [ref=f25e263] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f25e264]:
+          - link "Customer Accounts" [ref=f25e265] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f25e267]:
+          - link "Manage Company" [ref=f25e268] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f25e270]:
+          - link "Marketing" [ref=f25e271] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f25e273]:
+          - link "Tools" [ref=f25e274] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+          - list [ref=f25e276]:
+            - listitem [ref=f25e277]:
+              - link "Configuration Templates" [ref=f25e278] [cursor=pointer]:
+                - /url: /mybusiness/configuration-templates
+        - listitem [ref=f25e279]:
+          - link "Services" [ref=f25e280] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f25e281]:
+          - link "Business Intelligence" [ref=f25e282] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f25e283]:
+          - link "Training & Support" [ref=f25e284] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f25e285]:
+      - generic [ref=f25e304]:
+        - heading "Add Configuration Template" [level=1] [ref=f25e305]
+        - generic [ref=f25e306]:
+          - generic [ref=f25e307]:
+            - button "Step 1 of 3, Template Info" [ref=f25e308] [cursor=pointer]:
+              - generic [ref=f25e309]: "1"
+            - generic [ref=f25e310]: Template Info
+          - button "Step 2 of 3" [disabled] [ref=f25e312]
+          - button "Step 3 of 3" [disabled] [ref=f25e315]
+      - generic [ref=f25e318]:
+        - generic [ref=f25e319]:
+          - generic [ref=f25e320]: Template Information
+          - generic [ref=f25e321]: Select a device model and create a custom configuration template.
+        - generic [ref=f25e322]:
+          - generic [ref=f25e323]:
+            - generic [ref=f25e324]:
+              - generic [ref=f25e325]: Device Model
+              - generic [ref=f25e326]:
+                - log [ref=f25e328]
+                - generic [ref=f25e330] [cursor=pointer]:
+                  - generic [ref=f25e331]: Select...
+                  - combobox "Device Model" [ref=f25e332]
+            - generic [ref=f25e337]:
+              - generic [ref=f25e338]: Template to Start From
+              - generic:
+                - log
+                - generic:
+                  - generic:
+                    - generic: Default Template
+                    - combobox "Template to Start From" [disabled]
+            - generic [ref=f25e340]:
+              - generic [ref=f25e341]: Template Name
+              - textbox "Template Name" [ref=f25e342]
+            - generic [ref=f25e344]:
+              - generic [ref=f25e345]: Description (optional)
+              - textbox "Description (optional)" [ref=f25e346]
+          - generic [ref=f25e347]:
+            - button "Cancel" [ref=f25e348] [cursor=pointer]
+            - button "Next" [disabled] [ref=f25e350]
+  - contentinfo [ref=f25e121]:
+    - paragraph [ref=f25e122]:
+      - link "Resideo.com|" [ref=f25e123] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f25e124] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f25e125] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f25e126] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f25e127] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f25e128]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

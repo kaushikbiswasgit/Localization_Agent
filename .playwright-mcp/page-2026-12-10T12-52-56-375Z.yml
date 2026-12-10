@@ -1,0 +1,143 @@
+- generic [ref=f24e1]:
+  - generic [ref=f24e19]:
+    - banner [ref=f24e21]:
+      - generic [ref=f24e23]:
+        - link "Home" [ref=f24e24] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f24e30]:
+          - button "header-notifications-inactive" [ref=f24e32] [cursor=pointer]
+          - button "KB" [ref=f24e36] [cursor=pointer]
+    - generic [ref=f24e42]:
+      - navigation "Main navigation" [ref=f24e45]:
+        - list [ref=f24e46]:
+          - listitem [ref=f24e47]:
+            - link "Dashboard" [ref=f24e48] [cursor=pointer]:
+              - /url: /mybusiness/dashboard
+          - listitem [ref=f24e49]:
+            - link "Customer Accounts" [ref=f24e50] [cursor=pointer]:
+              - /url: /mybusiness/customers/account-lookup
+          - listitem [ref=f24e52]:
+            - link "Manage Company" [ref=f24e53] [cursor=pointer]:
+              - /url: /mybusiness/company/contact
+          - listitem [ref=f24e64]:
+            - link "Marketing" [ref=f24e65] [cursor=pointer]:
+              - /url: /mybusiness/services/brand-profile
+            - list [ref=f24e778]:
+              - listitem [ref=f24e779]:
+                - link "Brand Profile" [ref=f24e780] [cursor=pointer]:
+                  - /url: /mybusiness/services/brand-profile
+              - listitem [ref=f24e781]:
+                - link "Audiences" [ref=f24e782] [cursor=pointer]:
+                  - /url: /mybusiness/marketing/audiences
+              - listitem [ref=f24e783]:
+                - link "Campaigns" [ref=f24e784] [cursor=pointer]:
+                  - /url: /mybusiness/marketing/campaigns
+          - listitem [ref=f24e67]:
+            - link "Tools" [ref=f24e68] [cursor=pointer]:
+              - /url: /mybusiness/configuration-templates
+          - listitem [ref=f24e70]:
+            - link "Services" [ref=f24e71] [cursor=pointer]:
+              - /url: /billing/subscription/details
+          - listitem [ref=f24e72]:
+            - link "Business Intelligence" [ref=f24e73] [cursor=pointer]:
+              - /url: /mybusiness/business-intelligence
+          - listitem [ref=f24e74]:
+            - link "Training & Support" [ref=f24e75] [cursor=pointer]:
+              - /url: /mybusiness/training
+      - main [ref=f24e1246]:
+        - generic [ref=f24e1247]:
+          - heading "Brand Profile" [level=1] [ref=f24e1248]
+          - paragraph [ref=f24e1249]: Review your Brand Profile on devices and apps. Make changes and publish when ready.
+        - generic "Select Branch" [ref=f24e1251]:
+          - generic [ref=f24e1252]:
+            - log [ref=f24e1254]: 4 results available.Use Up and Down to choose options, press Enter to select the currently focused option, press Escape to exit the menu, press Tab to select the option and exit the menu.
+            - generic [ref=f24e1256]:
+              - generic [ref=f24e1257]: Test 22 oct stage
+              - combobox [expanded] [active] [ref=f24e1259]
+        - generic [ref=f24e1264]:
+          - generic [ref=f24e1265]:
+            - generic [ref=f24e1266]:
+              - generic [ref=f24e1267]:
+                - heading "Brand Profile" [level=2] [ref=f24e1268]
+                - button "Edit" [ref=f24e1269] [cursor=pointer]
+              - generic [ref=f24e1272]: No Logo
+              - generic [ref=f24e1273]:
+                - generic [ref=f24e1274]:
+                  - generic [ref=f24e1275]: Company Name
+                  - generic [ref=f24e1276]: Test 22 oct stage
+                - generic [ref=f24e1277]:
+                  - generic [ref=f24e1278]: Phone Number
+                  - generic [ref=f24e1279]: +1 (771) 626-2727
+                - generic [ref=f24e1280]:
+                  - generic [ref=f24e1281]: Email
+                  - generic [ref=f24e1282]: hdhdh@gmai.com
+                - generic [ref=f24e1283]:
+                  - generic [ref=f24e1284]: Customer Service Link
+                  - generic [ref=f24e1285]: https://jdfjdj.com
+                - generic [ref=f24e1286]:
+                  - generic [ref=f24e1287]: In-App Scheduling Button
+                  - generic [ref=f24e1288]: https://jdjd.com
+                - generic [ref=f24e1289]:
+                  - generic [ref=f24e1290]: Custom Message
+                  - generic [ref=f24e1291]: Hello
+            - generic [ref=f24e1292]:
+              - generic [ref=f24e1293]:
+                - heading "Service Settings" [level=2] [ref=f24e1294]
+                - button "Edit Service Settings" [ref=f24e1295] [cursor=pointer]
+              - generic [ref=f24e1299]:
+                - generic [ref=f24e1300]: Automatically Apply to
+                - list [ref=f24e1302]:
+                  - listitem [ref=f24e1303]: All Devices
+          - generic [ref=f24e1306]:
+            - generic [ref=f24e1307]:
+              - heading "Preview" [level=2] [ref=f24e1308]
+              - button "Download as PDF" [ref=f24e1309] [cursor=pointer]
+            - list [ref=f24e1314]:
+              - listitem "Mobile Apps" [ref=f24e1315]
+              - listitem "Thermostats" [ref=f24e1318]
+            - heading "Resideo Connect" [level=3] [ref=f24e1321]
+            - generic [ref=f24e1322]:
+              - img [ref=f24e1323]:
+                - img [ref=f24e1325]:
+                  - generic [ref=f24e1334]:
+                    - generic [ref=f24e1335]: Test 22 oct stage
+                    - generic [ref=f24e1336]: Hello
+              - img [ref=f24e1339]:
+                - img [ref=f24e1341]:
+                  - generic [ref=f24e1343]:
+                    - generic [ref=f24e1345]:
+                      - generic [ref=f24e1347]: Test 22 oct stage
+                      - generic [ref=f24e1348]: Hello
+                    - generic [ref=f24e1349]:
+                      - generic [ref=f24e1350]: +1 (771) 626-2727
+                      - generic [ref=f24e1354]: hdhdh@gmai.com
+                      - generic [ref=f24e1361]: https://jdfjdj.com
+                    - generic [ref=f24e1368]: Resources
+            - heading "Resideo Home" [level=3] [ref=f24e1372]
+            - img [ref=f24e1386]:
+              - img [ref=f24e1388]:
+                - generic [ref=f24e1390]:
+                  - generic [ref=f24e1393]: Hello
+                  - generic [ref=f24e1394]: Test 22 oct stage
+                  - generic [ref=f24e1395]:
+                    - generic [ref=f24e1396]: +1 (771) 626-2727
+                    - generic [ref=f24e1399]: hdhdh@gmai.com
+                    - generic [ref=f24e1405]: https://jdfjdj.com
+    - contentinfo [ref=f24e187]:
+      - paragraph [ref=f24e188]:
+        - link "Resideo.com|" [ref=f24e189] [cursor=pointer]:
+          - /url: https://resideo.com
+        - link "HoneywellHome.com|" [ref=f24e190] [cursor=pointer]:
+          - /url: https://honeywellhome.com
+        - link "Privacy Policy|" [ref=f24e191] [cursor=pointer]:
+          - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+        - link "Terms & Conditions|" [ref=f24e192] [cursor=pointer]:
+          - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+        - link "Order FAQ" [ref=f24e193] [cursor=pointer]:
+          - /url: https://www.resideo.com/us/en/pro/order-faq/
+      - paragraph [ref=f24e194]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.
+  - listbox [ref=f24e1413]:
+    - option "Branch 2" [ref=f24e1414]
+    - option "Branch 3" [ref=f24e1415]
+    - option "New branch" [ref=f24e1416]
+    - option "Test 22 oct stage" [selected] [ref=f24e1417]

@@ -1,0 +1,112 @@
+- generic [ref=f24e19]:
+  - banner [ref=f24e21]:
+    - generic [ref=f24e23]:
+      - link "Home" [ref=f24e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f24e30]:
+        - button "header-notifications-inactive" [ref=f24e32] [cursor=pointer]
+        - button "KB" [ref=f24e36] [cursor=pointer]
+  - generic [ref=f24e42]:
+    - navigation "Main navigation" [ref=f24e45]:
+      - list [ref=f24e46]:
+        - listitem [ref=f24e47]:
+          - link "Dashboard" [ref=f24e48] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f24e49]:
+          - link "Customer Accounts" [ref=f24e50] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f24e52]:
+          - link "Manage Company" [ref=f24e53] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f24e64]:
+          - link "Marketing" [ref=f24e65] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+          - list [ref=f24e778]:
+            - listitem [ref=f24e779]:
+              - link "Brand Profile" [ref=f24e780] [cursor=pointer]:
+                - /url: /mybusiness/services/brand-profile
+            - listitem [ref=f24e781]:
+              - link "Audiences" [ref=f24e782] [cursor=pointer]:
+                - /url: /mybusiness/marketing/audiences
+            - listitem [ref=f24e783]:
+              - link "Campaigns" [ref=f24e784] [cursor=pointer]:
+                - /url: /mybusiness/marketing/campaigns
+        - listitem [ref=f24e67]:
+          - link "Tools" [ref=f24e68] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f24e70]:
+          - link "Services" [ref=f24e71] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f24e72]:
+          - link "Business Intelligence" [ref=f24e73] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f24e74]:
+          - link "Training & Support" [ref=f24e75] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f24e76]:
+      - main [ref=f24e955]:
+        - generic [ref=f24e956]:
+          - heading "Edit Brand Profile" [level=1] [ref=f24e957]
+          - paragraph [ref=f24e958]: Completed fields will appear on your customers’ device and app.
+        - generic [ref=f24e960]:
+          - generic [ref=f24e964]:
+            - generic [ref=f24e966]:
+              - button "Browse Files" [ref=f24e971]
+              - generic [ref=f24e972]: Drag and drop logo file here
+              - generic [ref=f24e973]: "Supported file types: PNG, SVG, JPG (2MB max)"
+              - generic [ref=f24e974]: "Suggested dimensions: 300 x 80 pixels"
+              - generic [ref=f24e975]: For best results, use a logo with a transparent background.
+            - generic [ref=f24e976]:
+              - button "Browse Files" [ref=f24e977]
+              - button "Browse Files" [ref=f24e978] [cursor=pointer]
+          - heading "Customer Service Information" [level=2] [ref=f24e979]
+          - generic [ref=f24e980]:
+            - generic [ref=f24e982]:
+              - generic [ref=f24e983]: Company Name *
+              - textbox "Company Name *" [ref=f24e984]: Test 22 oct stage
+            - generic [ref=f24e986]:
+              - generic [ref=f24e987]: Phone
+              - generic [ref=f24e989]:
+                - textbox "Phone" [ref=f24e990]:
+                  - /placeholder: 1 (702) 123-4567
+                  - text: +1 (771) 626-2727
+                - 'button "United States: + 1" [ref=f24e992]'
+            - generic [ref=f24e996]:
+              - generic [ref=f24e998]:
+                - generic [ref=f24e999]: Email
+                - textbox "Email" [ref=f24e1000]: hdhdh@gmai.com
+              - img [ref=f24e1003] [cursor=pointer]
+            - generic [ref=f24e1007]:
+              - generic [ref=f24e1009]:
+                - generic [ref=f24e1010]: Customer Service URL
+                - textbox "Customer Service URL" [ref=f24e1011]: https://jdfjdj.com
+              - img [ref=f24e1014] [cursor=pointer]
+            - generic [ref=f24e1018]:
+              - generic [ref=f24e1020]:
+                - generic [ref=f24e1021]: In-App Scheduling Button
+                - textbox "In-App Scheduling Button" [ref=f24e1022]: https://jdjd.com
+              - img [ref=f24e1025] [cursor=pointer]
+          - generic [ref=f24e1029]:
+            - generic [ref=f24e1031]:
+              - generic [ref=f24e1032]: Custom Message
+              - textbox "Custom Message" [ref=f24e1033]:
+                - /placeholder: Enter a custom message.
+                - text: Hello
+              - generic [ref=f24e1034]: 5/40
+            - img [ref=f24e1038] [cursor=pointer]
+      - generic [ref=f24e1041]:
+        - button "Cancel" [ref=f24e1043] [cursor=pointer]
+        - button "Publish" [disabled] [ref=f24e1045]
+  - contentinfo [ref=f24e187]:
+    - paragraph [ref=f24e188]:
+      - link "Resideo.com|" [ref=f24e189] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f24e190] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f24e191] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f24e192] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f24e193] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f24e194]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

@@ -1,0 +1,536 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": [
+      "Training & Support"
+    ],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-09T16:30:00.000+05:30",
+    "approvedAt": "2026-12-09T16:30:00.000+05:30",
+    "validation": {
+      "sourceLanguageVerified": true,
+      "screenCoverage": "complete",
+      "duplicateReview": "completed",
+      "screenshotRequired": true,
+      "screenshotEvidenceCollected": true
+    },
+    "limitations": [
+      "Application version or build identifier was not exposed in the inspected UI.",
+      "The user avatar/initials button in the global header was excluded as account-specific data.",
+      "Two FAQ answers contain apparent content-authoring anomalies in the live application ('Click link1 to find out more' and 'login (link2) to view pricing'), where link text appears to not have been substituted with real anchor text. These are preserved verbatim as the true source text rather than corrected, per source-fidelity requirements."
+    ]
+  },
+  "screens": [
+    {
+      "screenId": "trainingandsupport",
+      "screenName": "Training & Support",
+      "screenUrl": "https://pro.stage.resideo.com/mybusiness/training",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Home",
+          "elementType": "link",
+          "sourceText": "Home",
+          "accessibleName": "Home",
+          "placeholder": null,
+          "context": "Global header navigation.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Notifications control",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "header-notifications-inactive",
+          "placeholder": null,
+          "context": "Global header notification icon. The exposed accessible name appears to be a technical key rather than user-facing English.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dashboard",
+          "elementType": "link",
+          "sourceText": "Dashboard",
+          "accessibleName": "Dashboard",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Accounts",
+          "elementType": "link",
+          "sourceText": "Customer Accounts",
+          "accessibleName": "Customer Accounts",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Manage Company",
+          "elementType": "link",
+          "sourceText": "Manage Company",
+          "accessibleName": "Manage Company",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Marketing",
+          "elementType": "link",
+          "sourceText": "Marketing",
+          "accessibleName": "Marketing",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Tools",
+          "elementType": "link",
+          "sourceText": "Tools",
+          "accessibleName": "Tools",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services",
+          "elementType": "link",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Business Intelligence",
+          "elementType": "link",
+          "sourceText": "Business Intelligence",
+          "accessibleName": "Business Intelligence",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Training & Support",
+          "elementType": "link",
+          "sourceText": "Training & Support",
+          "accessibleName": "Training & Support",
+          "placeholder": null,
+          "context": "Main navigation item; active/current page.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Page heading",
+          "elementType": "heading",
+          "sourceText": "Training & Support",
+          "accessibleName": "Training & Support",
+          "placeholder": null,
+          "context": "Primary heading for the Training & Support screen.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resideo Academy heading",
+          "elementType": "heading",
+          "sourceText": "Resideo Academy",
+          "accessibleName": "Resideo Academy",
+          "placeholder": null,
+          "context": "Resideo Academy panel heading.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resideo Academy description",
+          "elementType": "text",
+          "sourceText": "The right training for the right job, delivered the right way. Resideo Academy supports HVAC, plumbing, and security professionals with hands-on training and demonstrations.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Descriptive text in the Resideo Academy panel.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Go to Training",
+          "elementType": "link",
+          "sourceText": "Go to Training",
+          "accessibleName": "Go to Training",
+          "placeholder": null,
+          "context": "Call-to-action link in the Resideo Academy panel.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Support Resources heading",
+          "elementType": "heading",
+          "sourceText": "Support Resources",
+          "accessibleName": "Support Resources",
+          "placeholder": null,
+          "context": "Heading for the Support Resources panel.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Pro-IQ HVAC Service Support heading",
+          "elementType": "heading",
+          "sourceText": "Pro-IQ HVAC Service Support",
+          "accessibleName": "Pro-IQ HVAC Service Support",
+          "placeholder": null,
+          "context": "Sub-heading in the Support Resources panel.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "HVAC support phone number",
+          "elementType": "link",
+          "sourceText": "1-855-539-4373",
+          "accessibleName": "1-855-539-4373",
+          "placeholder": null,
+          "context": "Phone contact link under Pro-IQ HVAC Service Support.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "HVAC support email",
+          "elementType": "link",
+          "sourceText": "ProIQsupport@resideo.com",
+          "accessibleName": "ProIQsupport@resideo.com",
+          "placeholder": null,
+          "context": "Email contact link under Pro-IQ HVAC Service Support.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "HVAC support days",
+          "elementType": "text",
+          "sourceText": "Monday - Friday",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Support hours under Pro-IQ HVAC Service Support.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "HVAC support hours",
+          "elementType": "text",
+          "sourceText": "8:00AM - 5:30PM CT",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Support hours under Pro-IQ HVAC Service Support.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "HVAC Support Resources",
+          "elementType": "link",
+          "sourceText": "HVAC Support Resources",
+          "accessibleName": "HVAC Support Resources",
+          "placeholder": null,
+          "context": "Resource link under Pro-IQ HVAC Service Support.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Pro-IQ Security Service Support heading",
+          "elementType": "heading",
+          "sourceText": "Pro-IQ Security Service Support",
+          "accessibleName": "Pro-IQ Security Service Support",
+          "placeholder": null,
+          "context": "Sub-heading in the Support Resources panel.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Security support phone number",
+          "elementType": "link",
+          "sourceText": "1-800-645-7492",
+          "accessibleName": "1-800-645-7492",
+          "placeholder": null,
+          "context": "Phone contact link under Pro-IQ Security Service Support.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Security support email",
+          "elementType": "link",
+          "sourceText": "ProIQsupport@resideo.com",
+          "accessibleName": "ProIQsupport@resideo.com",
+          "placeholder": null,
+          "context": "Email contact link under Pro-IQ Security Service Support.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Security support days",
+          "elementType": "text",
+          "sourceText": "Monday - Friday",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Support hours under Pro-IQ Security Service Support.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Security support hours",
+          "elementType": "text",
+          "sourceText": "7:30AM - 7:30PM CT",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Support hours under Pro-IQ Security Service Support.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Security Support Resources",
+          "elementType": "link",
+          "sourceText": "Security Support Resources",
+          "accessibleName": "Security Support Resources",
+          "placeholder": null,
+          "context": "Resource link under Pro-IQ Security Service Support.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Frequently Asked Questions heading",
+          "elementType": "heading",
+          "sourceText": "Frequently Asked Questions",
+          "accessibleName": "Frequently Asked Questions",
+          "placeholder": null,
+          "context": "Heading for the FAQ accordion section.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "FAQ 1 question",
+          "elementType": "button",
+          "sourceText": "What is Homeowner App Branding?",
+          "accessibleName": "What is Homeowner App Branding?",
+          "placeholder": null,
+          "context": "FAQ accordion item 1 expand/collapse control.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "FAQ 1 answer",
+          "elementType": "text",
+          "sourceText": "The Homeowner App Branding service allows your Brand to be front and center while your customer views their connected devices in their Resideo App.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "FAQ accordion item 1 expanded answer content.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "FAQ 2 question",
+          "elementType": "button",
+          "sourceText": "What if my Homeowners aren't using the Resideo App?",
+          "accessibleName": "What if my Homeowners aren't using the Resideo App?",
+          "placeholder": null,
+          "context": "FAQ accordion item 2 expand/collapse control.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "FAQ 2 answer",
+          "elementType": "text",
+          "sourceText": "All legacy devices using the Total Connect Comfort (TCC) App are now able to import their thermostat into the Resideo App. Click link1 to find out more",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "FAQ accordion item 2 expanded answer content. The literal text 'link1' is the actual rendered content in the application and appears to be an unresolved link placeholder rather than real anchor text.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "FAQ 3 question",
+          "elementType": "button",
+          "sourceText": "As an HVAC Contractor, how do I associate my brand to my customers?",
+          "accessibleName": "As an HVAC Contractor, how do I associate my brand to my customers?",
+          "placeholder": null,
+          "context": "FAQ accordion item 3 expand/collapse control.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "FAQ 3 answer line 1",
+          "elementType": "text",
+          "sourceText": "Within the Pro Portal during onboarding, you will provide your preferred logo, website address, and customer support phone number.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "FAQ accordion item 3 expanded answer, first list item.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "FAQ 3 answer line 2",
+          "elementType": "text",
+          "sourceText": "As your field technicians install new Resideo WiFi thermostats using the Resideo Pro App, your business will be linked to each home automatically within Resideo\u2019s cloud. We\u2019ll keep track of the devices in your homes for you, allowing you to keep in contact with your customers more seamlessly.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "FAQ accordion item 3 expanded answer, second list item.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "FAQ 4 question",
+          "elementType": "button",
+          "sourceText": "What if I have more than one branch location?",
+          "accessibleName": "What if I have more than one branch location?",
+          "placeholder": null,
+          "context": "FAQ accordion item 4 expand/collapse control.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "FAQ 4 answer",
+          "elementType": "text",
+          "sourceText": "Each service branch may have its own logo and contact information.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "FAQ accordion item 4 expanded answer content.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "FAQ 5 question",
+          "elementType": "button",
+          "sourceText": "What is the cost of the Homeowner App Branding service and how will I be billed?",
+          "accessibleName": "What is the cost of the Homeowner App Branding service and how will I be billed?",
+          "placeholder": null,
+          "context": "FAQ accordion item 5 expand/collapse control.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "FAQ 5 answer line 1",
+          "elementType": "text",
+          "sourceText": "Billing occurs monthly and is based on the number of customers your company is associated to, login (link2) to view pricing.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "FAQ accordion item 5 expanded answer, first list item. The literal text '(link2)' is the actual rendered content in the application and appears to be an unresolved link placeholder rather than real anchor text.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "FAQ 5 answer line 2",
+          "elementType": "text",
+          "sourceText": "Your Subscription auto-renews monthly but can be cancelled at any time.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "FAQ accordion item 5 expanded answer, second list item.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "FAQ 6 question",
+          "elementType": "button",
+          "sourceText": "What happens if I cancel my subscription?",
+          "accessibleName": "What happens if I cancel my subscription?",
+          "placeholder": null,
+          "context": "FAQ accordion item 6 expand/collapse control.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "FAQ 6 answer",
+          "elementType": "text",
+          "sourceText": "The service will be turned off and your Homeowners will no longer see your logo or contact information in their Resideo App.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "FAQ accordion item 6 expanded answer content.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "FAQ 7 question",
+          "elementType": "button",
+          "sourceText": "Will my homeowners have the option to decline or turn off the service?",
+          "accessibleName": "Will my homeowners have the option to decline or turn off the service?",
+          "placeholder": null,
+          "context": "FAQ accordion item 7 expand/collapse control.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "FAQ 7 answer",
+          "elementType": "text",
+          "sourceText": "The homeowner will have the ability to toggle on/off the view of your logo, but your contact information will remain in the \"My Pro\" section of their app.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "FAQ accordion item 7 expanded answer content.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resideo.com",
+          "elementType": "link",
+          "sourceText": "Resideo.com|",
+          "accessibleName": "Resideo.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "HoneywellHome.com",
+          "elementType": "link",
+          "sourceText": "HoneywellHome.com|",
+          "accessibleName": "HoneywellHome.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Privacy Policy",
+          "elementType": "link",
+          "sourceText": "Privacy Policy|",
+          "accessibleName": "Privacy Policy|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Terms & Conditions",
+          "elementType": "link",
+          "sourceText": "Terms & Conditions|",
+          "accessibleName": "Terms & Conditions|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Order FAQ",
+          "elementType": "link",
+          "sourceText": "Order FAQ",
+          "accessibleName": "Order FAQ",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Copyright notice",
+          "elementType": "text",
+          "sourceText": "\u00a9 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Global footer copyright text.",
+          "screenshotReference": "artifacts/baseline/trainingandsupport.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": [
+      "Business Intelligence - Employee Installs"
+    ],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-09T17:18:00.000+05:30",
+    "approvedAt": "2026-12-09T17:18:00.000+05:30",
+    "validation": {
+      "sourceLanguageVerified": true,
+      "screenCoverage": "complete",
+      "duplicateReview": "completed",
+      "screenshotRequired": true,
+      "screenshotEvidenceCollected": true
+    },
+    "limitations": [
+      "Application version or build identifier was not exposed in the inspected UI.",
+      "Displayed KPI counts ('0'), percentage placeholders ('- -%') and the displayed timeframe/date range are dynamic values captured as rendered; no personal, financial or payment data was present.",
+      "The user avatar/initials button in the global header was excluded as account-specific data.",
+      "No employee or customer records were present in this test account, so the Install Log table only shows its empty state."
+    ]
+  },
+  "screens": [
+    {
+      "screenId": "businessintelligence-employeeinstalls",
+      "screenName": "Business Intelligence - Employee Installs",
+      "screenUrl": "https://pro.stage.resideo.com/mybusiness/business-intelligence",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Home",
+          "elementType": "link",
+          "sourceText": "Home",
+          "accessibleName": "Home",
+          "placeholder": null,
+          "context": "Global header navigation.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Notifications control",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "header-notifications-inactive",
+          "placeholder": null,
+          "context": "Global header notification icon. The exposed accessible name appears to be a technical key rather than user-facing English.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dashboard",
+          "elementType": "link",
+          "sourceText": "Dashboard",
+          "accessibleName": "Dashboard",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Accounts",
+          "elementType": "link",
+          "sourceText": "Customer Accounts",
+          "accessibleName": "Customer Accounts",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Manage Company",
+          "elementType": "link",
+          "sourceText": "Manage Company",
+          "accessibleName": "Manage Company",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Marketing",
+          "elementType": "link",
+          "sourceText": "Marketing",
+          "accessibleName": "Marketing",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Tools",
+          "elementType": "link",
+          "sourceText": "Tools",
+          "accessibleName": "Tools",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services",
+          "elementType": "link",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Business Intelligence",
+          "elementType": "link",
+          "sourceText": "Business Intelligence",
+          "accessibleName": "Business Intelligence",
+          "placeholder": null,
+          "context": "Main navigation item; active/current page.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Training & Support",
+          "elementType": "link",
+          "sourceText": "Training & Support",
+          "accessibleName": "Training & Support",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Page heading",
+          "elementType": "heading",
+          "sourceText": "Business Intelligence",
+          "accessibleName": "Business Intelligence",
+          "placeholder": null,
+          "context": "Primary heading for the Business Intelligence screen.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branches filter chip",
+          "elementType": "button",
+          "sourceText": "All Branches",
+          "accessibleName": "All Branches",
+          "placeholder": null,
+          "context": "Selected-value chip for the branches multi-select filter, with a clear icon.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Pro-IQ Customers tab",
+          "elementType": "tab",
+          "sourceText": "Pro-IQ Customers",
+          "accessibleName": "Pro-IQ Customers",
+          "placeholder": null,
+          "context": "Business Intelligence sub-navigation tab.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "New Construction tab",
+          "elementType": "tab",
+          "sourceText": "New Construction",
+          "accessibleName": "New Construction",
+          "placeholder": null,
+          "context": "Business Intelligence sub-navigation tab.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Employee Installs tab",
+          "elementType": "tab",
+          "sourceText": "Employee Installs",
+          "accessibleName": "Employee Installs",
+          "placeholder": null,
+          "context": "Business Intelligence sub-navigation tab; active/current tab.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Employee Installs heading",
+          "elementType": "heading",
+          "sourceText": "Employee Installs",
+          "accessibleName": "Employee Installs",
+          "placeholder": null,
+          "context": "Employee Installs tab section heading.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Timeframe label",
+          "elementType": "text",
+          "sourceText": "Timeframe",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label for the displayed date range.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Timeframe value",
+          "elementType": "text",
+          "sourceText": "Dec 2 \u2013 Dec 9, 2026",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Displayed date range value; dynamic based on the current date and selected Time Period filter.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Top Performing Employees heading",
+          "elementType": "heading",
+          "sourceText": "Top Performing Employees",
+          "accessibleName": "Top Performing Employees",
+          "placeholder": null,
+          "context": "Employee Installs tab section heading.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device Type filter label",
+          "elementType": "text",
+          "sourceText": "Device Type",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label for the Device Type filter dropdown.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device Type option - All",
+          "elementType": "input",
+          "sourceText": "All",
+          "accessibleName": "All",
+          "placeholder": null,
+          "context": "Device Type filter dropdown option; selected by default.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device Type option - Cameras",
+          "elementType": "input",
+          "sourceText": "Cameras",
+          "accessibleName": "Cameras",
+          "placeholder": null,
+          "context": "Device Type filter dropdown option.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device Type option - Comfort & Air",
+          "elementType": "input",
+          "sourceText": "Comfort & Air",
+          "accessibleName": "Comfort & Air",
+          "placeholder": null,
+          "context": "Device Type filter dropdown option.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device Type option - Water",
+          "elementType": "input",
+          "sourceText": "Water",
+          "accessibleName": "Water",
+          "placeholder": null,
+          "context": "Device Type filter dropdown option.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Time Period filter label",
+          "elementType": "text",
+          "sourceText": "Time Period",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label for the Time Period filter dropdown.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Time Period option - Last 7 Days",
+          "elementType": "input",
+          "sourceText": "Last 7 Days",
+          "accessibleName": "Last 7 Days",
+          "placeholder": null,
+          "context": "Time Period filter dropdown option; selected by default.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Time Period option - Last 30 Days",
+          "elementType": "input",
+          "sourceText": "Last 30 Days",
+          "accessibleName": "Last 30 Days",
+          "placeholder": null,
+          "context": "Time Period filter dropdown option.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Time Period option - Last 90 Days",
+          "elementType": "input",
+          "sourceText": "Last 90 Days",
+          "accessibleName": "Last 90 Days",
+          "placeholder": null,
+          "context": "Time Period filter dropdown option.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Time Period option - Last 6 Months",
+          "elementType": "input",
+          "sourceText": "Last 6 Months",
+          "accessibleName": "Last 6 Months",
+          "placeholder": null,
+          "context": "Time Period filter dropdown option.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Time Period option - Year to Date",
+          "elementType": "input",
+          "sourceText": "Year to Date",
+          "accessibleName": "Year to Date",
+          "placeholder": null,
+          "context": "Time Period filter dropdown option.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Time Period option - Lifetime",
+          "elementType": "input",
+          "sourceText": "Lifetime",
+          "accessibleName": "Lifetime",
+          "placeholder": null,
+          "context": "Time Period filter dropdown option.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "No Data Available message",
+          "elementType": "text",
+          "sourceText": "No Data Available",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty state message shown in place of the Top Performing Employees chart when no data exists.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "KPI heading - Devices Installed by All Employees",
+          "elementType": "heading",
+          "sourceText": "Devices Installed by All Employees",
+          "accessibleName": "Devices Installed by All Employees",
+          "placeholder": null,
+          "context": "KPI card heading in the Top Performing Employees section.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "KPI trend placeholder - Devices Installed by All Employees",
+          "elementType": "text",
+          "sourceText": "- - % in Last 7 Days",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "KPI card trend text; dynamic placeholder shown when no comparison data is available. The 'Last 7 Days' portion reflects the selected Time Period filter.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "KPI tooltip - Devices Installed by All Employees",
+          "elementType": "tooltip",
+          "sourceText": "Total number of device installations by employee across device categories.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Help tooltip shown on hovering the info icon for the 'Devices Installed by All Employees' KPI card.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Install Log heading",
+          "elementType": "heading",
+          "sourceText": "Install Log",
+          "accessibleName": "Install Log",
+          "placeholder": null,
+          "context": "Section heading for the employee install log table.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Export CSV",
+          "elementType": "button",
+          "sourceText": "Export CSV",
+          "accessibleName": "Export CSV",
+          "placeholder": null,
+          "context": "Action button for the Install Log table; disabled when there is no data to export.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Date range picker",
+          "elementType": "input",
+          "sourceText": "Dec 02, 2026 - Dec 09, 2026",
+          "accessibleName": "MMM DD, YYYY - MMM DD, YYYY",
+          "placeholder": null,
+          "context": "Date range picker for the Install Log table; current value is dynamic based on the selected Time Period filter. The accessible name exposes the date format pattern rather than a descriptive label.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search by Employee",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Search by Employee",
+          "placeholder": "Search by Employee",
+          "context": "Search box for the Install Log table.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search",
+          "elementType": "button",
+          "sourceText": "Search",
+          "accessibleName": "Search",
+          "placeholder": null,
+          "context": "Action button next to the Search by Employee box.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Install Date column",
+          "elementType": "columnheader",
+          "sourceText": "Install Date",
+          "accessibleName": "Install Date",
+          "placeholder": null,
+          "context": "Install Log table header; sortable.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Installed By column",
+          "elementType": "columnheader",
+          "sourceText": "Installed By",
+          "accessibleName": "Installed By",
+          "placeholder": null,
+          "context": "Install Log table header.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device Type column",
+          "elementType": "columnheader",
+          "sourceText": "Device Type",
+          "accessibleName": "Device Type",
+          "placeholder": null,
+          "context": "Install Log table header.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer column",
+          "elementType": "columnheader",
+          "sourceText": "Customer",
+          "accessibleName": "Customer",
+          "placeholder": null,
+          "context": "Install Log table header.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "No Results heading",
+          "elementType": "heading",
+          "sourceText": "No Results",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty state heading for the Install Log table when no rows match the filters.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "No Results message",
+          "elementType": "text",
+          "sourceText": "There is no data matching your filters. Try another search.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty state description for the Install Log table.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resideo.com",
+          "elementType": "link",
+          "sourceText": "Resideo.com|",
+          "accessibleName": "Resideo.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "HoneywellHome.com",
+          "elementType": "link",
+          "sourceText": "HoneywellHome.com|",
+          "accessibleName": "HoneywellHome.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Privacy Policy",
+          "elementType": "link",
+          "sourceText": "Privacy Policy|",
+          "accessibleName": "Privacy Policy|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Terms & Conditions",
+          "elementType": "link",
+          "sourceText": "Terms & Conditions|",
+          "accessibleName": "Terms & Conditions|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Order FAQ",
+          "elementType": "link",
+          "sourceText": "Order FAQ",
+          "accessibleName": "Order FAQ",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Copyright notice",
+          "elementType": "text",
+          "sourceText": "\u00a9 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Global footer copyright text.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-employeeinstalls.png"
+        }
+      ]
+    }
+  ]
+}

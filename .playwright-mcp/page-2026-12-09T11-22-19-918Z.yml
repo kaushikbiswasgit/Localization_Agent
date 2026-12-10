@@ -1,0 +1,183 @@
+- generic [ref=f4e19]:
+  - banner [ref=f4e21]:
+    - generic [ref=f4e23]:
+      - link "Home" [ref=f4e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e30]:
+        - button "header-notifications-inactive" [ref=f4e32] [cursor=pointer]
+        - button "KB" [ref=f4e36] [cursor=pointer]
+  - generic [ref=f4e413]:
+    - navigation [ref=f4e415]:
+      - generic [ref=f4e416]:
+        - link "Dashboard" [ref=f4e417] [cursor=pointer]:
+          - /url: /
+        - link "Services" [ref=f4e418] [cursor=pointer]:
+          - /url: /billing/subscription/details
+        - text: Pro-IQ™ Predict
+    - generic [ref=f4e420]:
+      - generic [ref=f4e421]:
+        - generic [ref=f4e422]:
+          - img "Thumb 1" [ref=f4e424] [cursor=pointer]
+          - img "Thumb 2" [ref=f4e426] [cursor=pointer]
+          - img "Thumb 3" [ref=f4e428] [cursor=pointer]
+        - generic [ref=f4e429]:
+          - img "Pro-IQ™ Predict" [ref=f4e431]
+          - generic [ref=f4e432]: Roll over image to zoom. Right click on thumbnail to save image.
+      - generic [ref=f4e433]:
+        - img "Resideo" [ref=f4e434]
+        - heading "Pro-IQ™ Predict" [level=2] [ref=f4e435]
+        - generic [ref=f4e436]: "SKU: PROIQAL2"
+        - generic [ref=f4e437]:
+          - generic [ref=f4e438]: "Select a Plan :"
+          - combobox [ref=f4e439] [cursor=pointer]:
+            - option "Pro-IQ™ Predict" [selected]
+        - generic [ref=f4e440]: Pro-IQ™ Predict is our most advanced plan and part of the Resideo Pro-IQ™ connected suite of services. It delivers predictive diagnostics and real-tim... Read more
+      - generic [ref=f4e441]:
+        - generic [ref=f4e442]:
+          - generic [ref=f4e443]: USD $5.00
+          - generic [ref=f4e444]: per household / month
+        - button "Change Service" [ref=f4e445] [cursor=pointer]
+    - generic [ref=f4e446]:
+      - generic [ref=f4e448]:
+        - button "Compare Plan" [ref=f4e449] [cursor=pointer]
+        - button "Overview" [ref=f4e450] [cursor=pointer]
+        - button "Get Started" [ref=f4e451] [cursor=pointer]
+        - button "Resources" [ref=f4e452] [cursor=pointer]
+        - button "Specifications" [ref=f4e453] [cursor=pointer]
+      - generic [ref=f4e455]:
+        - generic [ref=f4e456]:
+          - generic [ref=f4e457]:
+            - heading "Pro-IQ™ Engage" [level=3] [ref=f4e458]
+            - generic [ref=f4e459]: USD $0.08
+            - generic [ref=f4e460]: per household / month
+            - strong [ref=f4e462]: "Plan Includes:"
+            - list [ref=f4e464]:
+              - listitem [ref=f4e465]: Company Management
+              - listitem [ref=f4e466]: Resideo Technician App
+              - listitem [ref=f4e467]: Customer Management
+              - listitem [ref=f4e468]: Homeowner App Branding
+            - button "LEARN MORE" [ref=f4e470] [cursor=pointer]
+          - generic [ref=f4e471]:
+            - heading "Pro IQ™ Analyze" [level=3] [ref=f4e472]
+            - generic [ref=f4e473]: USD $0.24
+            - generic [ref=f4e474]: per household / month
+            - strong [ref=f4e476]: "Plan Includes:"
+            - list [ref=f4e478]:
+              - listitem [ref=f4e479]: Company Management
+              - listitem [ref=f4e480]: Resideo Technician App
+              - listitem [ref=f4e481]: Customer Management
+              - listitem [ref=f4e482]: Homeowner App Branding
+              - listitem [ref=f4e483]: Remote Configuration and Control
+              - listitem [ref=f4e484]: Customer Alerts
+            - button "LEARN MORE" [ref=f4e486] [cursor=pointer]
+          - generic [ref=f4e487]:
+            - heading "Pro-IQ™ Predict" [level=3] [ref=f4e488]
+            - generic [ref=f4e489]: USD $5.00
+            - generic [ref=f4e490]: per household / month
+            - strong [ref=f4e492]: "Plan Includes:"
+            - list [ref=f4e494]:
+              - listitem [ref=f4e495]: Company Management
+              - listitem [ref=f4e496]: Resideo Technician App
+              - listitem [ref=f4e497]: Customer Management
+              - listitem [ref=f4e498]: Homeowner App Branding
+              - listitem [ref=f4e499]: Remote Configuration and Control
+              - listitem [ref=f4e500]: Customer Alerts
+              - listitem [ref=f4e501]: Predictive Component-Level Alerts
+        - table [ref=f4e503]:
+          - rowgroup [ref=f4e504]:
+            - row [ref=f4e505]:
+              - columnheader [ref=f4e506]
+              - columnheader "Pro-IQ Install" [ref=f4e507]
+              - columnheader "Pro-IQ Engage" [ref=f4e508]
+              - columnheader "Pro-IQ Analyze" [ref=f4e509]
+              - columnheader "Pro-IQ Predict" [ref=f4e510]
+          - rowgroup [ref=f4e511]:
+            - row [ref=f4e512]:
+              - cell "Company Management Create My Company Add/Remove employees" [ref=f4e513]:
+                - generic [ref=f4e514]: Company Management
+                - list [ref=f4e515]:
+                  - listitem [ref=f4e516]: Create My Company
+                  - listitem [ref=f4e517]: Add/Remove employees
+              - cell [ref=f4e518]
+              - cell [ref=f4e522]
+              - cell [ref=f4e526]
+              - cell [ref=f4e530]
+            - row [ref=f4e534]:
+              - cell "Resideo Technician App Device configuration Save install templates Parts & training resources" [ref=f4e535]:
+                - generic [ref=f4e536]: Resideo Technician App
+                - list [ref=f4e537]:
+                  - listitem [ref=f4e538]: Device configuration
+                  - listitem [ref=f4e539]: Save install templates
+                  - listitem [ref=f4e540]: Parts & training resources
+              - cell [ref=f4e541]
+              - cell [ref=f4e542]
+              - cell [ref=f4e546]
+              - cell [ref=f4e550]
+            - row [ref=f4e554]:
+              - cell "Customer Management Record of customer / location / device RNC claiming option" [ref=f4e555]:
+                - generic [ref=f4e556]: Customer Management
+                - list [ref=f4e557]:
+                  - listitem [ref=f4e558]: Record of customer / location / device
+                  - listitem [ref=f4e559]: RNC claiming option
+              - cell [ref=f4e560]
+              - cell [ref=f4e564]
+              - cell [ref=f4e568]
+              - cell [ref=f4e572]
+            - row [ref=f4e576]:
+              - cell "Homeowner App Branding Pro brand impressions in Resideo Connect app Custom messaging Click to book options Ability to send custom alerts" [ref=f4e577]:
+                - generic [ref=f4e578]: Homeowner App Branding
+                - list [ref=f4e579]:
+                  - listitem [ref=f4e580]: Pro brand impressions in Resideo Connect app
+                  - listitem [ref=f4e581]: Custom messaging
+                  - listitem [ref=f4e582]: Click to book options
+                  - listitem [ref=f4e583]: Ability to send custom alerts
+              - cell [ref=f4e584]
+              - cell [ref=f4e585]
+              - cell [ref=f4e589]
+              - cell [ref=f4e593]
+            - row [ref=f4e597]:
+              - cell "Remote Configuration and Control Remotely edit ISUs Remotely edit thermostats Remotely edit installer setup configurations" [ref=f4e598]:
+                - generic [ref=f4e599]: Remote Configuration and Control
+                - list [ref=f4e600]:
+                  - listitem [ref=f4e601]: Remotely edit ISUs
+                  - listitem [ref=f4e602]: Remotely edit thermostats
+                  - listitem [ref=f4e603]: Remotely edit installer setup configurations
+              - cell [ref=f4e604]
+              - cell [ref=f4e605]
+              - cell [ref=f4e606]
+              - cell [ref=f4e610]
+            - row [ref=f4e614]:
+              - cell "Customer Alerts Device & data alerts Trends & history Device current status" [ref=f4e615]:
+                - generic [ref=f4e616]: Customer Alerts
+                - list [ref=f4e617]:
+                  - listitem [ref=f4e618]: Device & data alerts
+                  - listitem [ref=f4e619]: Trends & history
+                  - listitem [ref=f4e620]: Device current status
+              - cell [ref=f4e621]
+              - cell [ref=f4e622]
+              - cell [ref=f4e623]
+              - cell [ref=f4e627]
+            - row [ref=f4e631]:
+              - cell "Predictive Component-Level Alerts Prevent equipment failures Optimize operational efficiency Diagnose component issues remotely" [ref=f4e632]:
+                - generic [ref=f4e633]: Predictive Component-Level Alerts
+                - list [ref=f4e634]:
+                  - listitem [ref=f4e635]: Prevent equipment failures
+                  - listitem [ref=f4e636]: Optimize operational efficiency
+                  - listitem [ref=f4e637]: Diagnose component issues remotely
+              - cell [ref=f4e638]
+              - cell [ref=f4e639]
+              - cell [ref=f4e640]
+              - cell [ref=f4e641]
+  - contentinfo [ref=f4e176]:
+    - paragraph [ref=f4e177]:
+      - link "Resideo.com|" [ref=f4e178] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e179] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f4e180] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f4e181] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f4e182] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e183]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

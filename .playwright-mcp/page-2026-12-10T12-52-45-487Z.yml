@@ -1,0 +1,77 @@
+- generic [ref=f24e19]:
+  - banner [ref=f24e21]:
+    - generic [ref=f24e23]:
+      - link "Home" [ref=f24e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f24e30]:
+        - button "header-notifications-inactive" [ref=f24e32] [cursor=pointer]
+        - button "KB" [ref=f24e36] [cursor=pointer]
+  - generic [ref=f24e42]:
+    - navigation "Main navigation" [ref=f24e45]:
+      - list [ref=f24e46]:
+        - listitem [ref=f24e47]:
+          - link "Dashboard" [ref=f24e48] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f24e49]:
+          - link "Customer Accounts" [ref=f24e50] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f24e52]:
+          - link "Manage Company" [ref=f24e53] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f24e64]:
+          - link "Marketing" [ref=f24e65] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+          - list [ref=f24e778]:
+            - listitem [ref=f24e779]:
+              - link "Brand Profile" [ref=f24e780] [cursor=pointer]:
+                - /url: /mybusiness/services/brand-profile
+            - listitem [ref=f24e781]:
+              - link "Audiences" [ref=f24e782] [cursor=pointer]:
+                - /url: /mybusiness/marketing/audiences
+            - listitem [ref=f24e783]:
+              - link "Campaigns" [ref=f24e784] [cursor=pointer]:
+                - /url: /mybusiness/marketing/campaigns
+        - listitem [ref=f24e67]:
+          - link "Tools" [ref=f24e68] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f24e70]:
+          - link "Services" [ref=f24e71] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f24e72]:
+          - link "Business Intelligence" [ref=f24e73] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f24e74]:
+          - link "Training & Support" [ref=f24e75] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - main [ref=f24e1212]:
+      - heading "Edit Brand Profile" [level=1] [ref=f24e1214]
+      - generic [ref=f24e1215]:
+        - heading "Service Settings" [level=2] [ref=f24e1216]
+        - generic [ref=f24e1218]:
+          - generic [ref=f24e1219]: Select Devices
+          - generic [ref=f24e1221]: Automatically apply this service to new installations of selected compatible devices.
+          - generic [ref=f24e1223]:
+            - log [ref=f24e1225]
+            - generic [ref=f24e1226]:
+              - generic [ref=f24e1227]:
+                - generic [ref=f24e1228]:
+                  - generic [ref=f24e1229]: All Devices
+                  - button "Remove All Devices" [ref=f24e1230]
+                - combobox "Select Devices" [ref=f24e1234]
+              - generic [aria-hidden] [ref=f24e1236] [cursor=pointer]
+        - generic [ref=f24e1243]:
+          - button "Cancel" [ref=f24e1244] [cursor=pointer]
+          - button "Save" [disabled] [ref=f24e1245]
+  - contentinfo [ref=f24e187]:
+    - paragraph [ref=f24e188]:
+      - link "Resideo.com|" [ref=f24e189] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f24e190] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f24e191] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f24e192] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f24e193] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f24e194]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

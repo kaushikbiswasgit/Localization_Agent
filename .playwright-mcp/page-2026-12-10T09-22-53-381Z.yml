@@ -1,0 +1,150 @@
+- generic [ref=f10e1585]:
+  - banner [ref=f10e1587]:
+    - generic [ref=f10e1589]:
+      - link "Home" [ref=f10e1590] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f10e1596]:
+        - button "header-notifications-inactive" [ref=f10e1598] [cursor=pointer]
+        - button "KB" [ref=f10e1602] [cursor=pointer]
+  - generic [ref=f10e1608]:
+    - navigation "Main navigation" [ref=f10e1611]:
+      - list [ref=f10e1612]:
+        - listitem [ref=f10e1613]:
+          - link "Dashboard" [ref=f10e1614] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f10e1615]:
+          - link "Customer Accounts" [ref=f10e1616] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+          - list [ref=f10e1618]:
+            - listitem [ref=f10e1619]:
+              - link "Account Lookup" [ref=f10e1620] [cursor=pointer]:
+                - /url: /mybusiness/customers/account-lookup
+            - listitem [ref=f10e1621]:
+              - link "Customer Alerts" [ref=f10e1622] [cursor=pointer]:
+                - /url: /mybusiness/alerts/dashboard
+            - listitem [ref=f10e1623]:
+              - link "Device Lookup" [ref=f10e1624] [cursor=pointer]:
+                - /url: /mybusiness/customers/device-lookup
+        - listitem [ref=f10e1625]:
+          - link "Manage Company" [ref=f10e1626] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f10e1628]:
+          - link "Marketing" [ref=f10e1629] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f10e1631]:
+          - link "Tools" [ref=f10e1632] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f10e1634]:
+          - link "Services" [ref=f10e1635] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f10e1636]:
+          - link "Business Intelligence" [ref=f10e1637] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f10e1638]:
+          - link "Training & Support" [ref=f10e1639] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f10e1719]:
+      - generic [ref=f10e1721]:
+        - generic [ref=f10e1722]:
+          - generic [ref=f10e1723]:
+            - button "Go Back" [ref=f10e1724] [cursor=pointer]
+            - heading "Kaushik Biswas" [level=1] [ref=f10e1727]
+          - link "kaushik.biswas+22octcust@resideo.com" [ref=f10e1729] [cursor=pointer]:
+            - /url: mailto:kaushik.biswas+22octcust@resideo.com
+        - generic [ref=f10e1732]: Options
+      - generic [ref=f10e1737]:
+        - generic [ref=f10e1738]: Home
+        - generic [ref=f10e1742]:
+          - generic [ref=f10e1743]: 123 William Street
+          - generic [ref=f10e1744]: New York, NY 10038
+          - generic [ref=f10e1745]: United States
+          - generic [ref=f10e1746]: 40.709378, -74.006647
+          - generic [ref=f10e1747] [cursor=pointer]: Test 22 oct stage
+      - generic [ref=f10e1768]:
+        - generic:
+          - button "Keyboard shortcuts"
+        - region "Map" [ref=f10e1843]
+        - generic [ref=f10e1844]:
+          - generic [ref=f10e1884]:
+            - img "Customer location"
+          - iframe [aria-hidden] [ref=f10e1885]
+          - button "Toggle fullscreen view" [ref=f10e1886] [cursor=pointer]
+          - button "Map camera controls" [ref=f10e1888] [cursor=pointer]
+          - link "Open this area in Google Maps (opens a new window)" [ref=f10e1890] [cursor=pointer]:
+            - /url: https://maps.google.com/maps?ll=40.709378,-74.006647&z=15&t=m&hl=en-US&gl=US&mapclient=apiv3
+            - img "Google" [ref=f10e1892]
+          - generic [ref=f10e1893]:
+            - button "Keyboard shortcuts" [ref=f10e1899] [cursor=pointer]
+            - generic [ref=f10e1900]: Map data ©2026 Google
+            - link "Terms (opens in new tab)" [ref=f10e1909] [cursor=pointer]:
+              - /url: https://www.google.com/intl/en-US_US/help/terms_maps.html
+              - text: Terms
+            - link "Report a map error (opens in new tab)" [ref=f10e1914] [cursor=pointer]:
+              - /url: https://www.google.com/maps/@40.7093776,-74.0066468,15z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3
+              - text: Report a map error
+      - generic [ref=f10e1770]:
+        - generic [ref=f10e1776]:
+          - generic [ref=f10e1777]: Customer Invite Sent
+          - generic [ref=f10e1778]: Customer Invited on 10/22/2026.
+        - button "Resend Invite" [ref=f10e1779] [cursor=pointer]
+      - heading "Alerts" [level=2] [ref=f10e1781]
+      - generic [ref=f10e1783]:
+        - generic [ref=f10e1784]: Consent Pending
+        - generic [ref=f10e1785]: A request to gain access to this locations data was sent and approval is pending. Once the customer grants consent, Pro-IQ Customer Alerts will be fully activated for this location.
+      - generic [ref=f10e1786]:
+        - heading "Devices" [level=2] [ref=f10e1787]
+        - button "Add Device" [ref=f10e1789] [cursor=pointer]
+      - table [ref=f10e1918]:
+        - rowgroup [ref=f10e1919]:
+          - row [ref=f10e1920]:
+            - columnheader "Device Type" [ref=f10e1921]
+            - columnheader "Device Name" [ref=f10e1922]
+            - columnheader "MAC ID" [ref=f10e1923]
+            - columnheader "Status" [ref=f10e1924]
+            - columnheader "Customer Access" [ref=f10e1925]
+            - columnheader [ref=f10e1926]
+        - rowgroup [ref=f10e1993]:
+          - row [ref=f10e1994]:
+            - cell "ElitePro S1200 Thermostat" [ref=f10e1995]
+            - cell "- -" [ref=f10e1997]
+            - cell "5CFCE14B5E82" [ref=f10e1998]
+            - cell "Registered" [ref=f10e1999]
+            - cell "Invited" [ref=f10e2000]
+            - cell [ref=f10e2001]:
+              - button "Delete" [ref=f10e2003] [cursor=pointer]
+      - generic [ref=f10e1809]:
+        - heading "Services" [level=2] [ref=f10e1810]
+        - button "Add Service" [disabled] [ref=f10e1812] [cursor=pointer]
+      - table [ref=f10e1942]:
+        - rowgroup [ref=f10e1943]:
+          - row [ref=f10e1944]:
+            - columnheader "Service Type" [ref=f10e1945]
+            - columnheader "Associated Device" [ref=f10e1946]
+            - columnheader "Service Status" [ref=f10e1947]:
+              - text: Service Status
+              - img [ref=f10e1949] [cursor=pointer]
+            - columnheader "Customer Consent" [ref=f10e1952]:
+              - text: Customer Consent
+              - img [ref=f10e1954] [cursor=pointer]
+            - columnheader [ref=f10e1957]
+        - rowgroup [ref=f10e1958]:
+          - row [ref=f10e2005]:
+            - cell "Customer Alerts" [ref=f10e2006]
+            - cell "ElitePro S1200 Thermostat" [ref=f10e1961]
+            - cell "Pending" [ref=f10e1962]
+            - 'cell "Pending (sent: 12/10/2026)" [ref=f10e1963]'
+            - cell [ref=f10e2007]:
+              - button "Resend Consent" [ref=f10e2009] [cursor=pointer]
+  - contentinfo [ref=f10e1711]:
+    - paragraph [ref=f10e1712]:
+      - link "Resideo.com|" [ref=f10e1713] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f10e1714] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f10e1715] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f10e1716] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f10e1717] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f10e1718]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

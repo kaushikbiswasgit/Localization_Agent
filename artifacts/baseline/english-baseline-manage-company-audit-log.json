@@ -1,0 +1,211 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": ["Manage Company - Audit Log"],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-10T13:24:23.000Z",
+    "approvedAt": "2026-12-10T18:48:46+05:30"
+  },
+  "screens": [
+    {
+      "screenId": "manage-company-audit-log",
+      "screenName": "Manage Company - Audit Log",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Branches Tab",
+          "elementType": "tab",
+          "sourceText": "Branches",
+          "accessibleName": "Branches",
+          "placeholder": null,
+          "context": "Company Info page sub-navigation tabs, sibling tab to Audit Log",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Audit Log Tab",
+          "elementType": "tab",
+          "sourceText": "Audit Log",
+          "accessibleName": "Audit Log",
+          "placeholder": null,
+          "context": "Company Info page sub-navigation tabs, currently active tab for this screen",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Audit Log Page Heading",
+          "elementType": "heading",
+          "sourceText": "Audit Log",
+          "accessibleName": "Audit Log",
+          "placeholder": null,
+          "context": "Main content heading (h2) of the Audit Log screen",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Export CSV Button",
+          "elementType": "button",
+          "sourceText": "Export CSV",
+          "accessibleName": "Export CSV",
+          "placeholder": null,
+          "context": "Top-right action button on Audit Log screen, used to export audit log data",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Date Range Filter Input",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "MMM DD, YYYY - MMM DD, YYYY",
+          "placeholder": "MMM DD, YYYY - MMM DD, YYYY",
+          "context": "Date range filter control above the audit log table; accessible name doubles as the format template placeholder. Displayed value at capture time (account/session-specific, excluded from baseline as dynamic data) was a rolling 30-day range.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Date Range Calendar Icon Button",
+          "elementType": "icon-button",
+          "sourceText": null,
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Calendar icon adjacent to the date range input, used to open a date picker. No accessible text/ARIA label exposed in the accessibility tree; clicking it did not reveal any additional visible popup text in this run.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-after-calendar-click.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search Input",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Search",
+          "placeholder": "Search",
+          "context": "Search textbox above the audit log table, used to filter log entries",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search Button",
+          "elementType": "button",
+          "sourceText": "Search",
+          "accessibleName": "Search",
+          "placeholder": null,
+          "context": "Search submit button paired with the Search input above the audit log table",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Timestamp Column Header",
+          "elementType": "column-header",
+          "sourceText": "Timestamp",
+          "accessibleName": "Timestamp",
+          "placeholder": null,
+          "context": "Sortable column header (clickable button) in the Audit Log table, first column",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Action Column Header",
+          "elementType": "column-header",
+          "sourceText": "Action",
+          "accessibleName": "Action",
+          "placeholder": null,
+          "context": "Column header in the Audit Log table, second column",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Changed By Column Header",
+          "elementType": "column-header",
+          "sourceText": "Changed by",
+          "accessibleName": "Changed by",
+          "placeholder": null,
+          "context": "Column header in the Audit Log table, third column",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Action Template - Updated Associate",
+          "elementType": "dynamic-text-template",
+          "sourceText": "Updated Associate (name: {name}, type: {type})",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Static template structure observed in the Action column of the Audit Log table. Values in braces (name, type) are dynamic/account-specific and excluded from the baseline; only the surrounding static English text is captured.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Action Template - Created Customer Alert Profile",
+          "elementType": "dynamic-text-template",
+          "sourceText": "Created Customer Alert Profile",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Static action-type string observed in the Action column of the Audit Log table (no embedded dynamic values)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Action Template - Applied Service to Device",
+          "elementType": "dynamic-text-template",
+          "sourceText": "Applied Service to Device (service: {service})",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Static template structure observed in the Action column of the Audit Log table. Value in braces (service) is dynamic/account-specific and excluded from the baseline.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Action Template - Removed Service from Device",
+          "elementType": "dynamic-text-template",
+          "sourceText": "Removed Service from Device (service: {service})",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Static template structure observed in the Action column of the Audit Log table. Value in braces (service) is dynamic/account-specific and excluded from the baseline.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Action Template - Removed Branding From Device",
+          "elementType": "dynamic-text-template",
+          "sourceText": "Removed Branding From Device",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Static action-type string observed in the Action column of the Audit Log table (no embedded dynamic values)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Action Template - Created Customer Location",
+          "elementType": "dynamic-text-template",
+          "sourceText": "Created Customer Location (name: {name}, locationName: {locationName})",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Static template structure observed in the Action column of the Audit Log table. Values in braces (name, locationName) are dynamic/account-specific and excluded from the baseline.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Action Template - Created Customer",
+          "elementType": "dynamic-text-template",
+          "sourceText": "Created Customer (name: {name}, email: {email})",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Static template structure observed in the Action column of the Audit Log table. Values in braces (name, email) are dynamic/account-specific and excluded from the baseline.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Timestamp Cell Format",
+          "elementType": "dynamic-text-template",
+          "sourceText": "{MM/DD/YYYY, hh:mm:ss AM/PM}",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Observed date/time display format pattern used in the Timestamp column cells of the Audit Log table. Actual timestamp values are dynamic and excluded from the baseline.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-audit-log-table-view.png"
+        }
+      ]
+    }
+  ]
+}

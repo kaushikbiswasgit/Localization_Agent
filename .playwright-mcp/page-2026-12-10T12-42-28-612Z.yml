@@ -1,0 +1,110 @@
+- generic [ref=f24e19]:
+  - banner [ref=f24e21]:
+    - generic [ref=f24e23]:
+      - link "Home" [ref=f24e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f24e30]:
+        - button "header-notifications-inactive" [ref=f24e32] [cursor=pointer]
+        - button "KB" [ref=f24e36] [cursor=pointer]
+  - generic [ref=f24e42]:
+    - navigation "Main navigation" [ref=f24e45]:
+      - list [ref=f24e46]:
+        - listitem [ref=f24e47]:
+          - link "Dashboard" [ref=f24e48] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f24e49]:
+          - link "Customer Accounts" [ref=f24e50] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f24e52]:
+          - link "Manage Company" [ref=f24e53] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+          - list [ref=f24e55]:
+            - listitem [ref=f24e56]:
+              - link "Company Info" [ref=f24e57] [cursor=pointer]:
+                - /url: /mybusiness/company/contact
+            - listitem [ref=f24e58]:
+              - link "Employees" [ref=f24e59] [cursor=pointer]:
+                - /url: /mybusiness/company/employees
+            - listitem [ref=f24e60]:
+              - link "Integrations" [ref=f24e61] [cursor=pointer]:
+                - /url: /mybusiness/integrations
+            - listitem [ref=f24e62]:
+              - link "Partners" [ref=f24e63] [cursor=pointer]:
+                - /url: /mybusiness/company/partners
+        - listitem [ref=f24e64]:
+          - link "Marketing" [ref=f24e65] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f24e67]:
+          - link "Tools" [ref=f24e68] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f24e70]:
+          - link "Services" [ref=f24e71] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f24e72]:
+          - link "Business Intelligence" [ref=f24e73] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f24e74]:
+          - link "Training & Support" [ref=f24e75] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f24e451]:
+      - generic [ref=f24e453]:
+        - generic [ref=f24e454]:
+          - heading "Edit Branch" [level=2] [ref=f24e455]
+          - generic [ref=f24e456]: Manage branch details and contact information.
+        - button "Delete branch" [ref=f24e457] [cursor=pointer]: Delete Branch
+      - generic [ref=f24e464]:
+        - generic [ref=f24e466]:
+          - generic [ref=f24e467]: Name *
+          - textbox "Name *" [active] [ref=f24e468]: Branch 2
+        - generic [ref=f24e470]:
+          - generic [ref=f24e471]: Address *
+          - generic "Address *" [ref=f24e473]:
+            - generic [ref=f24e474] [cursor=pointer]
+        - generic [ref=f24e477]:
+          - generic [ref=f24e479]:
+            - generic [ref=f24e480]: Suite (optional)
+            - textbox "Suite (optional)" [ref=f24e481]
+          - generic [ref=f24e483]:
+            - generic [ref=f24e484]: Zip / Postal Code *
+            - textbox "Zip / Postal Code *" [ref=f24e485]: "10038"
+        - generic [ref=f24e486]:
+          - generic [ref=f24e488]:
+            - generic [ref=f24e489]: City *
+            - textbox "City *" [ref=f24e490]: New York
+          - generic [ref=f24e492]:
+            - generic [ref=f24e493]: State / Province / Region *
+            - generic [ref=f24e494]:
+              - log [ref=f24e496]
+              - generic [ref=f24e498]:
+                - generic [ref=f24e499]: New York
+                - combobox [ref=f24e501]
+        - generic [ref=f24e508]:
+          - generic [ref=f24e509]: Country/Region *
+          - generic [ref=f24e510]:
+            - log [ref=f24e512]
+            - generic [ref=f24e514]:
+              - generic [ref=f24e515]: United States of America
+              - combobox [ref=f24e517]
+        - generic [ref=f24e522]:
+          - generic [ref=f24e523]: Phone *
+          - generic [ref=f24e525]:
+            - textbox "Phone *" [ref=f24e526]:
+              - /placeholder: 1 (702) 123-4567
+              - text: +1 (771) 626-3636
+            - 'button "United States: + 1" [ref=f24e528]'
+      - generic [ref=f24e532]:
+        - button "Cancel" [ref=f24e533] [cursor=pointer]
+        - button "Save" [disabled] [ref=f24e534]
+  - contentinfo [ref=f24e187]:
+    - paragraph [ref=f24e188]:
+      - link "Resideo.com|" [ref=f24e189] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f24e190] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f24e191] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f24e192] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f24e193] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f24e194]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

@@ -1,0 +1,1141 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": ["Customer - Add Device"],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-10T13:11:48+05:30",
+    "approvedAt": "2026-12-10T13:11:48+05:30"
+  },
+  "screens": [
+    {
+      "screenId": "customer-add-device",
+      "screenName": "Customer - Add Device",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Customer Accounts navigation link",
+          "elementType": "navigation",
+          "sourceText": "Customer Accounts",
+          "accessibleName": "Customer Accounts",
+          "placeholder": null,
+          "context": "Sidebar Navigation (entry point to Account Lookup)",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Account Lookup heading",
+          "elementType": "heading",
+          "sourceText": "Account Lookup",
+          "accessibleName": "Account Lookup",
+          "placeholder": null,
+          "context": "Account Lookup screen, page heading, prior to selecting a customer row",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Detail - Add Device button",
+          "elementType": "button",
+          "sourceText": "Add Device",
+          "accessibleName": "Add Device",
+          "placeholder": null,
+          "context": "Customer detail page, Devices section header area; opens the Add Device wizard",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-01-customer-page.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices section heading",
+          "elementType": "heading",
+          "sourceText": "Devices",
+          "accessibleName": "Devices",
+          "placeholder": null,
+          "context": "Customer detail page, Devices section (before any device added)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-01-customer-page.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "No devices empty state",
+          "elementType": "empty-state",
+          "sourceText": "There are no devices associated with this location.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Devices table empty state (before device added)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-01-customer-page.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services section heading",
+          "elementType": "heading",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Customer detail page, Services section",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-01-customer-page.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "No services empty state",
+          "elementType": "empty-state",
+          "sourceText": "There are no services associated with this location.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Services table empty state (before device added)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-01-customer-page.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Alerts section heading",
+          "elementType": "heading",
+          "sourceText": "Alerts",
+          "accessibleName": "Alerts",
+          "placeholder": null,
+          "context": "Customer detail page, Alerts section",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-01-customer-page.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service Not Applied alert title",
+          "elementType": "notification",
+          "sourceText": "Service Not Applied",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Alerts section banner (before device added)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-01-customer-page.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service Not Applied alert description",
+          "elementType": "notification",
+          "sourceText": "To gain access to this locations data and be alerted about potential issues apply Customer Alerts service to a device.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Alerts section banner body (before device added)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-01-customer-page.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Device wizard heading (Step 1)",
+          "elementType": "heading",
+          "sourceText": "Add Device",
+          "accessibleName": "Add Device",
+          "placeholder": null,
+          "context": "Add Device wizard, page heading on Step 1 (Enter MAC ID)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-02-enter-mac-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Stepper label - Enter MAC ID",
+          "elementType": "tab",
+          "sourceText": "Enter MAC ID",
+          "accessibleName": "Step 1 of 3, Enter MAC ID",
+          "placeholder": null,
+          "context": "Add Device wizard stepper, step 1 label (shown as 'Step 1 of 3' before device type selection, later renumbers to 'Step 1 of 4' once later steps are revealed)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-02-enter-mac-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Stepper placeholder - Step 2 (disabled, unlabeled)",
+          "elementType": "tab",
+          "sourceText": null,
+          "accessibleName": "Step 2 of 3",
+          "placeholder": null,
+          "context": "Add Device wizard stepper, step 2 while disabled on Step 1 screen; no visible text label until reached",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-02-enter-mac-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Stepper placeholder - Step 3 (disabled, unlabeled)",
+          "elementType": "tab",
+          "sourceText": null,
+          "accessibleName": "Step 3 of 3",
+          "placeholder": null,
+          "context": "Add Device wizard stepper, step 3 while disabled on Step 1 screen; no visible text label until reached",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-02-enter-mac-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Enter MAC ID section heading",
+          "elementType": "heading",
+          "sourceText": "Enter MAC ID",
+          "accessibleName": "Enter MAC ID",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 1 panel heading",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-02-enter-mac-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Enter MAC ID instructions",
+          "elementType": "label",
+          "sourceText": "Enter the device’s MAC ID to add it to the customer’s account.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Device wizard, Step 1 panel description text",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-02-enter-mac-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "MAC ID field label",
+          "elementType": "label",
+          "sourceText": "MAC ID *",
+          "accessibleName": "MAC ID *",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 1, MAC ID input field label (required field marked with *)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-02-enter-mac-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "MAC ID input",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "MAC ID *",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 1, MAC ID textbox; no placeholder text observed (accessible name equals the field label)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-02-enter-mac-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancel button (Step 1)",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 1 footer action",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-02-enter-mac-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Next button (Step 1)",
+          "elementType": "button",
+          "sourceText": "Next",
+          "accessibleName": "Next",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 1 footer action; disabled until a MAC ID is entered",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-02-enter-mac-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Stepper label - Select Device Type",
+          "elementType": "tab",
+          "sourceText": "Select Device Type",
+          "accessibleName": "Step 2 of 4, Select Device Type",
+          "placeholder": null,
+          "context": "Add Device wizard stepper, step 2 label (visible after Step 1 Next is clicked; stepper total renumbers to 4)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Stepper label - Invite Customer (disabled)",
+          "elementType": "tab",
+          "sourceText": "Invite Customer",
+          "accessibleName": "Step 3 of 4, Invite Customer",
+          "placeholder": null,
+          "context": "Add Device wizard stepper, step 3 label, disabled while on Select Device Type screen",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Stepper label - Review (disabled)",
+          "elementType": "tab",
+          "sourceText": "Review",
+          "accessibleName": "Step 4 of 4, Review",
+          "placeholder": null,
+          "context": "Add Device wizard stepper, step 4 label, disabled while on Select Device Type screen",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Select Device Type section heading",
+          "elementType": "heading",
+          "sourceText": "Select Device Type",
+          "accessibleName": "Select Device Type",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2 panel heading",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Select Device Type instructions",
+          "elementType": "label",
+          "sourceText": "Select a device type from the list to continue.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2 panel description text",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type search box",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Search",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type search field",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search button",
+          "elementType": "button",
+          "sourceText": "Search",
+          "accessibleName": "Search",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, search action button",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Category filter - All",
+          "elementType": "button",
+          "sourceText": "All",
+          "accessibleName": "All",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device category filter tabs",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Category filter - Comfort & Air",
+          "elementType": "button",
+          "sourceText": "Comfort & Air",
+          "accessibleName": "Comfort & Air",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device category filter tabs",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Category filter - Security",
+          "elementType": "button",
+          "sourceText": "Security",
+          "accessibleName": "Security",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device category filter tabs",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Category filter - Video",
+          "elementType": "button",
+          "sourceText": "Video",
+          "accessibleName": "Video",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device category filter tabs",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Category filter - Water",
+          "elementType": "button",
+          "sourceText": "Water",
+          "accessibleName": "Water",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device category filter tabs",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - Control4 Smart Thermostat",
+          "elementType": "button",
+          "sourceText": "Honeywell Home Control4 Smart Thermostat",
+          "accessibleName": "Honeywell Home Control4 Smart Thermostat",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: Honeywell Home)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - CX4 Bullet Camera (disabled)",
+          "elementType": "button",
+          "sourceText": "First Alert CX4 Bullet Camera",
+          "accessibleName": "First Alert CX4 Bullet Camera",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: First Alert); listed as disabled/unavailable for this account",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - CX4 Dome Camera (disabled)",
+          "elementType": "button",
+          "sourceText": "First Alert CX4 Dome Camera",
+          "accessibleName": "First Alert CX4 Dome Camera",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: First Alert); listed as disabled/unavailable for this account",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - CX4 Turret Camera (disabled)",
+          "elementType": "button",
+          "sourceText": "First Alert CX4 Turret Camera",
+          "accessibleName": "First Alert CX4 Turret Camera",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: First Alert); listed as disabled/unavailable for this account",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - CX6 Turret Camera (disabled)",
+          "elementType": "button",
+          "sourceText": "First Alert CX6 Turret Camera",
+          "accessibleName": "First Alert CX6 Turret Camera",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: First Alert); listed as disabled/unavailable for this account",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - ElitePRO S1000/X7S Smart Thermostat",
+          "elementType": "button",
+          "sourceText": "Honeywell Home ElitePRO S1000/X7S Smart Thermostat",
+          "accessibleName": "Honeywell Home ElitePRO S1000/X7S Smart Thermostat",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: Honeywell Home)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - ElitePRO S1100/X8Q Smart Thermostat",
+          "elementType": "button",
+          "sourceText": "Honeywell Home ElitePRO S1100/X8Q Smart Thermostat",
+          "accessibleName": "Honeywell Home ElitePRO S1100/X8Q Smart Thermostat",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: Honeywell Home)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": "device-btn-elite_pro_s1200_x8s",
+          "elementName": "Device type option - ElitePRO S1200/X8S Smart Thermostat (selected per test scope)",
+          "elementType": "button",
+          "sourceText": "Honeywell Home ElitePRO S1200/X8S Smart Thermostat",
+          "accessibleName": "Honeywell Home ElitePRO S1200/X8S Smart Thermostat",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: Honeywell Home); this is the entry selected per configured test scope ('ElitePro S1200/X8S Smart Thermostat')",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - ElitePRO S900/X7B Smart Thermostat",
+          "elementType": "button",
+          "sourceText": "Honeywell Home ElitePRO S900/X7B Smart Thermostat",
+          "accessibleName": "Honeywell Home ElitePRO S900/X7B Smart Thermostat",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: Honeywell Home)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - FocusPRO S200/X2S Thermostat",
+          "elementType": "button",
+          "sourceText": "Honeywell Home FocusPRO S200/X2S Thermostat",
+          "accessibleName": "Honeywell Home FocusPRO S200/X2S Thermostat",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: Honeywell Home)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - L1 Leak & Freeze Detector",
+          "elementType": "button",
+          "sourceText": "First Alert L1 Leak & Freeze Detector",
+          "accessibleName": "First Alert L1 Leak & Freeze Detector",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: First Alert)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - L2 WiFi Water Sensor & Switch",
+          "elementType": "button",
+          "sourceText": "First Alert L2 WiFi Water Sensor & Switch",
+          "accessibleName": "First Alert L2 WiFi Water Sensor & Switch",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: First Alert)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - L5 WiFi Water Leak Shutoff Valve",
+          "elementType": "button",
+          "sourceText": "First Alert L5 WiFi Water Leak Shutoff Valve",
+          "accessibleName": "First Alert L5 WiFi Water Leak Shutoff Valve",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: First Alert)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - L7 Smart Water Flow Monitor & Shut Off Valve",
+          "elementType": "button",
+          "sourceText": "First Alert L7 Smart Water Flow Monitor & Shut Off Valve",
+          "accessibleName": "First Alert L7 Smart Water Flow Monitor & Shut Off Valve",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: First Alert)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - ProSeries 7\" AIO Panel",
+          "elementType": "button",
+          "sourceText": "First Alert ProSeries 7\" AIO Panel",
+          "accessibleName": "First Alert ProSeries 7\" AIO Panel",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: First Alert)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - T10/T10+ Smart Thermostat",
+          "elementType": "button",
+          "sourceText": "Honeywell Home T10/T10+ Smart Thermostat",
+          "accessibleName": "Honeywell Home T10/T10+ Smart Thermostat",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: Honeywell Home)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - T5+ Smart Thermostat",
+          "elementType": "button",
+          "sourceText": "Honeywell Home T5+ Smart Thermostat",
+          "accessibleName": "Honeywell Home T5+ Smart Thermostat",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: Honeywell Home)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - T6 Pro Smart Thermostat",
+          "elementType": "button",
+          "sourceText": "Honeywell Home T6 Pro Smart Thermostat",
+          "accessibleName": "Honeywell Home T6 Pro Smart Thermostat",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: Honeywell Home)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - T9 Smart Thermostat",
+          "elementType": "button",
+          "sourceText": "Honeywell Home T9 Smart Thermostat",
+          "accessibleName": "Honeywell Home T9 Smart Thermostat",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: Honeywell Home)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - Vista HX",
+          "elementType": "button",
+          "sourceText": "First Alert Vista HX",
+          "accessibleName": "First Alert Vista HX",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: First Alert)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - VX1 HD Doorbell",
+          "elementType": "button",
+          "sourceText": "First Alert VX1 HD Doorbell",
+          "accessibleName": "First Alert VX1 HD Doorbell",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: First Alert)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - VX3 HD Outdoor Camera",
+          "elementType": "button",
+          "sourceText": "First Alert VX3 HD Outdoor Camera",
+          "accessibleName": "First Alert VX3 HD Outdoor Camera",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: First Alert)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Device type option - VX5 HD Indoor Camera",
+          "elementType": "button",
+          "sourceText": "First Alert VX5 HD Indoor Camera",
+          "accessibleName": "First Alert VX5 HD Indoor Camera",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2, device type list (brand: First Alert)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancel button (Step 2)",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2 footer action",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Previous button (Step 2)",
+          "elementType": "button",
+          "sourceText": "Previous",
+          "accessibleName": "Previous",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2 footer action",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Next button (Step 2)",
+          "elementType": "button",
+          "sourceText": "Next",
+          "accessibleName": "Next",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 2 footer action; disabled until a device type is selected",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-03-select-device-type.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Device wizard heading (Step 3, dynamic with device name)",
+          "elementType": "heading",
+          "sourceText": "Add ElitePRO S1200/X8S Smart Thermostat",
+          "accessibleName": "Add ElitePRO S1200/X8S Smart Thermostat",
+          "placeholder": null,
+          "context": "Add Device wizard, page heading from Step 3 onward; template appears to be 'Add {Selected Device Type}'",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-04-invite-customer.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invite Customer section heading",
+          "elementType": "heading",
+          "sourceText": "Invite Customer",
+          "accessibleName": "Invite Customer",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 3 panel heading (includes an adjacent info icon/tooltip trigger)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-04-invite-customer.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invite Customer instructions",
+          "elementType": "label",
+          "sourceText": "Schedule when the device will appear in the customer's app. The customer will be able to begin using the device once the invite is sent.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Device wizard, Step 3 panel description text",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-04-invite-customer.png"
+        },
+        {
+          "elementId": "invite-customer-now",
+          "elementName": "Send Now option - title",
+          "elementType": "button",
+          "sourceText": "Send Now",
+          "accessibleName": "Send Now Sends immediately",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 3, invite timing option card",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-04-invite-customer.png"
+        },
+        {
+          "elementId": "invite-customer-now",
+          "elementName": "Send Now option - subtext",
+          "elementType": "label",
+          "sourceText": "Sends immediately",
+          "accessibleName": "Send Now Sends immediately",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 3, invite timing option card subtext",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-04-invite-customer.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Send After Install option - title",
+          "elementType": "button",
+          "sourceText": "Send After Install",
+          "accessibleName": "Send After Install Send when installation is complete",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 3, invite timing option card (not selected in this run)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-04-invite-customer.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Send After Install option - subtext",
+          "elementType": "label",
+          "sourceText": "Send when installation is complete",
+          "accessibleName": "Send After Install Send when installation is complete",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 3, invite timing option card subtext (not selected in this run)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-04-invite-customer.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancel button (Step 3)",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 3 footer action",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-04-invite-customer.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Previous button (Step 3)",
+          "elementType": "button",
+          "sourceText": "Previous",
+          "accessibleName": "Previous",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 3 footer action",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-04-invite-customer.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Next button (Step 3)",
+          "elementType": "button",
+          "sourceText": "Next",
+          "accessibleName": "Next",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 3 footer action; disabled until an invite timing option is selected",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-04-invite-customer.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review section heading",
+          "elementType": "heading",
+          "sourceText": "Review",
+          "accessibleName": "Review",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 4 panel heading",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-05-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review instructions",
+          "elementType": "label",
+          "sourceText": "Confirm setup before adding the device to the customer's account.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Device wizard, Step 4 panel description text",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-05-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review card - MAC ID heading",
+          "elementType": "heading",
+          "sourceText": "MAC ID",
+          "accessibleName": "MAC ID",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 4, Review summary card heading",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-05-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review card - MAC ID Edit button",
+          "elementType": "button",
+          "sourceText": "Edit",
+          "accessibleName": "Edit",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 4, Review summary card action (returns to Step 1)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-05-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review card - MAC ID label",
+          "elementType": "label",
+          "sourceText": "MAC ID",
+          "accessibleName": "MAC ID",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 4, Review summary card field label",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-05-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review card - MAC ID value (dynamic/test data)",
+          "elementType": "label",
+          "sourceText": "5C:FC:E1:4B:5E:82",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Device wizard, Step 4, Review summary card value; dynamic data reflecting the entered MAC ID (5CFCE14B5E82), reformatted with colons by the UI. Not a static translation string.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-05-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review card - Device Type heading",
+          "elementType": "heading",
+          "sourceText": "Device Type",
+          "accessibleName": "Device Type",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 4, Review summary card heading",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-05-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review card - Device Type Edit button",
+          "elementType": "button",
+          "sourceText": "Edit",
+          "accessibleName": "Edit",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 4, Review summary card action (returns to Step 2)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-05-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review card - Device Type label",
+          "elementType": "label",
+          "sourceText": "Device Type",
+          "accessibleName": "Device Type",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 4, Review summary card field label",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-05-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review card - Device Type value",
+          "elementType": "label",
+          "sourceText": "ElitePRO S1200/X8S Smart Thermostat",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Device wizard, Step 4, Review summary card value, reflecting the device type selected in Step 2",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-05-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review card - Customer Invite heading",
+          "elementType": "heading",
+          "sourceText": "Customer Invite",
+          "accessibleName": "Customer Invite",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 4, Review summary card heading",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-05-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review card - Customer Invite Edit button",
+          "elementType": "button",
+          "sourceText": "Edit",
+          "accessibleName": "Edit",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 4, Review summary card action (returns to Step 3)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-05-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Review card - Customer Invite timing value",
+          "elementType": "label",
+          "sourceText": "Timing: Send Now",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Device wizard, Step 4, Review summary card value; template appears to be 'Timing: {Selected Option}', reflecting 'Send Now' chosen in Step 3",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-05-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancel button (Step 4)",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 4 footer action",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-05-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Previous button (Step 4)",
+          "elementType": "button",
+          "sourceText": "Previous",
+          "accessibleName": "Previous",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 4 footer action",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-05-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Save button (Step 4)",
+          "elementType": "button",
+          "sourceText": "Save",
+          "accessibleName": "Save",
+          "placeholder": null,
+          "context": "Add Device wizard, Step 4 footer action; submits the new device",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-05-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Processing dialog title",
+          "elementType": "dialog",
+          "sourceText": "Add Device",
+          "accessibleName": "Add Device",
+          "placeholder": null,
+          "context": "Transient processing dialog shown immediately after clicking Save, before the final confirmation/customer page is shown",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Processing dialog status - phase 1",
+          "elementType": "dialog",
+          "sourceText": "Still Working...",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Transient processing dialog, first status message observed while device is being saved",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Processing dialog status - phase 2",
+          "elementType": "dialog",
+          "sourceText": "Almost Done...",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Transient processing dialog, second status message observed while device is being saved",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Processing dialog subtext",
+          "elementType": "dialog",
+          "sourceText": "This may take a few moments...",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Transient processing dialog, supporting text shown under both status phases",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Confirmation banner title (post-save)",
+          "elementType": "notification",
+          "sourceText": "Customer Invite Sent",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, shown automatically after Save completes and the wizard redirects back; this is the closest equivalent to the requested confirmation 'pop up' — see Limitations",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Confirmation banner body (post-save, dynamic date)",
+          "elementType": "notification",
+          "sourceText": "Customer Invited on 10/22/2026.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, confirmation banner body; template appears to be 'Customer Invited on {date}.'. Date value is dynamic/environment-specific test data, not a static translation string.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resend Invite button",
+          "elementType": "button",
+          "sourceText": "Resend Invite",
+          "accessibleName": "Resend Invite",
+          "placeholder": null,
+          "context": "Customer detail page, confirmation banner action button",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Consent Pending alert title",
+          "elementType": "notification",
+          "sourceText": "Consent Pending",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Alerts section banner (after device added)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Consent Pending alert description",
+          "elementType": "notification",
+          "sourceText": "A request to gain access to this locations data was sent and approval is pending. Once the customer grants consent, Pro-IQ Customer Alerts will be fully activated for this location.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Alerts section banner body (after device added)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices table - Device Type column header",
+          "elementType": "label",
+          "sourceText": "Device Type",
+          "accessibleName": "Device Type",
+          "placeholder": null,
+          "context": "Customer detail page, Devices table column header (after device added)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices table - Device Name column header",
+          "elementType": "label",
+          "sourceText": "Device Name",
+          "accessibleName": "Device Name",
+          "placeholder": null,
+          "context": "Customer detail page, Devices table column header (after device added)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices table - MAC ID column header",
+          "elementType": "label",
+          "sourceText": "MAC ID",
+          "accessibleName": "MAC ID",
+          "placeholder": null,
+          "context": "Customer detail page, Devices table column header (after device added)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices table - Status column header",
+          "elementType": "label",
+          "sourceText": "Status",
+          "accessibleName": "Status",
+          "placeholder": null,
+          "context": "Customer detail page, Devices table column header (after device added)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices table - Customer Access column header",
+          "elementType": "label",
+          "sourceText": "Customer Access",
+          "accessibleName": "Customer Access",
+          "placeholder": null,
+          "context": "Customer detail page, Devices table column header (after device added)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices table - new row Device Type value",
+          "elementType": "label",
+          "sourceText": "ElitePro S1200 Thermostat",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Devices table data row for the newly added device. NOTE: displayed label differs from the wizard's selection-list/review label 'ElitePRO S1200/X8S Smart Thermostat' (different casing of 'Pro'/'PRO' and a shortened model code) — flagged as an inconsistency to watch for, not removed as a duplicate.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices table - new row Status value",
+          "elementType": "label",
+          "sourceText": "Registered",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Devices table data row status value for the newly added device",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices table - new row Customer Access value",
+          "elementType": "label",
+          "sourceText": "Invited",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Devices table data row customer access value for the newly added device",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Devices table - row Delete button",
+          "elementType": "button",
+          "sourceText": "Delete",
+          "accessibleName": "Delete",
+          "placeholder": null,
+          "context": "Customer detail page, Devices table row action (after device added)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table - Service Type column header",
+          "elementType": "label",
+          "sourceText": "Service Type",
+          "accessibleName": "Service Type",
+          "placeholder": null,
+          "context": "Customer detail page, Services table column header (after device added)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table - Associated Device column header",
+          "elementType": "label",
+          "sourceText": "Associated Device",
+          "accessibleName": "Associated Device",
+          "placeholder": null,
+          "context": "Customer detail page, Services table column header (after device added)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table - Service Status column header",
+          "elementType": "label",
+          "sourceText": "Service Status",
+          "accessibleName": "Service Status",
+          "placeholder": null,
+          "context": "Customer detail page, Services table column header (after device added); includes an info icon",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table - Customer Consent column header",
+          "elementType": "label",
+          "sourceText": "Customer Consent",
+          "accessibleName": "Customer Consent",
+          "placeholder": null,
+          "context": "Customer detail page, Services table column header (after device added); includes an info icon",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table - Brand Profile row Service Type value",
+          "elementType": "label",
+          "sourceText": "Brand Profile",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Services table data row, auto-created service entry after device added",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table - row Service Status value (Pending)",
+          "elementType": "label",
+          "sourceText": "Pending",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Services table data row status value",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table - row Customer Consent value (dynamic date)",
+          "elementType": "label",
+          "sourceText": "Pending (sent: 12/10/2026)",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Services table data row consent value; template appears to be 'Pending (sent: {date})'. Date is dynamic/environment-specific test data, not a static translation string.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table - row Remove button",
+          "elementType": "button",
+          "sourceText": "Remove",
+          "accessibleName": "Remove",
+          "placeholder": null,
+          "context": "Customer detail page, Services table row action for Brand Profile entry",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table - Customer Alerts row Service Type value",
+          "elementType": "label",
+          "sourceText": "Customer Alerts",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Services table data row, auto-created service entry after device added",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table - row Resend Consent button",
+          "elementType": "button",
+          "sourceText": "Resend Consent",
+          "accessibleName": "Resend Consent",
+          "placeholder": null,
+          "context": "Customer detail page, Services table row action for Customer Alerts entry",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-device-06-confirmation.png"
+        }
+      ]
+    }
+  ]
+}

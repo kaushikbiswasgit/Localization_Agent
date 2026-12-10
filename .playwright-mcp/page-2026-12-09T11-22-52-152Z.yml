@@ -1,0 +1,69 @@
+- generic [ref=f4e19]:
+  - banner [ref=f4e21]:
+    - generic [ref=f4e23]:
+      - link "Home" [ref=f4e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e30]:
+        - button "header-notifications-inactive" [ref=f4e32] [cursor=pointer]
+        - button "KB" [ref=f4e36] [cursor=pointer]
+  - generic [ref=f4e413]:
+    - navigation [ref=f4e415]:
+      - generic [ref=f4e416]:
+        - link "Dashboard" [ref=f4e794] [cursor=pointer]:
+          - /url: /
+        - link "Services" [ref=f4e795] [cursor=pointer]:
+          - /url: /billing/subscription/details
+        - text: Pro-IQ™ Predict
+    - generic [ref=f4e420]:
+      - generic [ref=f4e421]:
+        - generic [ref=f4e422]:
+          - img "Thumb 1" [ref=f4e424] [cursor=pointer]
+          - img "Thumb 2" [ref=f4e426] [cursor=pointer]
+          - img "Thumb 3" [ref=f4e428] [cursor=pointer]
+        - generic [ref=f4e429]:
+          - img "Pro-IQ™ Predict" [ref=f4e431]
+          - generic [ref=f4e432]: Roll over image to zoom. Right click on thumbnail to save image.
+      - generic [ref=f4e433]:
+        - img "Resideo" [ref=f4e434]
+        - heading "Pro-IQ™ Predict" [level=2] [ref=f4e435]
+        - generic [ref=f4e436]: "SKU: PROIQAL2"
+        - generic [ref=f4e437]:
+          - generic [ref=f4e438]: "Select a Plan :"
+          - combobox [ref=f4e439] [cursor=pointer]:
+            - option "Pro-IQ™ Predict" [selected]
+        - generic [ref=f4e440]: Pro-IQ™ Predict is our most advanced plan and part of the Resideo Pro-IQ™ connected suite of services. It delivers predictive diagnostics and real-tim... Read more
+      - generic [ref=f4e441]:
+        - generic [ref=f4e442]:
+          - generic [ref=f4e443]: USD $5.00
+          - generic [ref=f4e444]: per household / month
+        - button "Change Service" [ref=f4e445] [cursor=pointer]
+    - generic [ref=f4e446]:
+      - generic [ref=f4e448]:
+        - button "Compare Plan" [ref=f4e449] [cursor=pointer]
+        - button "Overview" [ref=f4e450] [cursor=pointer]
+        - button "Get Started" [ref=f4e451] [cursor=pointer]
+        - button "Resources" [ref=f4e452] [cursor=pointer]
+        - button "Specifications" [ref=f4e453] [cursor=pointer]
+      - generic [ref=f4e784]:
+        - heading "Pro-IQ™ Predict Specifications" [level=2] [ref=f4e785]
+        - table [ref=f4e786]:
+          - rowgroup [ref=f4e787]:
+            - row [ref=f4e788]:
+              - cell "For Use With" [ref=f4e789]
+              - cell "Redlink™ 3.0 ElitePRO thermostats; EIM; CT Clamps; ERM" [ref=f4e790]
+            - row [ref=f4e791]:
+              - cell "Service Period" [ref=f4e792]
+              - cell "Monthly Subscription" [ref=f4e793]
+  - contentinfo [ref=f4e176]:
+    - paragraph [ref=f4e177]:
+      - link "Resideo.com|" [ref=f4e178] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e179] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f4e180] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f4e181] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f4e182] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e183]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

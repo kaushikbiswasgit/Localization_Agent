@@ -1,0 +1,408 @@
+- generic [ref=f10e1]:
+  - generic [ref=f10e1585]:
+    - banner [ref=f10e1587]:
+      - generic [ref=f10e1589]:
+        - link "Home" [ref=f10e1590] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f10e1596]:
+          - button "header-notifications-inactive" [ref=f10e1598] [cursor=pointer]
+          - button "KB" [ref=f10e1602] [cursor=pointer]
+    - generic [ref=f10e1608]:
+      - navigation "Main navigation" [ref=f10e1611]:
+        - list [ref=f10e1612]:
+          - listitem [ref=f10e1613]:
+            - link "Dashboard" [ref=f10e1614] [cursor=pointer]:
+              - /url: /mybusiness/dashboard
+          - listitem [ref=f10e1615]:
+            - link "Customer Accounts" [ref=f10e1616] [cursor=pointer]:
+              - /url: /mybusiness/customers/account-lookup
+          - listitem [ref=f10e1625]:
+            - link "Manage Company" [ref=f10e1626] [cursor=pointer]:
+              - /url: /mybusiness/company/contact
+          - listitem [ref=f10e1628]:
+            - link "Marketing" [ref=f10e1629] [cursor=pointer]:
+              - /url: /mybusiness/services/brand-profile
+          - listitem [ref=f10e1631]:
+            - link "Tools" [ref=f10e1632] [cursor=pointer]:
+              - /url: /mybusiness/configuration-templates
+          - listitem [ref=f10e1634]:
+            - link "Services" [ref=f10e1635] [cursor=pointer]:
+              - /url: /billing/subscription/details
+          - listitem [ref=f10e1636]:
+            - link "Business Intelligence" [ref=f10e1637] [cursor=pointer]:
+              - /url: /mybusiness/business-intelligence
+          - listitem [ref=f10e1638]:
+            - link "Training & Support" [ref=f10e1639] [cursor=pointer]:
+              - /url: /mybusiness/training
+      - generic [ref=f10e2841]:
+        - generic [ref=f10e2842]:
+          - generic [ref=f10e2846]:
+            - button "Go Back" [ref=f10e2847] [cursor=pointer]
+            - 'heading "Edit Customer Alerts: Test 22 oct stage" [level=1] [ref=f10e2850]'
+          - list [ref=f10e2854]:
+            - listitem "Thermostats" [ref=f10e2855]
+            - listitem "Water" [ref=f10e2858]
+        - main [ref=f10e2861]:
+          - generic [ref=f10e2862]:
+            - button "All" [ref=f10e2863] [cursor=pointer]
+            - button "Urgent" [ref=f10e2864] [cursor=pointer]
+            - button "Warning" [ref=f10e2865] [cursor=pointer]
+            - button "Notice" [ref=f10e2866] [cursor=pointer]
+          - generic [ref=f10e2867]:
+            - heading "Thermostat Alert Settings" [level=3] [ref=f10e2869]
+            - generic [ref=f10e2871]:
+              - log [ref=f10e2873]
+              - combobox [expanded] [ref=f10e2881]
+          - generic [ref=f10e2886]:
+            - generic [ref=f10e2887] [cursor=pointer]:
+              - generic [ref=f10e2888]: Urgent
+              - generic [ref=f10e2894]: Coil Reached Cutoff Temperature
+              - generic [ref=f10e2897]:
+                - button "Edit" [ref=f10e2898]
+                - checkbox [checked] [ref=f10e2903]
+            - generic [ref=f10e2905] [cursor=pointer]:
+              - generic [ref=f10e2906]: Urgent
+              - generic [ref=f10e2912]: Dry Contact Custom Alert
+              - generic [ref=f10e2915]:
+                - button "Edit" [ref=f10e2916]
+                - checkbox [checked] [ref=f10e2921]
+            - generic [ref=f10e2923] [cursor=pointer]:
+              - generic [ref=f10e2924]: Urgent
+              - generic [ref=f10e2930]: Dry Contact Detected Error
+              - generic [ref=f10e2933]:
+                - button "Edit" [ref=f10e2934]
+                - checkbox [checked] [ref=f10e2939]
+            - generic [ref=f10e2941] [cursor=pointer]:
+              - generic [ref=f10e2942]: Urgent
+              - generic [ref=f10e2948]: Dry Contact Detected Fan Failure
+              - generic [ref=f10e2951]:
+                - button "Edit" [ref=f10e2952]
+                - checkbox [checked] [ref=f10e2957]
+            - generic [ref=f10e2959] [cursor=pointer]:
+              - generic [ref=f10e2960]: Urgent
+              - generic [ref=f10e2966]: Dry Contact Detected Full Drain Pan
+              - generic [ref=f10e2969]:
+                - button "Edit" [ref=f10e2970]
+                - checkbox [checked] [ref=f10e2975]
+            - generic [ref=f10e2977] [cursor=pointer]:
+              - generic [ref=f10e2978]: Urgent
+              - generic [ref=f10e2984]: Dry Contact Detected Water Leak
+              - generic [ref=f10e2987]:
+                - button "Edit" [ref=f10e2988]
+                - checkbox [checked] [ref=f10e2993]
+            - generic [ref=f10e2995] [cursor=pointer]:
+              - generic [ref=f10e2996]: Urgent
+              - generic [ref=f10e3002]: Heat Pump Failure
+              - generic [ref=f10e3005]:
+                - button "Edit" [ref=f10e3006]
+                - checkbox [checked] [ref=f10e3011]
+            - generic [ref=f10e3013] [cursor=pointer]:
+              - generic [ref=f10e3014]: Urgent
+              - generic [ref=f10e3020]: Indoor Humidity Above 85%
+              - generic [ref=f10e3023]:
+                - button "Edit" [ref=f10e3024]
+                - checkbox [checked] [ref=f10e3029]
+            - generic [ref=f10e3031] [cursor=pointer]:
+              - generic [ref=f10e3032]: Urgent
+              - generic [ref=f10e3038]: Indoor Humidity Below 15%
+              - generic [ref=f10e3041]:
+                - button "Edit" [ref=f10e3042]
+                - checkbox [checked] [ref=f10e3047]
+            - generic [ref=f10e3049] [cursor=pointer]:
+              - generic [ref=f10e3050]: Urgent
+              - generic [ref=f10e3056]: Indoor Temperature Above 85°F
+              - generic [ref=f10e3059]:
+                - button "Edit" [ref=f10e3060]
+                - checkbox [checked] [ref=f10e3065]
+            - generic [ref=f10e3067] [cursor=pointer]:
+              - generic [ref=f10e3068]: Urgent
+              - generic [ref=f10e3074]: Indoor Temperature Below 45°F
+              - generic [ref=f10e3077]:
+                - button "Edit" [ref=f10e3078]
+                - checkbox [checked] [ref=f10e3083]
+            - generic [ref=f10e3085] [cursor=pointer]:
+              - generic [ref=f10e3086]: Urgent
+              - generic [ref=f10e3092]: Internal Sensor Failure
+              - generic [ref=f10e3095]:
+                - button "Edit" [ref=f10e3096]
+                - checkbox [checked] [ref=f10e3101]
+            - generic [ref=f10e3103] [cursor=pointer]:
+              - generic [ref=f10e3104]: Warning
+              - generic [ref=f10e3110]: Discharge Air Temperature Sensor Failure
+              - generic [ref=f10e3113]:
+                - button "Edit" [ref=f10e3114]
+                - checkbox [checked] [ref=f10e3119]
+            - generic [ref=f10e3121] [cursor=pointer]:
+              - generic [ref=f10e3122]: Warning
+              - generic [ref=f10e3128]: Indoor CO2 worse than 1001 - 1500 ppm.
+              - generic [ref=f10e3131]:
+                - button "Edit" [ref=f10e3132]
+                - checkbox [ref=f10e3137]
+            - generic [ref=f10e3139] [cursor=pointer]:
+              - generic [ref=f10e3140]: Warning
+              - generic [ref=f10e3146]: Indoor Temperature Sensor Failure
+              - generic [ref=f10e3149]:
+                - button "Edit" [ref=f10e3150]
+                - checkbox [checked] [ref=f10e3155]
+            - generic [ref=f10e3157] [cursor=pointer]:
+              - generic [ref=f10e3158]: Warning
+              - generic [ref=f10e3164]: Indoor VOCs worse than 3.0 - 10.0 µg/m³
+              - generic [ref=f10e3167]:
+                - button "Edit" [ref=f10e3168]
+                - checkbox [ref=f10e3173]
+            - generic [ref=f10e3175] [cursor=pointer]:
+              - generic [ref=f10e3176]: Warning
+              - generic [ref=f10e3182]: Outdoor Temperature Sensor Failure
+              - generic [ref=f10e3185]:
+                - button "Edit" [ref=f10e3186]
+                - checkbox [checked] [ref=f10e3191]
+            - generic [ref=f10e3193] [cursor=pointer]:
+              - generic [ref=f10e3194]: Warning
+              - generic [ref=f10e3200]: Return Air Temperature Sensor Failure
+              - generic [ref=f10e3203]:
+                - button "Edit" [ref=f10e3204]
+                - checkbox [checked] [ref=f10e3209]
+            - generic [ref=f10e3211] [cursor=pointer]:
+              - generic [ref=f10e3212]: Warning
+              - generic [ref=f10e3218]: Service Reminder
+              - generic [ref=f10e3221]:
+                - button "Edit" [ref=f10e3222]
+                - checkbox [checked] [ref=f10e3227]
+            - generic [ref=f10e3229] [cursor=pointer]:
+              - generic [ref=f10e3230]: Notice
+              - generic [ref=f10e3236]: Air Filter Replacement Reminder
+              - generic [ref=f10e3239]:
+                - button "Edit" [ref=f10e3240]
+                - checkbox [checked] [ref=f10e3245]
+            - generic [ref=f10e3247] [cursor=pointer]:
+              - generic [ref=f10e3248]: Notice
+              - generic [ref=f10e3254]: Date & Time Unknown
+              - generic [ref=f10e3257]:
+                - button "Edit" [ref=f10e3258]
+                - checkbox [checked] [ref=f10e3263]
+            - generic [ref=f10e3265] [cursor=pointer]:
+              - generic [ref=f10e3266]: Notice
+              - generic [ref=f10e3272]: Dehumidifier Filter Replacement Reminder
+              - generic [ref=f10e3275]:
+                - button "Edit" [ref=f10e3276]
+                - checkbox [checked] [ref=f10e3281]
+            - generic [ref=f10e3283] [cursor=pointer]:
+              - generic [ref=f10e3284]: Notice
+              - generic [ref=f10e3290]: Device is Offline
+              - generic [ref=f10e3293]:
+                - button "Edit" [ref=f10e3294]
+                - checkbox [ref=f10e3299]
+            - generic [ref=f10e3301] [cursor=pointer]:
+              - generic [ref=f10e3302]: Notice
+              - generic [ref=f10e3308]: Dry Contact Detected Dirty Air Filter
+              - generic [ref=f10e3311]:
+                - button "Edit" [ref=f10e3312]
+                - checkbox [checked] [ref=f10e3317]
+            - generic [ref=f10e3319] [cursor=pointer]:
+              - generic [ref=f10e3320]: Notice
+              - generic [ref=f10e3326]: Humidifier Pad Replacement Reminder
+              - generic [ref=f10e3329]:
+                - button "Edit" [ref=f10e3330]
+                - checkbox [checked] [ref=f10e3335]
+            - generic [ref=f10e3337] [cursor=pointer]:
+              - generic [ref=f10e3338]: Notice
+              - generic [ref=f10e3344]: Indoor Air Sensor Communication Error
+              - generic [ref=f10e3347]:
+                - button "Edit" [ref=f10e3348]
+                - checkbox [checked] [ref=f10e3353]
+            - generic [ref=f10e3355] [cursor=pointer]:
+              - generic [ref=f10e3356]: Notice
+              - generic [ref=f10e3362]: Indoor Air Sensor Failure
+              - generic [ref=f10e3365]:
+                - button "Edit" [ref=f10e3366]
+                - checkbox [checked] [ref=f10e3371]
+            - generic [ref=f10e3373] [cursor=pointer]:
+              - generic [ref=f10e3374]: Notice
+              - generic [ref=f10e3380]: Indoor Air Sensor Low Battery
+              - generic [ref=f10e3383]:
+                - button "Edit" [ref=f10e3384]
+                - checkbox [checked] [ref=f10e3389]
+            - generic [ref=f10e3391] [cursor=pointer]:
+              - generic [ref=f10e3392]: Notice
+              - generic [ref=f10e3398]: Outdoor Air Sensor Communication Error
+              - generic [ref=f10e3401]:
+                - button "Edit" [ref=f10e3402]
+                - checkbox [checked] [ref=f10e3407]
+            - generic [ref=f10e3409] [cursor=pointer]:
+              - generic [ref=f10e3410]: Notice
+              - generic [ref=f10e3416]: Outdoor Air Sensor Failure
+              - generic [ref=f10e3419]:
+                - button "Edit" [ref=f10e3420]
+                - checkbox [checked] [ref=f10e3425]
+            - generic [ref=f10e3427] [cursor=pointer]:
+              - generic [ref=f10e3428]: Notice
+              - generic [ref=f10e3434]: Outdoor Air Sensor Low Battery
+              - generic [ref=f10e3437]:
+                - button "Edit" [ref=f10e3438]
+                - checkbox [checked] [ref=f10e3443]
+            - generic [ref=f10e3445] [cursor=pointer]:
+              - generic [ref=f10e3446]: Notice
+              - generic [ref=f10e3452]: Outdoor Air Sensor Not Enrolled
+              - generic [ref=f10e3455]:
+                - button "Edit" [ref=f10e3456]
+                - checkbox [checked] [ref=f10e3461]
+            - generic [ref=f10e3463] [cursor=pointer]:
+              - generic [ref=f10e3464]: Notice
+              - generic [ref=f10e3470]: System Performance Issue Detected
+              - generic [ref=f10e3473]:
+                - button "Edit" [ref=f10e3474]
+                - checkbox [checked] [ref=f10e3479]
+            - generic [ref=f10e3481] [cursor=pointer]:
+              - generic [ref=f10e3482]: Notice
+              - generic [ref=f10e3488]: Thermostat Memory Error
+              - generic [ref=f10e3491]:
+                - button "Edit" [ref=f10e3492]
+                - checkbox [checked] [ref=f10e3497]
+            - generic [ref=f10e3499] [cursor=pointer]:
+              - generic [ref=f10e3500]: Notice
+              - generic [ref=f10e3506]: Thermostat Signal Lost
+              - generic [ref=f10e3509]:
+                - button "Edit" [ref=f10e3510]
+                - checkbox [checked] [ref=f10e3515]
+            - generic [ref=f10e3517] [cursor=pointer]:
+              - generic [ref=f10e3518]: Notice
+              - generic [ref=f10e3524]: Unauthorized RedLink Device Detected
+              - generic [ref=f10e3527]:
+                - button "Edit" [ref=f10e3528]
+                - checkbox [checked] [ref=f10e3533]
+            - generic [ref=f10e3535] [cursor=pointer]:
+              - generic [ref=f10e3536]: Notice
+              - generic [ref=f10e3542]: UV Bulb Replacement Reminder
+              - generic [ref=f10e3545]:
+                - button "Edit" [ref=f10e3546]
+                - checkbox [checked] [ref=f10e3551]
+            - generic [ref=f10e3553] [cursor=pointer]:
+              - generic [ref=f10e3554]: Notice
+              - generic [ref=f10e3560]: Ventilator Core Cleaning Reminder
+              - generic [ref=f10e3563]:
+                - button "Edit" [ref=f10e3564]
+                - checkbox [checked] [ref=f10e3569]
+            - generic [ref=f10e3571] [cursor=pointer]:
+              - generic [ref=f10e3572]: Notice
+              - generic [ref=f10e3578]: Ventilator Filter Replacement Reminder
+              - generic [ref=f10e3581]:
+                - button "Edit" [ref=f10e3582]
+                - checkbox [checked] [ref=f10e3587]
+            - generic [ref=f10e3589] [cursor=pointer]:
+              - generic [ref=f10e3590]: Notice
+              - generic [ref=f10e3596]: Wired Floor Temperature Sensor Failure
+              - generic [ref=f10e3599]:
+                - button "Edit" [ref=f10e3600]
+                - checkbox [checked] [ref=f10e3605]
+            - generic [ref=f10e3607] [cursor=pointer]:
+              - generic [ref=f10e3608]: Notice
+              - generic [ref=f10e3614]: Wireless Communication Error
+              - generic [ref=f10e3617]:
+                - button "Edit" [ref=f10e3618]
+                - checkbox [checked] [ref=f10e3623]
+            - generic [ref=f10e3625] [cursor=pointer]:
+              - generic [ref=f10e3626]: Notice
+              - generic [ref=f10e3632]: Wireless Communication Not Available
+              - generic [ref=f10e3635]:
+                - button "Edit" [ref=f10e3636]
+                - checkbox [checked] [ref=f10e3641]
+    - contentinfo [ref=f10e1711]:
+      - paragraph [ref=f10e1712]:
+        - link "Resideo.com|" [ref=f10e1713] [cursor=pointer]:
+          - /url: https://resideo.com
+        - link "HoneywellHome.com|" [ref=f10e1714] [cursor=pointer]:
+          - /url: https://honeywellhome.com
+        - link "Privacy Policy|" [ref=f10e1715] [cursor=pointer]:
+          - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+        - link "Terms & Conditions|" [ref=f10e1716] [cursor=pointer]:
+          - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+        - link "Order FAQ" [ref=f10e1717] [cursor=pointer]:
+          - /url: https://www.resideo.com/us/en/pro/order-faq/
+      - paragraph [ref=f10e1718]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.
+  - generic [ref=f10e3644]:
+    - textbox "Select..." [active] [ref=f10e3650]
+    - listbox [ref=f10e3651]:
+      - option "Air Filter Replacement Reminder" [ref=f10e3652] [cursor=pointer]:
+        - checkbox [ref=f10e3654]
+      - option "Coil Reached Cutoff Temperature" [ref=f10e3658]:
+        - checkbox [ref=f10e3660]
+      - option "Date & Time Unknown" [ref=f10e3664]:
+        - checkbox [ref=f10e3666]
+      - option "Dehumidifier Filter Replacement Reminder" [ref=f10e3670]:
+        - checkbox [ref=f10e3672]
+      - option "Device is Offline" [ref=f10e3676]:
+        - checkbox [ref=f10e3678]
+      - option "Discharge Air Temperature Sensor Failure" [ref=f10e3682]:
+        - checkbox [ref=f10e3684]
+      - option "Dry Contact Custom Alert" [ref=f10e3688]:
+        - checkbox [ref=f10e3690]
+      - option "Dry Contact Detected Dirty Air Filter" [ref=f10e3694]:
+        - checkbox [ref=f10e3696]
+      - option "Dry Contact Detected Error" [ref=f10e3700]:
+        - checkbox [ref=f10e3702]
+      - option "Dry Contact Detected Fan Failure" [ref=f10e3706]:
+        - checkbox [ref=f10e3708]
+      - option "Dry Contact Detected Full Drain Pan" [ref=f10e3712]:
+        - checkbox [ref=f10e3714]
+      - option "Dry Contact Detected Water Leak" [ref=f10e3718]:
+        - checkbox [ref=f10e3720]
+      - option "Heat Pump Failure" [ref=f10e3724]:
+        - checkbox [ref=f10e3726]
+      - option "Humidifier Pad Replacement Reminder" [ref=f10e3730]:
+        - checkbox [ref=f10e3732]
+      - option "Indoor Air Sensor Communication Error" [ref=f10e3736]:
+        - checkbox [ref=f10e3738]
+      - option "Indoor Air Sensor Failure" [ref=f10e3742]:
+        - checkbox [ref=f10e3744]
+      - option "Indoor Air Sensor Low Battery" [ref=f10e3748]:
+        - checkbox [ref=f10e3750]
+      - option "Indoor CO2 worse than Bad" [ref=f10e3754]:
+        - checkbox [ref=f10e3756]
+      - option "Indoor Humidity Above 85%" [ref=f10e3760]:
+        - checkbox [ref=f10e3762]
+      - option "Indoor Humidity Below 15%" [ref=f10e3766]:
+        - checkbox [ref=f10e3768]
+      - option "Indoor Temperature Above 85°F" [ref=f10e3772]:
+        - checkbox [ref=f10e3774]
+      - option "Indoor Temperature Below 45°F" [ref=f10e3778]:
+        - checkbox [ref=f10e3780]
+      - option "Indoor Temperature Sensor Failure" [ref=f10e3784]:
+        - checkbox [ref=f10e3786]
+      - option "Indoor VOCs worse than Bad" [ref=f10e3790]:
+        - checkbox [ref=f10e3792]
+      - option "Internal Sensor Failure" [ref=f10e3796]:
+        - checkbox [ref=f10e3798]
+      - option "Outdoor Air Sensor Communication Error" [ref=f10e3802]:
+        - checkbox [ref=f10e3804]
+      - option "Outdoor Air Sensor Failure" [ref=f10e3808]:
+        - checkbox [ref=f10e3810]
+      - option "Outdoor Air Sensor Low Battery" [ref=f10e3814]:
+        - checkbox [ref=f10e3816]
+      - option "Outdoor Air Sensor Not Enrolled" [ref=f10e3820]:
+        - checkbox [ref=f10e3822]
+      - option "Outdoor Temperature Sensor Failure" [ref=f10e3826]:
+        - checkbox [ref=f10e3828]
+      - option "Return Air Temperature Sensor Failure" [ref=f10e3832]:
+        - checkbox [ref=f10e3834]
+      - option "System Performance Issue Detected" [ref=f10e3838]:
+        - checkbox [ref=f10e3840]
+      - option "Service Reminder" [ref=f10e3844]:
+        - checkbox [ref=f10e3846]
+      - option "Thermostat Memory Error" [ref=f10e3850]:
+        - checkbox [ref=f10e3852]
+      - option "Thermostat Signal Lost" [ref=f10e3856]:
+        - checkbox [ref=f10e3858]
+      - option "Unauthorized RedLink Device Detected" [ref=f10e3862]:
+        - checkbox [ref=f10e3864]
+      - option "UV Bulb Replacement Reminder" [ref=f10e3868]:
+        - checkbox [ref=f10e3870]
+      - option "Ventilator Core Cleaning Reminder" [ref=f10e3874]:
+        - checkbox [ref=f10e3876]
+      - option "Ventilator Filter Replacement Reminder" [ref=f10e3880]:
+        - checkbox [ref=f10e3882]
+      - option "Wired Floor Temperature Sensor Failure" [ref=f10e3886]:
+        - checkbox [ref=f10e3888]
+      - option "Wireless Communication Error" [ref=f10e3892]:
+        - checkbox [ref=f10e3894]
+      - option "Wireless Communication Not Available" [ref=f10e3898]:
+        - checkbox [ref=f10e3900]

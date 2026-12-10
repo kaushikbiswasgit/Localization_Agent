@@ -1,0 +1,104 @@
+- generic [ref=f4e19]:
+  - banner [ref=f4e21]:
+    - generic [ref=f4e23]:
+      - link "Home" [ref=f4e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e30]:
+        - button "header-notifications-inactive" [ref=f4e32] [cursor=pointer]
+        - button "KB" [ref=f4e36] [cursor=pointer]
+  - generic [ref=f4e413]:
+    - navigation [ref=f4e415]:
+      - generic [ref=f4e416]:
+        - link "Dashboard" [ref=f4e645] [cursor=pointer]:
+          - /url: /
+        - link "Services" [ref=f4e646] [cursor=pointer]:
+          - /url: /billing/subscription/details
+        - text: Pro-IQ™ Predict
+    - generic [ref=f4e420]:
+      - generic [ref=f4e421]:
+        - generic [ref=f4e422]:
+          - img "Thumb 1" [ref=f4e424] [cursor=pointer]
+          - img "Thumb 2" [ref=f4e426] [cursor=pointer]
+          - img "Thumb 3" [ref=f4e428] [cursor=pointer]
+        - generic [ref=f4e429]:
+          - img "Pro-IQ™ Predict" [ref=f4e431]
+          - generic [ref=f4e432]: Roll over image to zoom. Right click on thumbnail to save image.
+      - generic [ref=f4e433]:
+        - img "Resideo" [ref=f4e434]
+        - heading "Pro-IQ™ Predict" [level=2] [ref=f4e435]
+        - generic [ref=f4e436]: "SKU: PROIQAL2"
+        - generic [ref=f4e437]:
+          - generic [ref=f4e438]: "Select a Plan :"
+          - combobox [ref=f4e439] [cursor=pointer]:
+            - option "Pro-IQ™ Predict" [selected]
+        - generic [ref=f4e440]: Pro-IQ™ Predict is our most advanced plan and part of the Resideo Pro-IQ™ connected suite of services. It delivers predictive diagnostics and real-tim... Read more
+      - generic [ref=f4e441]:
+        - generic [ref=f4e442]:
+          - generic [ref=f4e443]: USD $5.00
+          - generic [ref=f4e444]: per household / month
+        - button "Change Service" [ref=f4e445] [cursor=pointer]
+    - generic [ref=f4e446]:
+      - generic [ref=f4e448]:
+        - button "Compare Plan" [ref=f4e449] [cursor=pointer]
+        - button "Overview" [active] [ref=f4e450] [cursor=pointer]
+        - button "Get Started" [ref=f4e451] [cursor=pointer]
+        - button "Resources" [ref=f4e452] [cursor=pointer]
+        - button "Specifications" [ref=f4e453] [cursor=pointer]
+      - generic [ref=f4e648]:
+        - paragraph [ref=f4e649]: The Pro‑IQ™ Predict plan uses predictive diagnostics and real-time component-level equipment insights to help HVAC pros identify potential issues before they become costly breakdowns. By arriving prepared with actionable recommendations, technicians can improve first-time fix rates, create new service opportunities, and deliver a more proactive customer experience.
+        - generic [ref=f4e651]:
+          - generic [ref=f4e652]:
+            - generic [ref=f4e653]:
+              - strong [ref=f4e654]: Company Management
+              - list [ref=f4e655]:
+                - listitem [ref=f4e656]: Create My Company
+                - listitem [ref=f4e657]: Add/Remove employees
+            - generic [ref=f4e658]:
+              - strong [ref=f4e659]: Resideo Technician App
+              - list [ref=f4e660]:
+                - listitem [ref=f4e661]: Device configuration
+                - listitem [ref=f4e662]: Save install templates
+                - listitem [ref=f4e663]: Parts & training resources
+          - generic [ref=f4e664]:
+            - generic [ref=f4e665]:
+              - strong [ref=f4e666]: Customer Management
+              - list [ref=f4e667]:
+                - listitem [ref=f4e668]: Record of customer / location / device
+                - listitem [ref=f4e669]: RNC claiming option
+            - generic [ref=f4e670]:
+              - strong [ref=f4e671]: Homeowner App Branding
+              - list [ref=f4e672]:
+                - listitem [ref=f4e673]: Pro brand impressions in Resideo Connect app
+                - listitem [ref=f4e674]: Ability to send custom alerts
+                - listitem [ref=f4e675]: Click to book options
+          - generic [ref=f4e676]:
+            - generic [ref=f4e677]:
+              - strong [ref=f4e678]: Remote Configuration and Control
+              - list [ref=f4e679]:
+                - listitem [ref=f4e680]: Remotely edit installer setup configurations
+                - listitem [ref=f4e681]: Remotely edit thermostats
+            - generic [ref=f4e682]:
+              - strong [ref=f4e683]: Customer Alerts
+              - list [ref=f4e684]:
+                - listitem [ref=f4e685]: Device & data alerts
+                - listitem [ref=f4e686]: Trends & history
+                - listitem [ref=f4e687]: Device current status
+          - generic [ref=f4e689]:
+            - strong [ref=f4e690]: Predictive Component-Level Alerts
+            - list [ref=f4e691]:
+              - listitem [ref=f4e692]: Prevent equipment failures
+              - listitem [ref=f4e693]: Optimize operational efficiency
+              - listitem [ref=f4e694]: Diagnose component issues remotely
+  - contentinfo [ref=f4e176]:
+    - paragraph [ref=f4e177]:
+      - link "Resideo.com|" [ref=f4e178] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e179] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f4e180] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f4e181] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f4e182] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e183]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

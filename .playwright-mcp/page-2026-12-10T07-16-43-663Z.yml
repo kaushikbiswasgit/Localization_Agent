@@ -1,0 +1,85 @@
+- generic [ref=f5e33]:
+  - banner [ref=f5e35]:
+    - generic [ref=f5e37]:
+      - link "Home" [ref=f5e38] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f5e44]:
+        - button "header-notifications-inactive" [ref=f5e46] [cursor=pointer]
+        - button "KB" [ref=f5e50] [cursor=pointer]
+  - generic [ref=f5e56]:
+    - navigation "Main navigation" [ref=f5e59]:
+      - list [ref=f5e60]:
+        - listitem [ref=f5e61]:
+          - link "Dashboard" [ref=f5e62] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f5e63]:
+          - link "Customer Accounts" [ref=f5e64] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+          - list [ref=f5e351]:
+            - listitem [ref=f5e352]:
+              - link "Account Lookup" [ref=f5e353] [cursor=pointer]:
+                - /url: /mybusiness/customers/account-lookup
+            - listitem [ref=f5e354]:
+              - link "Customer Alerts" [ref=f5e355] [cursor=pointer]:
+                - /url: /mybusiness/alerts/dashboard
+            - listitem [ref=f5e356]:
+              - link "Device Lookup" [ref=f5e357] [cursor=pointer]:
+                - /url: /mybusiness/customers/device-lookup
+        - listitem [ref=f5e66]:
+          - link "Manage Company" [ref=f5e67] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f5e69]:
+          - link "Marketing" [ref=f5e70] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f5e72]:
+          - link "Tools" [ref=f5e73] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f5e75]:
+          - link "Services" [ref=f5e76] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f5e77]:
+          - link "Business Intelligence" [ref=f5e78] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f5e79]:
+          - link "Training & Support" [ref=f5e80] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f5e358]:
+      - generic [ref=f5e359]:
+        - generic [ref=f5e360]:
+          - heading "Account Lookup" [level=1] [ref=f5e361]
+          - button "Add Customer" [ref=f5e363] [cursor=pointer]
+        - list [ref=f5e365]:
+          - listitem "Customers" [ref=f5e366]:
+            - link "Customers" [ref=f5e368] [cursor=pointer]:
+              - /url: /mybusiness/customers/account-lookup
+          - listitem "Companies" [ref=f5e369]:
+            - link "Companies" [active] [ref=f5e371] [cursor=pointer]:
+              - /url: /mybusiness/customers/account-lookup/companies
+      - generic [ref=f5e419]:
+        - generic [ref=f5e423]:
+          - textbox "Search" [ref=f5e424]
+          - button "Search" [ref=f5e425] [cursor=pointer]
+        - generic [ref=f5e428]:
+          - table [ref=f5e430]:
+            - rowgroup [ref=f5e431]:
+              - row [ref=f5e432]:
+                - columnheader "Company Name" [ref=f5e433] [cursor=pointer]:
+                  - button "Company Name" [ref=f5e434]
+                - columnheader "Owner" [ref=f5e435] [cursor=pointer]:
+                  - button "Owner" [ref=f5e436]
+                - columnheader "Location" [ref=f5e437]
+            - rowgroup
+          - generic [ref=f5e438]: No companies found.
+  - contentinfo [ref=f5e307]:
+    - paragraph [ref=f5e308]:
+      - link "Resideo.com|" [ref=f5e309] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f5e310] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f5e311] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f5e312] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f5e313] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f5e314]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

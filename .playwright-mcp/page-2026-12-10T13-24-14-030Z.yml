@@ -1,0 +1,159 @@
+- generic [ref=f24e19]:
+  - banner [ref=f24e21]:
+    - generic [ref=f24e23]:
+      - link "Home" [ref=f24e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f24e30]:
+        - button "header-notifications-inactive" [ref=f24e32] [cursor=pointer]
+        - button "KB" [ref=f24e36] [cursor=pointer]
+  - generic [ref=f24e42]:
+    - navigation "Main navigation" [ref=f24e45]:
+      - list [ref=f24e46]:
+        - listitem [ref=f24e47]:
+          - link "Dashboard" [ref=f24e48] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f24e49]:
+          - link "Customer Accounts" [ref=f24e50] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f24e52]:
+          - link "Manage Company" [ref=f24e53] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+          - list [ref=f24e55]:
+            - listitem [ref=f24e56]:
+              - link "Company Info" [ref=f24e57] [cursor=pointer]:
+                - /url: /mybusiness/company/contact
+            - listitem [ref=f24e58]:
+              - link "Employees" [ref=f24e59] [cursor=pointer]:
+                - /url: /mybusiness/company/employees
+            - listitem [ref=f24e60]:
+              - link "Integrations" [ref=f24e61] [cursor=pointer]:
+                - /url: /mybusiness/integrations
+            - listitem [ref=f24e62]:
+              - link "Partners" [ref=f24e63] [cursor=pointer]:
+                - /url: /mybusiness/company/partners
+        - listitem [ref=f24e64]:
+          - link "Marketing" [ref=f24e65] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f24e67]:
+          - link "Tools" [ref=f24e68] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f24e70]:
+          - link "Services" [ref=f24e71] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f24e72]:
+          - link "Business Intelligence" [ref=f24e73] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f24e74]:
+          - link "Training & Support" [ref=f24e75] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f24e4991]:
+      - generic [ref=f24e4993]:
+        - generic [ref=f24e4994]:
+          - heading "Test 22 oct stage" [level=1] [ref=f24e4995]
+          - button "Edit" [ref=f24e4996] [cursor=pointer]
+        - generic [ref=f24e5000]:
+          - generic [ref=f24e5001]:
+            - generic [ref=f24e5002]: Address
+            - generic [ref=f24e5003]: 123 William Street New York, NY, 10038 US
+          - generic [ref=f24e5004]:
+            - generic [ref=f24e5005]: Phone
+            - generic [ref=f24e5006]: "+17716226262"
+        - list [ref=f24e5008]:
+          - listitem "Branches" [ref=f24e5009]:
+            - link "Branches" [ref=f24e5011] [cursor=pointer]:
+              - /url: /mybusiness/company/contact
+          - listitem "Audit Log" [ref=f24e5012]:
+            - link "Audit Log" [active] [ref=f24e5014] [cursor=pointer]:
+              - /url: /mybusiness/company/contact/audit-log
+      - main [ref=f24e5015]:
+        - generic [ref=f24e5102]:
+          - generic [ref=f24e5104]:
+            - heading "Audit Log" [level=2] [ref=f24e5105]
+            - button "Export CSV" [ref=f24e5106] [cursor=pointer]
+          - generic [ref=f24e5112]:
+            - generic [ref=f24e5113] [cursor=pointer]
+            - textbox "MMM DD, YYYY - MMM DD, YYYY" [ref=f24e5118] [cursor=pointer]: Nov 10, 2026 - Dec 10, 2026
+          - generic [ref=f24e5122]:
+            - textbox "Search" [ref=f24e5123]
+            - button "Search" [ref=f24e5124] [cursor=pointer]
+          - table [ref=f24e5133]:
+            - rowgroup [ref=f24e5134]:
+              - row [ref=f24e5135]:
+                - columnheader "Timestamp" [ref=f24e5136] [cursor=pointer]:
+                  - button "Timestamp" [ref=f24e5137]
+                - columnheader "Action" [ref=f24e5138]
+                - columnheader "Changed by" [ref=f24e5139]
+            - rowgroup [ref=f24e5140]:
+              - row [ref=f24e5141]:
+                - cell "12/10/2026, 04:53:47 PM" [ref=f24e5142]
+                - 'cell "Updated Associate (name: Test Partner, type: Builder)" [ref=f24e5143]'
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f24e5144]
+              - row [ref=f24e5145]:
+                - cell "12/10/2026, 04:48:50 PM" [ref=f24e5146]
+                - cell "Created Customer Alert Profile" [ref=f24e5147]
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f24e5148]
+              - row [ref=f24e5149]:
+                - cell "12/10/2026, 02:53:42 PM" [ref=f24e5150]
+                - 'cell "Applied Service to Device (service: ProIQ Engage)" [ref=f24e5151]'
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f24e5152]
+              - row [ref=f24e5153]:
+                - cell "12/10/2026, 02:52:52 PM" [ref=f24e5154]
+                - 'cell "Removed Service from Device (service: BrandingPartnerDeviceService)" [ref=f24e5155]'
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f24e5156]
+              - row [ref=f24e5157]:
+                - cell "12/10/2026, 02:52:52 PM" [ref=f24e5158]
+                - cell "Removed Branding From Device" [ref=f24e5159]
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f24e5160]
+              - row [ref=f24e5161]:
+                - cell "12/10/2026, 02:38:31 PM" [ref=f24e5162]
+                - 'cell "Applied Service to Device (service: ProIQ Engage)" [ref=f24e5163]'
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f24e5164]
+              - row [ref=f24e5165]:
+                - cell "12/10/2026, 02:37:06 PM" [ref=f24e5166]
+                - 'cell "Removed Service from Device (service: BrandingPartnerDeviceService)" [ref=f24e5167]'
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f24e5168]
+              - row [ref=f24e5169]:
+                - cell "12/10/2026, 02:37:06 PM" [ref=f24e5170]
+                - cell "Removed Branding From Device" [ref=f24e5171]
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f24e5172]
+              - row [ref=f24e5173]:
+                - cell "12/10/2026, 02:34:40 PM" [ref=f24e5174]
+                - 'cell "Applied Service to Device (service: ProIQ Engage)" [ref=f24e5175]'
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f24e5176]
+              - row [ref=f24e5177]:
+                - cell "12/10/2026, 01:19:53 PM" [ref=f24e5178]
+                - 'cell "Removed Service from Device (service: BrandingPartnerDeviceService)" [ref=f24e5179]'
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f24e5180]
+              - row [ref=f24e5181]:
+                - cell "12/10/2026, 01:19:53 PM" [ref=f24e5182]
+                - cell "Removed Branding From Device" [ref=f24e5183]
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f24e5184]
+              - row [ref=f24e5185]:
+                - cell "12/10/2026, 12:59:59 PM" [ref=f24e5186]
+                - 'cell "Created Customer Location (name: Kaushik, Biswas, locationName: Kaushik Biswas Residence)" [ref=f24e5187]'
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f24e5188]
+              - row [ref=f24e5189]:
+                - cell "12/10/2026, 12:59:58 PM" [ref=f24e5190]
+                - 'cell "Created Customer (name: Kaushik Biswas, email: kaushik.biswas+baselinetest@resideo.com)" [ref=f24e5191]'
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f24e5192]
+              - row [ref=f24e5193]:
+                - cell "12/10/2026, 12:23:24 PM" [ref=f24e5194]
+                - 'cell "Created Customer Location (name: Kaushik, Biswas, locationName: Home)" [ref=f24e5195]'
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f24e5196]
+              - row [ref=f24e5197]:
+                - cell "12/10/2026, 12:23:23 PM" [ref=f24e5198]
+                - 'cell "Created Customer (name: Kaushik Biswas, email: kaushikbiswas6698@gmail.com)" [ref=f24e5199]'
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f24e5200]
+  - contentinfo [ref=f24e187]:
+    - paragraph [ref=f24e188]:
+      - link "Resideo.com|" [ref=f24e189] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f24e190] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f24e191] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f24e192] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f24e193] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f24e194]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

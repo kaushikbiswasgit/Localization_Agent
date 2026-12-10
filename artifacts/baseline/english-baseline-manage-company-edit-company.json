@@ -1,0 +1,411 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": ["Manage Company - Edit Company"],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-10T17:06:54+05:30",
+    "approvedAt": "2026-12-10T17:06:54+05:30"
+  },
+  "screens": [
+    {
+      "screenId": "manage-company-edit-company",
+      "screenName": "Manage Company - Edit Company",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Manage Company sidebar navigation link",
+          "elementType": "link",
+          "sourceText": "Manage Company",
+          "accessibleName": "Manage Company",
+          "placeholder": null,
+          "context": "Main navigation sidebar, top-level link that expands Company Info/Employees/Integrations/Partners sub-navigation. URL: /mybusiness/company/contact",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Company Info sub-navigation link",
+          "elementType": "link",
+          "sourceText": "Company Info",
+          "accessibleName": "Company Info",
+          "placeholder": null,
+          "context": "Sub-navigation list under Manage Company in sidebar",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees sub-navigation link",
+          "elementType": "link",
+          "sourceText": "Employees",
+          "accessibleName": "Employees",
+          "placeholder": null,
+          "context": "Sub-navigation list under Manage Company in sidebar",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Integrations sub-navigation link",
+          "elementType": "link",
+          "sourceText": "Integrations",
+          "accessibleName": "Integrations",
+          "placeholder": null,
+          "context": "Sub-navigation list under Manage Company in sidebar",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Partners sub-navigation link",
+          "elementType": "link",
+          "sourceText": "Partners",
+          "accessibleName": "Partners",
+          "placeholder": null,
+          "context": "Sub-navigation list under Manage Company in sidebar",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Company name page heading (dynamic value)",
+          "elementType": "heading",
+          "sourceText": null,
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Company Info view, H1 heading at top of main content area. Displays the actual company/account name, which is account-specific data and has been excluded from the baseline per data-exclusion rules. Element structure (heading level 1 immediately followed by an Edit button) is confirmed.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Edit button (Company Info view)",
+          "elementType": "button",
+          "sourceText": "Edit",
+          "accessibleName": "Edit",
+          "placeholder": null,
+          "context": "Company Info view, positioned next to the company name heading. Opens the Edit Company form.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Address field label (Company Info view)",
+          "elementType": "label",
+          "sourceText": "Address",
+          "accessibleName": "Address",
+          "placeholder": null,
+          "context": "Company Info view, company contact details block. The address value itself is account-specific data and was excluded.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Phone field label (Company Info view)",
+          "elementType": "label",
+          "sourceText": "Phone",
+          "accessibleName": "Phone",
+          "placeholder": null,
+          "context": "Company Info view, company contact details block. The phone value itself is account-specific data and was excluded.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branches tab",
+          "elementType": "tab",
+          "sourceText": "Branches",
+          "accessibleName": "Branches",
+          "placeholder": null,
+          "context": "Company Info view, tab list below company header (Branches / Audit Log)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Audit Log tab",
+          "elementType": "tab",
+          "sourceText": "Audit Log",
+          "accessibleName": "Audit Log",
+          "placeholder": null,
+          "context": "Company Info view, tab list below company header (Branches / Audit Log)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branches section heading",
+          "elementType": "heading",
+          "sourceText": "Branches",
+          "accessibleName": "Branches",
+          "placeholder": null,
+          "context": "Company Info view, H2 heading above the branches list/table",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Branch button",
+          "elementType": "button",
+          "sourceText": "Add Branch",
+          "accessibleName": "Add Branch",
+          "placeholder": null,
+          "context": "Company Info view, Branches section header, opens Add Branch flow (out of scope for this screen)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch search input placeholder",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Search by Branch Name",
+          "placeholder": "Search by Branch Name",
+          "context": "Company Info view, Branches section, search textbox above the branch cards",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search button",
+          "elementType": "button",
+          "sourceText": "Search",
+          "accessibleName": "Search",
+          "placeholder": null,
+          "context": "Company Info view, Branches section, next to the branch name search box",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Table view toggle button",
+          "elementType": "button",
+          "sourceText": "Table",
+          "accessibleName": "Table",
+          "placeholder": null,
+          "context": "Company Info view, Branches section, toggles branch list to table layout",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service Setup Incomplete status badge",
+          "elementType": "notification",
+          "sourceText": "Service Setup Incomplete",
+          "accessibleName": "Service Setup Incomplete",
+          "placeholder": null,
+          "context": "Company Info view, status badge shown on a branch card when that branch's service setup has not been completed. Observed on multiple branch cards.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch card Address field label",
+          "elementType": "label",
+          "sourceText": "Address",
+          "accessibleName": "Address",
+          "placeholder": null,
+          "context": "Company Info view, per-branch card contact details (same label text as company-level Address, different UI context). Branch address values are account-specific data and were excluded.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch card Phone field label",
+          "elementType": "label",
+          "sourceText": "Phone",
+          "accessibleName": "Phone",
+          "placeholder": null,
+          "context": "Company Info view, per-branch card contact details (same label text as company-level Phone, different UI context). Branch phone values are account-specific data and were excluded.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "View button (branch card)",
+          "elementType": "button",
+          "sourceText": "View",
+          "accessibleName": "View",
+          "placeholder": null,
+          "context": "Company Info view, present on every branch card; navigates to that branch's detail page",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Edit branch icon button (accessible name template)",
+          "elementType": "button",
+          "sourceText": "Edit {Branch Name} branch",
+          "accessibleName": "Edit {Branch Name} branch",
+          "placeholder": null,
+          "context": "Company Info view, small edit icon button on each branch card. Accessible name is a dynamic template where {Branch Name} is replaced with the actual branch name (e.g. observed as \"Edit Branch 2 branch\"); the surrounding template text \"Edit\" / \"branch\" is the translatable portion.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Edit Company form heading",
+          "elementType": "heading",
+          "sourceText": "Edit Company",
+          "accessibleName": "Edit Company",
+          "placeholder": null,
+          "context": "Edit Company form, H2 heading at top of the form, shown after clicking the Edit button on Company Info",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Edit Company form subheading/description",
+          "elementType": "label",
+          "sourceText": "Manage company details and contact information.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Edit Company form, descriptive text directly under the \"Edit Company\" heading",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Delete Company button",
+          "elementType": "button",
+          "sourceText": "Delete Company",
+          "accessibleName": "Delete Company",
+          "placeholder": null,
+          "context": "Edit Company form, top-right of the form header, destructive action. Not activated during this read-only exploration.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Business Type field label",
+          "elementType": "label",
+          "sourceText": "Business Type",
+          "accessibleName": "Business Type",
+          "placeholder": null,
+          "context": "Edit Company form, read-only field showing the company's business type category. Displayed value (e.g. \"HVAC\") is account-configuration data and was excluded; only the static field label is captured.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Name field label",
+          "elementType": "label",
+          "sourceText": "Name *",
+          "accessibleName": "Name *",
+          "placeholder": null,
+          "context": "Edit Company form, required text input for the company name. Asterisk indicates a required field. Current value is account-specific data and was excluded.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Address field label",
+          "elementType": "label",
+          "sourceText": "Address *",
+          "accessibleName": "Address *",
+          "placeholder": null,
+          "context": "Edit Company form, required address lookup field. Rendered as an interactive address widget; its current value was not exposed as plain text in the accessibility tree and is excluded in any case as account-specific data.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Suite field label",
+          "elementType": "label",
+          "sourceText": "Suite (optional)",
+          "accessibleName": "Suite (optional)",
+          "placeholder": null,
+          "context": "Edit Company form, optional text input for apartment/suite number, directly under the Address field",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Zip / Postal Code field label",
+          "elementType": "label",
+          "sourceText": "Zip / Postal Code *",
+          "accessibleName": "Zip / Postal Code *",
+          "placeholder": null,
+          "context": "Edit Company form, required text input, same row as Suite. Current value is account-specific data and was excluded.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "City field label",
+          "elementType": "label",
+          "sourceText": "City *",
+          "accessibleName": "City *",
+          "placeholder": null,
+          "context": "Edit Company form, required text input. Current value is account-specific data and was excluded.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "State / Province / Region field label",
+          "elementType": "label",
+          "sourceText": "State / Province / Region *",
+          "accessibleName": "State / Province / Region *",
+          "placeholder": null,
+          "context": "Edit Company form, required combobox/dropdown. Currently selected value is account-specific data and was excluded; the dropdown option list itself is a fixed, non-account-specific reference list and was captured separately.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "State / Province / Region dropdown options",
+          "elementType": "dropdown",
+          "sourceText": "Alabama, Alaska, American Samoa, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, District of Columbia, Florida, Georgia, Guam, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Northern Mariana Islands, Ohio, Oklahoma, Oregon, Pennsylvania, Puerto Rico, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, United States Minor Outlying Islands, United States Virgin Islands, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin, Wyoming",
+          "accessibleName": "State / Province / Region *",
+          "placeholder": null,
+          "context": "Edit Company form, full list of 57 options enumerated from the open listbox for the State / Province / Region combobox (U.S. states, D.C., and territories). This list is likely locale-dependent (shown as U.S. states because Country is set to United States of America); it was fully enumerable and captured in this run.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Combobox accessibility helper instructions",
+          "elementType": "notification",
+          "sourceText": "57 results available.Use Up and Down to choose options, press Enter to select the currently focused option, press Escape to exit the menu, press Tab to select the option and exit the menu.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Edit Company form, live-region (aria-live) instructions announced when the State / Province / Region combobox is opened. This appears to be generic UI-component-library text (react-select style) rather than custom application copy, but is included for completeness since it is user-facing (to screen reader users) text rendered by the app.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Country field label",
+          "elementType": "label",
+          "sourceText": "Country *",
+          "accessibleName": "Country *",
+          "placeholder": null,
+          "context": "Edit Company form, required combobox/dropdown. Currently selected value (\"United States of America\") is account-specific data and was excluded. The dropdown was not opened/enumerated in this run because it is a long, standard list of world country names; this is a documented coverage limitation.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Phone field label",
+          "elementType": "label",
+          "sourceText": "Phone *",
+          "accessibleName": "Phone *",
+          "placeholder": null,
+          "context": "Edit Company form, required phone input with a country-code prefix button. Current value is account-specific data and was excluded.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Phone input placeholder",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Phone *",
+          "placeholder": "1 (702) 123-4567",
+          "context": "Edit Company form, Phone field placeholder text shown when the field is empty (example phone number format)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Phone country code button",
+          "elementType": "button",
+          "sourceText": "United States: + 1",
+          "accessibleName": "United States: + 1",
+          "placeholder": null,
+          "context": "Edit Company form, country-code selector button attached to the Phone input. Value reflects the currently selected country; label format (\"{Country}: + {Code}\") is a dynamic template.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancel button",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Edit Company form, bottom action bar. Discards changes and returns to the Company Info view. Used to exit the form in this read-only run.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Save button",
+          "elementType": "button",
+          "sourceText": "Save",
+          "accessibleName": "Save",
+          "placeholder": null,
+          "context": "Edit Company form, bottom action bar. Disabled by default until a field value is changed. Not clicked during this read-only exploration.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-company-edit-form.png"
+        }
+      ]
+    }
+  ]
+}

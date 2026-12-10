@@ -1,0 +1,94 @@
+- generic [ref=f25e3]:
+  - banner [ref=f25e5]:
+    - generic [ref=f25e7]:
+      - link "Home" [ref=f25e8] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f25e14]:
+        - button "header-notifications-inactive" [ref=f25e16] [cursor=pointer]
+        - button "KB" [ref=f25e20] [cursor=pointer]
+  - generic [ref=f25e26]:
+    - navigation "Main navigation" [ref=f25e29]:
+      - list [ref=f25e30]:
+        - listitem [ref=f25e31]:
+          - link "Dashboard" [ref=f25e32] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f25e33]:
+          - link "Customer Accounts" [ref=f25e34] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f25e36]:
+          - link "Manage Company" [ref=f25e37] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f25e39]:
+          - link "Marketing" [ref=f25e40] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f25e42]:
+          - link "Tools" [ref=f25e43] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f25e45]:
+          - link "Services" [ref=f25e46] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f25e47]:
+          - link "Business Intelligence" [ref=f25e48] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f25e49]:
+          - link "Training & Support" [ref=f25e50] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f25e153]:
+      - generic [ref=f25e154]:
+        - img "Resideo" [ref=f25e155]
+        - button "Print / Save" [ref=f25e156] [cursor=pointer]
+      - generic [ref=f25e162]:
+        - heading "INVOICE" [level=2] [ref=f25e163]
+        - generic [ref=f25e164]:
+          - generic [ref=f25e165]: "Invoice #:"
+          - generic [ref=f25e166]: "19050750378138"
+        - generic [ref=f25e167]:
+          - generic [ref=f25e168]: "Invoice Date:"
+          - generic [ref=f25e169]: 11/25/2026
+        - generic [ref=f25e170]:
+          - generic [ref=f25e171]: "Billing Period:"
+          - generic [ref=f25e172]: 2026-10-22 2026-11-22
+        - generic [ref=f25e173]:
+          - generic [ref=f25e174]: "Paid On:"
+          - generic [ref=f25e175]: 11/25/2026
+      - generic [ref=f25e176]:
+        - generic [ref=f25e177]: "Bill To:"
+        - generic [ref=f25e178]: Kaushik Biswas
+        - generic [ref=f25e179]: "123"
+        - generic [ref=f25e180]: New, New York, 10001
+        - generic [ref=f25e181]: United States
+      - generic [ref=f25e182]: The card on file was automatically charged for the total amount due on 11/25/2026.
+      - generic [ref=f25e184] [cursor=pointer]:
+        - generic [ref=f25e185]: Pro-IQ™ Engage
+        - generic [ref=f25e189]: $0.08/Month*
+      - generic [ref=f25e191] [cursor=pointer]:
+        - generic [ref=f25e192]: Customer Alerts
+        - generic [ref=f25e196]: $0.16/Month*
+      - generic [ref=f25e197]:
+        - generic [ref=f25e198]:
+          - generic [ref=f25e199]: Subtotal
+          - generic [ref=f25e200]: $0.00
+        - generic [ref=f25e201]:
+          - generic [ref=f25e202]: Sales Tax (0.00%)
+          - generic [ref=f25e203]: $0.00
+        - generic [ref=f25e204]:
+          - generic [ref=f25e205]: Total
+          - generic [ref=f25e206]: $0.00
+      - generic [ref=f25e207]:
+        - generic [ref=f25e208]: "* Each Service will be billed monthly per quantity."
+        - generic [ref=f25e209]: "** Proration will be automatically applied if the Service is not active for the full month."
+        - generic [ref=f25e210]: Need assistance? Contact proSupport@resideo.com or call 1-855-639-4473
+        - generic [ref=f25e211]: Resideo Technologies, Inc. is the authorized reseller and merchant of the products and services offered within this store.
+  - contentinfo [ref=f25e121]:
+    - paragraph [ref=f25e122]:
+      - link "Resideo.com|" [ref=f25e123] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f25e124] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f25e125] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f25e126] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f25e127] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f25e128]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

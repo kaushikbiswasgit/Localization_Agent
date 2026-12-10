@@ -1,0 +1,46 @@
+- generic [active] [ref=f2e1]:
+  - main [ref=f2e2]:
+    - main [ref=f2e3]:
+      - generic [ref=f2e6]:
+        - generic [ref=f2e7]:
+          - img "Resideo" [ref=f2e8]
+          - heading "Sign In" [level=1] [ref=f2e9]
+          - generic:
+            - paragraph
+        - generic [ref=f2e10]:
+          - generic [ref=f2e11]:
+            - generic [ref=f2e14]:
+              - generic [ref=f2e16]:
+                - generic [ref=f2e17]: Username or email address
+                - textbox "Username or email address" [ref=f2e18]
+                - link "Edit email address" [ref=f2e19] [cursor=pointer]:
+                  - /url: /u/login/identifier?state=hKFo2SBrY01LYUxfMW9DRVNWVmI1WktXV0ZZTm9oR29HaXpJTKFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIGZGcmRGYk15OUwxTkJubWtoLVlnWndnaHFtMTNmdTVVo2NpZNkgSERQclRvaUxYZHBHRXRMR01nOTVXYXFUbk1wVEc3NUo
+                  - text: Edit
+              - generic [ref=f2e21]:
+                - generic [ref=f2e22]: Password *
+                - textbox "Password" [ref=f2e23]: Password1@
+                - switch "Show password" [ref=f2e24] [cursor=pointer]
+            - paragraph [ref=f2e25]:
+              - link "Forgot password" [ref=f2e26] [cursor=pointer]:
+                - /url: /u/login/password-reset-start/Username-Password-Authentication/kaushik.biswas%2B22octstage%40resideo.com?state=hKFo2SBrY01LYUxfMW9DRVNWVmI1WktXV0ZZTm9oR29HaXpJTKFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIGZGcmRGYk15OUwxTkJubWtoLVlnWndnaHFtMTNmdTVVo2NpZNkgSERQclRvaUxYZHBHRXRMR01nOTVXYXFUbk1wVEc3NUo
+            - button "Next" [ref=f2e28] [cursor=pointer]
+          - paragraph [ref=f2e30]:
+            - text: New User?
+            - link "Create Account" [ref=f2e31] [cursor=pointer]:
+              - /url: /u/signup/identifier?state=hKFo2SBrY01LYUxfMW9DRVNWVmI1WktXV0ZZTm9oR29HaXpJTKFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIGZGcmRGYk15OUwxTkJubWtoLVlnWndnaHFtMTNmdTVVo2NpZNkgSERQclRvaUxYZHBHRXRMR01nOTVXYXFUbk1wVEc3NUo
+          - generic [ref=f2e32]: Or
+          - button "Email me a code" [ref=f2e36] [cursor=pointer]
+  - contentinfo [ref=f2e39]:
+    - generic [ref=f2e40]:
+      - link "Resideo.com" [ref=f2e41] [cursor=pointer]:
+        - /url: https://resideo.com
+      - text: "|"
+      - link "HoneywellHome.com" [ref=f2e42] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - text: "|"
+      - link "Privacy Policy" [ref=f2e43] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/en/
+      - text: "|"
+      - link "Terms & Conditions" [ref=f2e44] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us/
+    - generic [ref=f2e45]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

@@ -1,0 +1,1170 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": [
+      "Services -View Service"
+    ],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-09T16:55:00.000+05:30",
+    "approvedAt": "2026-12-09T16:55:00.000+05:30",
+    "validation": {
+      "sourceLanguageVerified": true,
+      "screenCoverage": "complete",
+      "duplicateReview": "completed",
+      "screenshotRequired": true,
+      "screenshotEvidenceCollected": true
+    },
+    "limitations": [
+      "Application version or build identifier was not exposed in the inspected UI.",
+      "The native 'Select a Plan' dropdown renders its option list via the OS control; only the currently selected option, 'Pro-IQ\u2122 Predict', was exposed in the accessibility tree and could be captured.",
+      "In the Get Started tab, the Apple App Store badge link exposes no accessible name/alt text in the live application, unlike the adjacent Google Play Store badge which exposes 'Google Play Store'. This gap is reported as found, not corrected.",
+      "Checkmark icon cells in the Compare Plan feature matrix contain no text content and were excluded as non-textual UI.",
+      "'Date Posted' values in the Resources table are dynamic/blank as rendered and were excluded from the translation baseline.",
+      "The user avatar/initials button in the global header was excluded as account-specific data.",
+      "The product name is rendered inconsistently across the application ('Pro-IQ\u2122 Predict' vs the Compare Plan table column header 'Pro-IQ Predict' without the trademark symbol, and 'Pro IQ\u2122 Analyze' vs 'Pro-IQ Analyze'). These variants are preserved verbatim as distinct source strings rather than normalized."
+    ]
+  },
+  "screens": [
+    {
+      "screenId": "services-viewservice",
+      "screenName": "Services -View Service",
+      "screenUrl": "https://pro.stage.resideo.com/billing/product/pro-iq%E2%84%A2-predict",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Home",
+          "elementType": "link",
+          "sourceText": "Home",
+          "accessibleName": "Home",
+          "placeholder": null,
+          "context": "Global header navigation.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Notifications control",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "header-notifications-inactive",
+          "placeholder": null,
+          "context": "Global header notification icon. The exposed accessible name appears to be a technical key rather than user-facing English.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Breadcrumb Dashboard",
+          "elementType": "link",
+          "sourceText": "Dashboard",
+          "accessibleName": "Dashboard",
+          "placeholder": null,
+          "context": "View Service page breadcrumb navigation.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Breadcrumb Services",
+          "elementType": "link",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "View Service page breadcrumb navigation.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Breadcrumb current item",
+          "elementType": "text",
+          "sourceText": "Pro-IQ\u2122 Predict",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Current page item in breadcrumb navigation.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Image gallery instructions",
+          "elementType": "text",
+          "sourceText": "Roll over image to zoom. Right click on thumbnail to save image.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Instructional text below the product image gallery.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Brand logo",
+          "elementType": "image",
+          "sourceText": null,
+          "accessibleName": "Resideo",
+          "placeholder": null,
+          "context": "Brand logo image above the product name.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Product name heading",
+          "elementType": "heading",
+          "sourceText": "Pro-IQ\u2122 Predict",
+          "accessibleName": "Pro-IQ\u2122 Predict",
+          "placeholder": null,
+          "context": "Primary product heading for the View Service screen.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "SKU label",
+          "elementType": "text",
+          "sourceText": "SKU: PROIQAL2",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Product SKU display below the product name.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Select a Plan label",
+          "elementType": "label",
+          "sourceText": "Select a Plan :",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label for the plan-selection dropdown.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Selected plan option",
+          "elementType": "input",
+          "sourceText": "Pro-IQ\u2122 Predict",
+          "accessibleName": "Pro-IQ\u2122 Predict",
+          "placeholder": null,
+          "context": "Currently selected option in the Select a Plan dropdown.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Product description (expanded)",
+          "elementType": "text",
+          "sourceText": "Pro-IQ\u2122 Predict is our most advanced plan and part of the Resideo Pro-IQ\u2122 connected suite of services. It delivers predictive diagnostics and real-time component-level insights that help HVAC pros arrive prepared, solve problems faster, and uncover more opportunities on every service call - all while creating exceptional customer experiences.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Product description near the product header, after expanding with the Read more/Read less toggle.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Read less toggle",
+          "elementType": "button",
+          "sourceText": "Read less",
+          "accessibleName": "Read less",
+          "placeholder": null,
+          "context": "Toggle to collapse the expanded product description; shown as 'Read more' when collapsed.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Selected plan price",
+          "elementType": "text",
+          "sourceText": "USD $5.00",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Price display for the selected plan near the product header.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Price unit",
+          "elementType": "text",
+          "sourceText": "per household / month",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Billing unit text below the selected plan price.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Change Service",
+          "elementType": "button",
+          "sourceText": "Change Service",
+          "accessibleName": "Change Service",
+          "placeholder": null,
+          "context": "Action button near the product header.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Compare Plan tab",
+          "elementType": "tab",
+          "sourceText": "Compare Plan",
+          "accessibleName": "Compare Plan",
+          "placeholder": null,
+          "context": "View Service page tab navigation.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Overview tab",
+          "elementType": "tab",
+          "sourceText": "Overview",
+          "accessibleName": "Overview",
+          "placeholder": null,
+          "context": "View Service page tab navigation.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-overview.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Get Started tab",
+          "elementType": "tab",
+          "sourceText": "Get Started",
+          "accessibleName": "Get Started",
+          "placeholder": null,
+          "context": "View Service page tab navigation.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-getstarted.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resources tab",
+          "elementType": "tab",
+          "sourceText": "Resources",
+          "accessibleName": "Resources",
+          "placeholder": null,
+          "context": "View Service page tab navigation.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Specifications tab",
+          "elementType": "tab",
+          "sourceText": "Specifications",
+          "accessibleName": "Specifications",
+          "placeholder": null,
+          "context": "View Service page tab navigation.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-specifications.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card heading - Engage",
+          "elementType": "heading",
+          "sourceText": "Pro-IQ\u2122 Engage",
+          "accessibleName": "Pro-IQ\u2122 Engage",
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro-IQ Engage plan card.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card price - Engage",
+          "elementType": "text",
+          "sourceText": "USD $0.08",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro-IQ Engage plan card price.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card price unit - Engage",
+          "elementType": "text",
+          "sourceText": "per household / month",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro-IQ Engage plan card price unit.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan Includes label - Engage",
+          "elementType": "text",
+          "sourceText": "Plan Includes:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro-IQ Engage plan card feature list label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card features - Engage",
+          "elementType": "text",
+          "sourceText": "Company Management; Resideo Technician App; Customer Management; Homeowner App Branding",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro-IQ Engage plan card feature list items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Learn More - Engage",
+          "elementType": "button",
+          "sourceText": "LEARN MORE",
+          "accessibleName": "LEARN MORE",
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro-IQ Engage plan card action.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card heading - Analyze",
+          "elementType": "heading",
+          "sourceText": "Pro IQ\u2122 Analyze",
+          "accessibleName": "Pro IQ\u2122 Analyze",
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro IQ Analyze plan card. Note: rendered with a space instead of a hyphen ('Pro IQ') unlike the other plan headings.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card price - Analyze",
+          "elementType": "text",
+          "sourceText": "USD $0.24",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro IQ Analyze plan card price.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card price unit - Analyze",
+          "elementType": "text",
+          "sourceText": "per household / month",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro IQ Analyze plan card price unit.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan Includes label - Analyze",
+          "elementType": "text",
+          "sourceText": "Plan Includes:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro IQ Analyze plan card feature list label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card features - Analyze",
+          "elementType": "text",
+          "sourceText": "Company Management; Resideo Technician App; Customer Management; Homeowner App Branding; Remote Configuration and Control; Customer Alerts",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro IQ Analyze plan card feature list items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Learn More - Analyze",
+          "elementType": "button",
+          "sourceText": "LEARN MORE",
+          "accessibleName": "LEARN MORE",
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro IQ Analyze plan card action.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card heading - Predict",
+          "elementType": "heading",
+          "sourceText": "Pro-IQ\u2122 Predict",
+          "accessibleName": "Pro-IQ\u2122 Predict",
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro-IQ Predict plan card.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card price - Predict",
+          "elementType": "text",
+          "sourceText": "USD $5.00",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro-IQ Predict plan card price.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card price unit - Predict",
+          "elementType": "text",
+          "sourceText": "per household / month",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro-IQ Predict plan card price unit.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan Includes label - Predict",
+          "elementType": "text",
+          "sourceText": "Plan Includes:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro-IQ Predict plan card feature list label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Plan card features - Predict",
+          "elementType": "text",
+          "sourceText": "Company Management; Resideo Technician App; Customer Management; Homeowner App Branding; Remote Configuration and Control; Customer Alerts; Predictive Component-Level Alerts",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab, Pro-IQ Predict plan card feature list items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Comparison table column - Install",
+          "elementType": "columnheader",
+          "sourceText": "Pro-IQ Install",
+          "accessibleName": "Pro-IQ Install",
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table header.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Comparison table column - Engage",
+          "elementType": "columnheader",
+          "sourceText": "Pro-IQ Engage",
+          "accessibleName": "Pro-IQ Engage",
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table header.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Comparison table column - Analyze",
+          "elementType": "columnheader",
+          "sourceText": "Pro-IQ Analyze",
+          "accessibleName": "Pro-IQ Analyze",
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table header. Note: rendered without the trademark symbol, unlike the 'Pro IQ\u2122 Analyze' plan card heading.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Comparison table column - Predict",
+          "elementType": "columnheader",
+          "sourceText": "Pro-IQ Predict",
+          "accessibleName": "Pro-IQ Predict",
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table header. Note: rendered without the trademark symbol, unlike the 'Pro-IQ\u2122 Predict' plan card heading.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row - Company Management",
+          "elementType": "text",
+          "sourceText": "Company Management",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table row label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row detail - Company Management",
+          "elementType": "text",
+          "sourceText": "Create My Company; Add/Remove employees",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table, Company Management sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row - Resideo Technician App",
+          "elementType": "text",
+          "sourceText": "Resideo Technician App",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table row label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row detail - Resideo Technician App",
+          "elementType": "text",
+          "sourceText": "Device configuration; Save install templates; Parts & training resources",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table, Resideo Technician App sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row - Customer Management",
+          "elementType": "text",
+          "sourceText": "Customer Management",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table row label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row detail - Customer Management",
+          "elementType": "text",
+          "sourceText": "Record of customer / location / device; RNC claiming option",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table, Customer Management sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row - Homeowner App Branding",
+          "elementType": "text",
+          "sourceText": "Homeowner App Branding",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table row label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row detail - Homeowner App Branding",
+          "elementType": "text",
+          "sourceText": "Pro brand impressions in Resideo Connect app; Custom messaging; Click to book options; Ability to send custom alerts",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table, Homeowner App Branding sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row - Remote Configuration and Control",
+          "elementType": "text",
+          "sourceText": "Remote Configuration and Control",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table row label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row detail - Remote Configuration and Control",
+          "elementType": "text",
+          "sourceText": "Remotely edit ISUs; Remotely edit thermostats; Remotely edit installer setup configurations",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table, Remote Configuration and Control sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row - Customer Alerts",
+          "elementType": "text",
+          "sourceText": "Customer Alerts",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table row label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row detail - Customer Alerts",
+          "elementType": "text",
+          "sourceText": "Device & data alerts; Trends & history; Device current status",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table, Customer Alerts sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row - Predictive Component-Level Alerts",
+          "elementType": "text",
+          "sourceText": "Predictive Component-Level Alerts",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table row label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Feature row detail - Predictive Component-Level Alerts",
+          "elementType": "text",
+          "sourceText": "Prevent equipment failures; Optimize operational efficiency; Diagnose component issues remotely",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Compare Plan tab feature comparison table, Predictive Component-Level Alerts sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-compareplan.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Overview description",
+          "elementType": "text",
+          "sourceText": "The Pro\u2011IQ\u2122 Predict plan uses predictive diagnostics and real-time component-level equipment insights to help HVAC pros identify potential issues before they become costly breakdowns. By arriving prepared with actionable recommendations, technicians can improve first-time fix rates, create new service opportunities, and deliver a more proactive customer experience.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Overview tab introductory paragraph. Note: uses a non-breaking hyphen between 'Pro' and 'IQ' ('Pro\u2011IQ'), unlike the regular hyphen used elsewhere ('Pro-IQ').",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-overview.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Overview feature - Company Management",
+          "elementType": "text",
+          "sourceText": "Company Management",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Overview tab feature category label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-overview.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Overview feature detail - Company Management",
+          "elementType": "text",
+          "sourceText": "Create My Company; Add/Remove employees",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Overview tab, Company Management sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-overview.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Overview feature - Resideo Technician App",
+          "elementType": "text",
+          "sourceText": "Resideo Technician App",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Overview tab feature category label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-overview.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Overview feature detail - Resideo Technician App",
+          "elementType": "text",
+          "sourceText": "Device configuration; Save install templates; Parts & training resources",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Overview tab, Resideo Technician App sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-overview.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Overview feature - Customer Management",
+          "elementType": "text",
+          "sourceText": "Customer Management",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Overview tab feature category label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-overview.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Overview feature detail - Customer Management",
+          "elementType": "text",
+          "sourceText": "Record of customer / location / device; RNC claiming option",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Overview tab, Customer Management sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-overview.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Overview feature - Homeowner App Branding",
+          "elementType": "text",
+          "sourceText": "Homeowner App Branding",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Overview tab feature category label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-overview.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Overview feature detail - Homeowner App Branding",
+          "elementType": "text",
+          "sourceText": "Pro brand impressions in Resideo Connect app; Ability to send custom alerts; Click to book options",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Overview tab, Homeowner App Branding sub-items (joined for readability; each is a separate list item in the application). Note: this tab lists 3 sub-items and omits 'Custom messaging', unlike the Compare Plan tab's 4-item list for the same feature row.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-overview.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Overview feature - Remote Configuration and Control",
+          "elementType": "text",
+          "sourceText": "Remote Configuration and Control",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Overview tab feature category label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-overview.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Overview feature detail - Remote Configuration and Control",
+          "elementType": "text",
+          "sourceText": "Remotely edit installer setup configurations; Remotely edit thermostats",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Overview tab, Remote Configuration and Control sub-items (joined for readability; each is a separate list item in the application). Note: this tab lists 2 sub-items and omits 'Remotely edit ISUs', unlike the Compare Plan tab's 3-item list for the same feature row.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-overview.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Overview feature - Customer Alerts",
+          "elementType": "text",
+          "sourceText": "Customer Alerts",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Overview tab feature category label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-overview.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Overview feature detail - Customer Alerts",
+          "elementType": "text",
+          "sourceText": "Device & data alerts; Trends & history; Device current status",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Overview tab, Customer Alerts sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-overview.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Overview feature - Predictive Component-Level Alerts",
+          "elementType": "text",
+          "sourceText": "Predictive Component-Level Alerts",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Overview tab feature category label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-overview.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Overview feature detail - Predictive Component-Level Alerts",
+          "elementType": "text",
+          "sourceText": "Prevent equipment failures; Optimize operational efficiency; Diagnose component issues remotely",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Overview tab, Predictive Component-Level Alerts sub-items (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-overview.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Get Started heading",
+          "elementType": "heading",
+          "sourceText": "How to Get Started",
+          "accessibleName": "How to Get Started",
+          "placeholder": null,
+          "context": "Get Started tab heading.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-getstarted.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Get Started step 1",
+          "elementType": "text",
+          "sourceText": "If your company does not have a Resideo One Portal account, create one here and complete your company profile",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Get Started tab, top-level step list, item 1.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-getstarted.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Get Started step 2",
+          "elementType": "text",
+          "sourceText": "Add new team members and invite them to your company account via your Resideo One Portal Account",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Get Started tab, top-level step list, item 2.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-getstarted.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Get Started step 3",
+          "elementType": "text",
+          "sourceText": "Enroll in Pro-IQ\u2122 Predict, Subscribe to Homeowner App Branding",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Get Started tab, top-level step list, item 3.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-getstarted.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Get Started step 4",
+          "elementType": "text",
+          "sourceText": "Upload your Logo and Contact Information and Submit for Approval",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Get Started tab, top-level step list, item 4.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-getstarted.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "For your Technicians label",
+          "elementType": "text",
+          "sourceText": "For your Technicians:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Get Started tab, sub-section label introducing technician steps.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-getstarted.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Technician steps",
+          "elementType": "text",
+          "sourceText": "Accept the invite to the company account and create their own login credentials; Download the Resideo Technician app and Login; Use the Resideo Technician app to install and claim smart water leak detectors, smart thermostats or video doorbell.; Use the Resideo Technician app to add customers, create locations, and assign the smart thermostats, water leak detectors, or video cameras.; Use the Resideo Technician app to install Pro-IQ Predict monitoring devices.; Use the Resideo One portal to review alerts and data.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Get Started tab, nested list under 'For your Technicians:' (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-getstarted.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "For your Customers label",
+          "elementType": "text",
+          "sourceText": "For your Customers:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Get Started tab, sub-section label introducing customer steps.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-getstarted.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer steps",
+          "elementType": "text",
+          "sourceText": "They will receive an invite to download the Resideo Connect app and create their homeowner account; Upon login, they will complete their device registration and get their device connected to WiFi",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Get Started tab, nested list under 'For your Customers:' (joined for readability; each is a separate list item in the application).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-getstarted.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Apple App Store badge",
+          "elementType": "link",
+          "sourceText": null,
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Get Started tab, app download badge link. No accessible name/alt text is exposed for this link in the live application.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-getstarted.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Google Play Store badge",
+          "elementType": "link",
+          "sourceText": null,
+          "accessibleName": "Google Play Store",
+          "placeholder": null,
+          "context": "Get Started tab, app download badge link.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-getstarted.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search Resources",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Search Resources",
+          "placeholder": "Search Resources",
+          "context": "Resources tab search box.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Pro Resource Sell section",
+          "elementType": "text",
+          "sourceText": "Pro Resource Sell (5)",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Resources tab, collapsible resource group heading. The count in parentheses is dynamic.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Asset Title column",
+          "elementType": "columnheader",
+          "sourceText": "Asset Title",
+          "accessibleName": "Asset Title",
+          "placeholder": null,
+          "context": "Resources tab table header.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Date Posted column",
+          "elementType": "columnheader",
+          "sourceText": "Date Posted",
+          "accessibleName": "Date Posted",
+          "placeholder": null,
+          "context": "Resources tab table header.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Size column",
+          "elementType": "columnheader",
+          "sourceText": "Size",
+          "accessibleName": "Size",
+          "placeholder": null,
+          "context": "Resources tab table header.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resource - Services Brochure",
+          "elementType": "link",
+          "sourceText": "Pro-IQ Services Brochure (English)",
+          "accessibleName": "Pro-IQ Services Brochure (English)",
+          "placeholder": null,
+          "context": "Resources tab table row.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resource size - Services Brochure",
+          "elementType": "text",
+          "sourceText": "2.5 MB",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Resources tab table row, file size.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Download action - Services Brochure",
+          "elementType": "button",
+          "sourceText": "Download",
+          "accessibleName": "Download",
+          "placeholder": null,
+          "context": "Resources tab table row action.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resource - Essentials for Technicians",
+          "elementType": "link",
+          "sourceText": "Pro-IQ Essentials\u2122 for Technicians Training from Resideo Academy (English)",
+          "accessibleName": "Pro-IQ Essentials\u2122 for Technicians Training from Resideo Academy (English)",
+          "placeholder": null,
+          "context": "Resources tab table row.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resource size - Essentials for Technicians",
+          "elementType": "text",
+          "sourceText": "0 B",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Resources tab table row, file size (external link; no file size available).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "View action - Essentials for Technicians",
+          "elementType": "button",
+          "sourceText": "View",
+          "accessibleName": "View",
+          "placeholder": null,
+          "context": "Resources tab table row action.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resource - Services Overview Video",
+          "elementType": "link",
+          "sourceText": "Pro-IQ\u2122 Services Overview (Video)",
+          "accessibleName": "Pro-IQ\u2122 Services Overview (Video)",
+          "placeholder": null,
+          "context": "Resources tab table row.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resource size - Services Overview Video",
+          "elementType": "text",
+          "sourceText": "0 B",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Resources tab table row, file size (external link; no file size available).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "View action - Services Overview Video",
+          "elementType": "button",
+          "sourceText": "View",
+          "accessibleName": "View",
+          "placeholder": null,
+          "context": "Resources tab table row action.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resource - Advanced Brochure",
+          "elementType": "link",
+          "sourceText": "Pro-IQ Advanced Brochure (English)",
+          "accessibleName": "Pro-IQ Advanced Brochure (English)",
+          "placeholder": null,
+          "context": "Resources tab table row.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resource size - Advanced Brochure",
+          "elementType": "text",
+          "sourceText": "1.8 MB",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Resources tab table row, file size.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Download action - Advanced Brochure",
+          "elementType": "button",
+          "sourceText": "Download",
+          "accessibleName": "Download",
+          "placeholder": null,
+          "context": "Resources tab table row action.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resource - Essentials for Administrators",
+          "elementType": "link",
+          "sourceText": "Pro-IQ Essentials\u2122 for Administrators Training from Resideo Academy (English)",
+          "accessibleName": "Pro-IQ Essentials\u2122 for Administrators Training from Resideo Academy (English)",
+          "placeholder": null,
+          "context": "Resources tab table row.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resource size - Essentials for Administrators",
+          "elementType": "text",
+          "sourceText": "0 B",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Resources tab table row, file size (external link; no file size available).",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "View action - Essentials for Administrators",
+          "elementType": "button",
+          "sourceText": "View",
+          "accessibleName": "View",
+          "placeholder": null,
+          "context": "Resources tab table row action.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-resources.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Specifications heading",
+          "elementType": "heading",
+          "sourceText": "Pro-IQ\u2122 Predict Specifications",
+          "accessibleName": "Pro-IQ\u2122 Predict Specifications",
+          "placeholder": null,
+          "context": "Specifications tab heading.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-specifications.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "For Use With label",
+          "elementType": "text",
+          "sourceText": "For Use With",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Specifications tab table row label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-specifications.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "For Use With value",
+          "elementType": "text",
+          "sourceText": "Redlink\u2122 3.0 ElitePRO thermostats; EIM; CT Clamps; ERM",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Specifications tab table row value.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-specifications.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service Period label",
+          "elementType": "text",
+          "sourceText": "Service Period",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Specifications tab table row label.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-specifications.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service Period value",
+          "elementType": "text",
+          "sourceText": "Monthly Subscription",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Specifications tab table row value.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-specifications.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resideo.com",
+          "elementType": "link",
+          "sourceText": "Resideo.com|",
+          "accessibleName": "Resideo.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-specifications.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "HoneywellHome.com",
+          "elementType": "link",
+          "sourceText": "HoneywellHome.com|",
+          "accessibleName": "HoneywellHome.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-specifications.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Privacy Policy",
+          "elementType": "link",
+          "sourceText": "Privacy Policy|",
+          "accessibleName": "Privacy Policy|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-specifications.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Terms & Conditions",
+          "elementType": "link",
+          "sourceText": "Terms & Conditions|",
+          "accessibleName": "Terms & Conditions|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-specifications.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Order FAQ",
+          "elementType": "link",
+          "sourceText": "Order FAQ",
+          "accessibleName": "Order FAQ",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-specifications.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Copyright notice",
+          "elementType": "text",
+          "sourceText": "\u00a9 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Global footer copyright text.",
+          "screenshotReference": "artifacts/baseline/servicesviewservice-specifications.png"
+        }
+      ]
+    }
+  ]
+}

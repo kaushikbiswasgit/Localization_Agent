@@ -1,0 +1,113 @@
+- generic [ref=f10e3]:
+  - banner [ref=f10e5]:
+    - generic [ref=f10e7]:
+      - link "Home" [ref=f10e8] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f10e14]:
+        - button "header-notifications-inactive" [ref=f10e16] [cursor=pointer]
+        - button "KB" [ref=f10e20] [cursor=pointer]
+  - generic [ref=f10e26]:
+    - navigation "Main navigation" [ref=f10e29]:
+      - list [ref=f10e30]:
+        - listitem [ref=f10e31]:
+          - link "Dashboard" [ref=f10e32] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f10e33]:
+          - link "Customer Accounts" [ref=f10e34] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+          - list [ref=f10e36]:
+            - listitem [ref=f10e37]:
+              - link "Account Lookup" [ref=f10e38] [cursor=pointer]:
+                - /url: /mybusiness/customers/account-lookup
+            - listitem [ref=f10e39]:
+              - link "Customer Alerts" [ref=f10e40] [cursor=pointer]:
+                - /url: /mybusiness/alerts/dashboard
+            - listitem [ref=f10e41]:
+              - link "Device Lookup" [ref=f10e42] [cursor=pointer]:
+                - /url: /mybusiness/customers/device-lookup
+        - listitem [ref=f10e43]:
+          - link "Manage Company" [ref=f10e44] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f10e46]:
+          - link "Marketing" [ref=f10e47] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f10e49]:
+          - link "Tools" [ref=f10e50] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f10e52]:
+          - link "Services" [ref=f10e53] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f10e54]:
+          - link "Business Intelligence" [ref=f10e55] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f10e56]:
+          - link "Training & Support" [ref=f10e57] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f10e158]:
+      - generic [ref=f10e595]:
+        - heading "Add Customer" [level=1] [ref=f10e596]
+        - generic [ref=f10e597]:
+          - generic [ref=f10e598]:
+            - button "Step 1 of 3, Customer Info" [ref=f10e599] [cursor=pointer]
+            - generic [ref=f10e603]: Customer Info
+          - generic [ref=f10e604]:
+            - button "Step 2 of 3, Location Info" [ref=f10e605] [cursor=pointer]
+            - generic [ref=f10e609]: Location Info
+          - generic [ref=f10e610]:
+            - button "Step 3 of 3, Review" [ref=f10e611] [cursor=pointer]:
+              - generic [ref=f10e612]: "3"
+            - generic [ref=f10e613]: Review
+      - generic [ref=f10e176]:
+        - generic [ref=f10e534]:
+          - heading "Review" [level=3] [ref=f10e535]
+          - generic [ref=f10e536]: Confirm customer information before finalizing the customer account.
+        - generic [ref=f10e537]:
+          - generic [ref=f10e538]:
+            - generic [ref=f10e539]:
+              - heading "Customer Information" [level=4] [ref=f10e545]
+              - button "Edit" [ref=f10e614] [cursor=pointer]
+            - generic [ref=f10e549]:
+              - generic [ref=f10e550]:
+                - generic [ref=f10e551]: Customer Type
+                - generic [ref=f10e552]: Residential
+              - generic [ref=f10e554]:
+                - generic [ref=f10e555]: Customer
+                - generic [ref=f10e556]: Biswas, Kaushik
+              - generic [ref=f10e558]:
+                - generic [ref=f10e559]: Email
+                - generic [ref=f10e560]: kaushik.biswas+baselinetest@resideo.com
+              - generic [ref=f10e562]:
+                - generic [ref=f10e563]: Phone
+                - generic [ref=f10e564]: +1 (771) 626-2626
+          - generic [ref=f10e566]:
+            - generic [ref=f10e567]:
+              - heading "Location Information" [level=4] [ref=f10e573]
+              - button "Edit" [ref=f10e617] [cursor=pointer]
+            - generic [ref=f10e577]:
+              - generic [ref=f10e578]:
+                - generic [ref=f10e579]: Location Name
+                - generic [ref=f10e580]: Kaushik Biswas Residence
+              - generic [ref=f10e582]:
+                - generic [ref=f10e583]: Address
+                - generic [ref=f10e584]:
+                  - generic [ref=f10e585]: 1-23 Main St
+                  - generic [ref=f10e586]: New York, NY 10001
+                  - generic [ref=f10e587]: US
+        - generic [ref=f10e622]:
+          - button "Cancel" [ref=f10e623] [cursor=pointer]
+          - generic [ref=f10e624]:
+            - button "Previous" [ref=f10e625] [cursor=pointer]
+            - button "Save" [disabled] [ref=f10e626]
+  - contentinfo [ref=f10e100]:
+    - paragraph [ref=f10e101]:
+      - link "Resideo.com|" [ref=f10e102] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f10e103] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f10e104] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f10e105] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f10e106] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f10e107]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

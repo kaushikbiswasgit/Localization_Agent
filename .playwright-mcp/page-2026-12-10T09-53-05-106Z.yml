@@ -1,0 +1,272 @@
+- generic [ref=f10e1585]:
+  - banner [ref=f10e1587]:
+    - generic [ref=f10e1589]:
+      - link "Home" [ref=f10e1590] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f10e1596]:
+        - button "header-notifications-inactive" [ref=f10e1598] [cursor=pointer]
+        - button "KB" [ref=f10e1602] [cursor=pointer]
+  - generic [ref=f10e1608]:
+    - navigation "Main navigation" [ref=f10e1611]:
+      - list [ref=f10e1612]:
+        - listitem [ref=f10e1613]:
+          - link "Dashboard" [ref=f10e1614] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f10e1615]:
+          - link "Customer Accounts" [ref=f10e1616] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f10e1625]:
+          - link "Manage Company" [ref=f10e1626] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f10e1628]:
+          - link "Marketing" [ref=f10e1629] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f10e1631]:
+          - link "Tools" [ref=f10e1632] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f10e1634]:
+          - link "Services" [ref=f10e1635] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f10e1636]:
+          - link "Business Intelligence" [ref=f10e1637] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f10e1638]:
+          - link "Training & Support" [ref=f10e1639] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f10e2841]:
+      - generic [ref=f10e2842]:
+        - generic [ref=f10e2846]:
+          - button "Go Back" [ref=f10e2847] [cursor=pointer]
+          - 'heading "Edit Customer Alerts: Test 22 oct stage" [level=1] [ref=f10e2850]'
+        - list [ref=f10e2854]:
+          - listitem "Thermostats" [ref=f10e2855]
+          - listitem "Water" [ref=f10e2858]
+      - main [ref=f10e3905]:
+        - generic [ref=f10e3906]:
+          - button "All" [ref=f10e3907] [cursor=pointer]
+          - button "Urgent" [ref=f10e3908] [cursor=pointer]
+          - button "Warning" [ref=f10e3909] [cursor=pointer]
+          - button "Notice" [ref=f10e3910] [cursor=pointer]
+        - generic [ref=f10e3911]:
+          - heading "Water Alert Settings" [level=3] [ref=f10e3913]
+          - generic [ref=f10e3915]:
+            - log [ref=f10e3917]
+            - combobox [ref=f10e3925]
+        - generic [ref=f10e3930]:
+          - generic [ref=f10e3931] [cursor=pointer]:
+            - generic [ref=f10e3932]: Urgent
+            - generic [ref=f10e3938]: Backflow Detected
+            - generic [ref=f10e3941]:
+              - button "Edit" [ref=f10e3942]
+              - checkbox [checked] [ref=f10e3947]
+          - generic [ref=f10e3949] [cursor=pointer]:
+            - generic [ref=f10e3950]: Urgent
+            - generic [ref=f10e3956]: Extreme Flow
+            - generic [ref=f10e3959]:
+              - button "Edit" [ref=f10e3960]
+              - checkbox [checked] [ref=f10e3965]
+          - generic [ref=f10e3967] [cursor=pointer]:
+            - generic [ref=f10e3968]: Urgent
+            - generic [ref=f10e3974]: Hydronics Module Disconnected
+            - generic [ref=f10e3977]:
+              - button "Edit" [ref=f10e3978]
+              - checkbox [checked] [ref=f10e3983]
+          - generic [ref=f10e3985] [cursor=pointer]:
+            - generic [ref=f10e3986]: Urgent
+            - generic [ref=f10e3992]: Leak Detected
+            - generic [ref=f10e3995]:
+              - button "Edit" [ref=f10e3996]
+              - checkbox [checked] [ref=f10e4001]
+          - generic [ref=f10e4003] [cursor=pointer]:
+            - generic [ref=f10e4004]: Urgent
+            - generic [ref=f10e4010]: Leak Detected by a Leak Detector While Valve Closed
+            - generic [ref=f10e4013]:
+              - button "Edit" [ref=f10e4014]
+              - checkbox [checked] [ref=f10e4019]
+          - generic [ref=f10e4021] [cursor=pointer]:
+            - generic [ref=f10e4022]: Urgent
+            - generic [ref=f10e4028]: Leak Detected While Valve Closed
+            - generic [ref=f10e4031]:
+              - button "Edit" [ref=f10e4032]
+              - checkbox [checked] [ref=f10e4037]
+          - generic [ref=f10e4039] [cursor=pointer]:
+            - generic [ref=f10e4040]: Urgent
+            - generic [ref=f10e4046]: Leak Detected, Valve Closed (Leak Detector)
+            - generic [ref=f10e4049]:
+              - button "Edit" [ref=f10e4050]
+              - checkbox [checked] [ref=f10e4055]
+          - generic [ref=f10e4057] [cursor=pointer]:
+            - generic [ref=f10e4058]: Urgent
+            - generic [ref=f10e4064]: Leak Detected, Valve Closed (Shutoff Valve Cable Sensor)
+            - generic [ref=f10e4067]:
+              - button "Edit" [ref=f10e4068]
+              - checkbox [checked] [ref=f10e4073]
+          - generic [ref=f10e4075] [cursor=pointer]:
+            - generic [ref=f10e4076]: Urgent
+            - generic [ref=f10e4082]: Leak Detector Battery Critically Low
+            - generic [ref=f10e4085]:
+              - button "Edit" [ref=f10e4086]
+              - checkbox [checked] [ref=f10e4091]
+          - generic [ref=f10e4093] [cursor=pointer]:
+            - generic [ref=f10e4094]: Urgent
+            - generic [ref=f10e4100]: Leak Protection Failed (Leak Detector)
+            - generic [ref=f10e4103]:
+              - button "Edit" [ref=f10e4104]
+              - checkbox [checked] [ref=f10e4109]
+          - generic [ref=f10e4111] [cursor=pointer]:
+            - generic [ref=f10e4112]: Urgent
+            - generic [ref=f10e4118]: Leak Protection Failed (Shutoff Valve Cable Sensor)
+            - generic [ref=f10e4121]:
+              - button "Edit" [ref=f10e4122]
+              - checkbox [checked] [ref=f10e4127]
+          - generic [ref=f10e4129] [cursor=pointer]:
+            - generic [ref=f10e4130]: Urgent
+            - generic [ref=f10e4136]: Shutoff Valve Battery Critically Low
+            - generic [ref=f10e4139]:
+              - button "Edit" [ref=f10e4140]
+              - checkbox [checked] [ref=f10e4145]
+          - generic [ref=f10e4147] [cursor=pointer]:
+            - generic [ref=f10e4148]: Urgent
+            - generic [ref=f10e4154]: Valve Closed Due To High Water Usage
+            - generic [ref=f10e4157]:
+              - button "Edit" [ref=f10e4158]
+              - checkbox [checked] [ref=f10e4163]
+          - generic [ref=f10e4165] [cursor=pointer]:
+            - generic [ref=f10e4166]: Urgent
+            - generic [ref=f10e4172]: Valve Error While Closing
+            - generic [ref=f10e4175]:
+              - button "Edit" [ref=f10e4176]
+              - checkbox [checked] [ref=f10e4181]
+          - generic [ref=f10e4183] [cursor=pointer]:
+            - generic [ref=f10e4184]: Urgent
+            - generic [ref=f10e4190]: Valve Error While Opening
+            - generic [ref=f10e4193]:
+              - button "Edit" [ref=f10e4194]
+              - checkbox [checked] [ref=f10e4199]
+          - generic [ref=f10e4201] [cursor=pointer]:
+            - generic [ref=f10e4202]: Warning
+            - generic [ref=f10e4208]: Backup Battery Power Activated
+            - generic [ref=f10e4211]:
+              - button "Edit" [ref=f10e4212]
+              - checkbox [checked] [ref=f10e4217]
+          - generic [ref=f10e4219] [cursor=pointer]:
+            - generic [ref=f10e4220]: Warning
+            - generic [ref=f10e4226]: High Pressure Detected
+            - generic [ref=f10e4229]:
+              - button "Edit" [ref=f10e4230]
+              - checkbox [checked] [ref=f10e4235]
+          - generic [ref=f10e4237] [cursor=pointer]:
+            - generic [ref=f10e4238]: Warning
+            - generic [ref=f10e4244]: High Water Temperature
+            - generic [ref=f10e4247]:
+              - button "Edit" [ref=f10e4248]
+              - checkbox [checked] [ref=f10e4253]
+          - generic [ref=f10e4255] [cursor=pointer]:
+            - generic [ref=f10e4256]: Warning
+            - generic [ref=f10e4262]: Leak Detector Battery Low
+            - generic [ref=f10e4265]:
+              - button "Edit" [ref=f10e4266]
+              - checkbox [checked] [ref=f10e4271]
+          - generic [ref=f10e4273] [cursor=pointer]:
+            - generic [ref=f10e4274]: Warning
+            - generic [ref=f10e4280]: Leak Detector Memory Error
+            - generic [ref=f10e4283]:
+              - button "Edit" [ref=f10e4284]
+              - checkbox [checked] [ref=f10e4289]
+          - generic [ref=f10e4291] [cursor=pointer]:
+            - generic [ref=f10e4292]: Warning
+            - generic [ref=f10e4298]: Low Pressure Detected
+            - generic [ref=f10e4301]:
+              - button "Edit" [ref=f10e4302]
+              - checkbox [checked] [ref=f10e4307]
+          - generic [ref=f10e4309] [cursor=pointer]:
+            - generic [ref=f10e4310]: Warning
+            - generic [ref=f10e4316]: Low Water Temperature
+            - generic [ref=f10e4319]:
+              - button "Edit" [ref=f10e4320]
+              - checkbox [checked] [ref=f10e4325]
+          - generic [ref=f10e4327] [cursor=pointer]:
+            - generic [ref=f10e4328]: Warning
+            - generic [ref=f10e4334]: Microleak Detected
+            - generic [ref=f10e4337]:
+              - button "Edit" [ref=f10e4338]
+              - checkbox [checked] [ref=f10e4343]
+          - generic [ref=f10e4345] [cursor=pointer]:
+            - generic [ref=f10e4346]: Warning
+            - generic [ref=f10e4352]: Microleak Detected During Scheduled Test
+            - generic [ref=f10e4355]:
+              - button "Edit" [ref=f10e4356]
+              - checkbox [checked] [ref=f10e4361]
+          - generic [ref=f10e4363] [cursor=pointer]:
+            - generic [ref=f10e4364]: Warning
+            - generic [ref=f10e4370]: Power Error
+            - generic [ref=f10e4373]:
+              - button "Edit" [ref=f10e4374]
+              - checkbox [checked] [ref=f10e4379]
+          - generic [ref=f10e4381] [cursor=pointer]:
+            - generic [ref=f10e4382]: Warning
+            - generic [ref=f10e4388]: Shutoff Valve Battery Low
+            - generic [ref=f10e4391]:
+              - button "Edit" [ref=f10e4392]
+              - checkbox [checked] [ref=f10e4397]
+          - generic [ref=f10e4399] [cursor=pointer]:
+            - generic [ref=f10e4400]: Warning
+            - generic [ref=f10e4406]: Shutoff Valve Memory Error
+            - generic [ref=f10e4409]:
+              - button "Edit" [ref=f10e4410]
+              - checkbox [checked] [ref=f10e4415]
+          - generic [ref=f10e4417] [cursor=pointer]:
+            - generic [ref=f10e4418]: Warning
+            - generic [ref=f10e4424]: Temperature Sensor Failure
+            - generic [ref=f10e4427]:
+              - button "Edit" [ref=f10e4428]
+              - checkbox [checked] [ref=f10e4433]
+          - generic [ref=f10e4435] [cursor=pointer]:
+            - generic [ref=f10e4436]: Warning
+            - generic [ref=f10e4442]: Unusual Water Usage
+            - generic [ref=f10e4445]:
+              - button "Edit" [ref=f10e4446]
+              - checkbox [checked] [ref=f10e4451]
+          - generic [ref=f10e4453] [cursor=pointer]:
+            - generic [ref=f10e4454]: Notice
+            - generic [ref=f10e4460]: Leak Detector Offline
+            - generic [ref=f10e4463]:
+              - button "Edit" [ref=f10e4464]
+              - checkbox [checked] [ref=f10e4469]
+          - generic [ref=f10e4471] [cursor=pointer]:
+            - generic [ref=f10e4472]: Notice
+            - generic [ref=f10e4478]: Microleak Test Not Completed
+            - generic [ref=f10e4481]:
+              - button "Edit" [ref=f10e4482]
+              - checkbox [checked] [ref=f10e4487]
+          - generic [ref=f10e4489] [cursor=pointer]:
+            - generic [ref=f10e4490]: Notice
+            - generic [ref=f10e4496]: Scheduled Microleak Test Not Completed
+            - generic [ref=f10e4499]:
+              - button "Edit" [ref=f10e4500]
+              - checkbox [checked] [ref=f10e4505]
+          - generic [ref=f10e4507] [cursor=pointer]:
+            - generic [ref=f10e4508]: Notice
+            - generic [ref=f10e4514]: Shutoff Valve Offline
+            - generic [ref=f10e4517]:
+              - button "Edit" [ref=f10e4518]
+              - checkbox [checked] [ref=f10e4523]
+          - generic [ref=f10e4525] [cursor=pointer]:
+            - generic [ref=f10e4526]: Notice
+            - generic [ref=f10e4532]: Water Usage Normal
+            - generic [ref=f10e4535]:
+              - button "Edit" [ref=f10e4536]
+              - checkbox [checked] [ref=f10e4541]
+  - contentinfo [ref=f10e1711]:
+    - paragraph [ref=f10e1712]:
+      - link "Resideo.com|" [ref=f10e1713] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f10e1714] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f10e1715] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f10e1716] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f10e1717] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f10e1718]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

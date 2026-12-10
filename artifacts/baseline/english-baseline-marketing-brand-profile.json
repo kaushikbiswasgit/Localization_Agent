@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": ["Marketing - Brand Profile"],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-10T18:25:00+05:30",
+    "approvedAt": "2026-12-10T18:25:00+05:30"
+  },
+  "screens": [
+    {
+      "screenId": "marketing-brand-profile",
+      "screenName": "Marketing - Brand Profile",
+      "elements": [
+        {
+          "elementId": "nav-marketing-link",
+          "elementName": "Marketing sidebar navigation link",
+          "elementType": "link",
+          "sourceText": "Marketing",
+          "accessibleName": "Marketing",
+          "placeholder": null,
+          "context": "Main sidebar navigation, parent entry; navigates to /mybusiness/services/brand-profile and expands Marketing sub-navigation",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "nav-marketing-subnav-brand-profile",
+          "elementName": "Brand Profile sub-navigation link",
+          "elementType": "tab",
+          "sourceText": "Brand Profile",
+          "accessibleName": "Brand Profile",
+          "placeholder": null,
+          "context": "Marketing sub-navigation list; selected by default when Marketing is opened (URL resolves to /mybusiness/services/brand-profile)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "nav-marketing-subnav-audiences",
+          "elementName": "Audiences sub-navigation link",
+          "elementType": "tab",
+          "sourceText": "Audiences",
+          "accessibleName": "Audiences",
+          "placeholder": null,
+          "context": "Marketing sub-navigation list, sibling tab of Brand Profile",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "nav-marketing-subnav-campaigns",
+          "elementName": "Campaigns sub-navigation link",
+          "elementType": "tab",
+          "sourceText": "Campaigns",
+          "accessibleName": "Campaigns",
+          "placeholder": null,
+          "context": "Marketing sub-navigation list, sibling tab of Brand Profile",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "brand-profile-page-title",
+          "elementName": "Browser page title (default view)",
+          "elementType": "other",
+          "sourceText": "Brand Profile",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Browser tab title when viewing the default Brand Profile screen",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "brand-profile-view-heading",
+          "elementName": "Brand Profile page heading",
+          "elementType": "heading",
+          "sourceText": "Brand Profile",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Marketing - Brand Profile default view, main page h1 heading",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "brand-profile-view-subheading",
+          "elementName": "Brand Profile page description",
+          "elementType": "label",
+          "sourceText": "Review your Brand Profile on devices and apps. Make changes and publish when ready.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Marketing - Brand Profile default view, subtitle paragraph directly under the h1 heading",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "brand-profile-select-branch",
+          "elementName": "Select Branch dropdown",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Select Branch",
+          "placeholder": null,
+          "context": "Branch/location selector combobox below the page heading; currently selected branch value is account-specific data and excluded from this baseline",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "brand-profile-card-heading",
+          "elementName": "Brand Profile card heading",
+          "elementType": "heading",
+          "sourceText": "Brand Profile",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "h2 heading of the Brand Profile summary card on the default view",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "brand-profile-card-edit-button",
+          "elementName": "Edit icon/button (Brand Profile card)",
+          "elementType": "button",
+          "sourceText": "Edit",
+          "accessibleName": "Edit",
+          "placeholder": null,
+          "context": "Edit icon/button next to the Brand Profile card heading; opens the Edit Brand Profile form",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "brand-profile-card-no-logo",
+          "elementName": "No Logo placeholder text",
+          "elementType": "label",
+          "sourceText": "No Logo",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty-state label shown in the Brand Profile card when no logo has been uploaded for the selected branch",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "brand-profile-field-label-company-name",
+          "elementName": "Company Name field label",
+          "elementType": "label",
+          "sourceText": "Company Name",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Brand Profile summary card (read-only view), field label; field value is account-specific business data and excluded from this baseline",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "brand-profile-field-label-phone-number",
+          "elementName": "Phone Number field label",
+          "elementType": "label",
+          "sourceText": "Phone Number",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Brand Profile summary card (read-only view), field label; field value is account-specific business data and excluded from this baseline",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "brand-profile-field-label-email-view",
+          "elementName": "Email field label",
+          "elementType": "label",
+          "sourceText": "Email",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Brand Profile summary card (read-only view), field label; field value is account-specific email data and excluded from this baseline",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "brand-profile-field-label-customer-service-link",
+          "elementName": "Customer Service Link field label",
+          "elementType": "label",
+          "sourceText": "Customer Service Link",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Brand Profile summary card (read-only view), field label; field value is account-specific business data and excluded from this baseline",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "brand-profile-field-label-inapp-scheduling-view",
+          "elementName": "In-App Scheduling Button field label",
+          "elementType": "label",
+          "sourceText": "In-App Scheduling Button",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Brand Profile summary card (read-only view), field label; field value is account-specific business data and excluded from this baseline",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "brand-profile-field-label-custom-message-view",
+          "elementName": "Custom Message field label",
+          "elementType": "label",
+          "sourceText": "Custom Message",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Brand Profile summary card (read-only view), field label; field value is account-specific business data and excluded from this baseline",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "service-settings-card-heading",
+          "elementName": "Service Settings card heading",
+          "elementType": "heading",
+          "sourceText": "Service Settings",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "h2 heading of the Service Settings summary card on the default view",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "service-settings-card-edit-button",
+          "elementName": "Edit Service Settings button",
+          "elementType": "button",
+          "sourceText": "Edit Service Settings",
+          "accessibleName": "Edit Service Settings",
+          "placeholder": null,
+          "context": "Edit icon/button next to the Service Settings card heading; opens the Service Settings edit form",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "service-settings-card-label-auto-apply",
+          "elementName": "Automatically Apply to field label",
+          "elementType": "label",
+          "sourceText": "Automatically Apply to",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service Settings summary card (read-only view), field label",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "service-settings-card-value-all-devices",
+          "elementName": "All Devices value",
+          "elementType": "label",
+          "sourceText": "All Devices",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service Settings summary card (read-only view); list value under 'Automatically Apply to' label",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "preview-card-heading",
+          "elementName": "Preview card heading",
+          "elementType": "heading",
+          "sourceText": "Preview",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "h2 heading of the live preview card on the default view",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "preview-card-download-pdf-button",
+          "elementName": "Download as PDF button",
+          "elementType": "button",
+          "sourceText": "Download as PDF",
+          "accessibleName": "Download as PDF",
+          "placeholder": null,
+          "context": "Preview card toolbar button, exports the brand profile preview",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "preview-card-tab-mobile-apps",
+          "elementName": "Mobile Apps preview tab",
+          "elementType": "tab",
+          "sourceText": "Mobile Apps",
+          "accessibleName": "Mobile Apps",
+          "placeholder": null,
+          "context": "Preview card tab list, switches preview between device surfaces",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "preview-card-tab-thermostats",
+          "elementName": "Thermostats preview tab",
+          "elementType": "tab",
+          "sourceText": "Thermostats",
+          "accessibleName": "Thermostats",
+          "placeholder": null,
+          "context": "Preview card tab list, switches preview between device surfaces",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "preview-card-heading-resideo-connect",
+          "elementName": "Resideo Connect preview heading",
+          "elementType": "heading",
+          "sourceText": "Resideo Connect",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "h3 heading above the Resideo Connect app preview mockup in the Preview card",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "preview-card-heading-resideo-home",
+          "elementName": "Resideo Home preview heading",
+          "elementType": "heading",
+          "sourceText": "Resideo Home",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "h3 heading above the Resideo Home app preview mockup in the Preview card",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "preview-card-resources-label",
+          "elementName": "Resources label in preview mockup",
+          "elementType": "label",
+          "sourceText": "Resources",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Static label rendered inside the Resideo Connect app preview mockup on the default view",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-default-view.png"
+        },
+        {
+          "elementId": "edit-brand-profile-page-title",
+          "elementName": "Browser page title (Edit Brand Profile)",
+          "elementType": "other",
+          "sourceText": "Edit Brand Profile",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Browser tab title when on the Edit Brand Profile form",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-heading",
+          "elementName": "Edit Brand Profile page heading",
+          "elementType": "heading",
+          "sourceText": "Edit Brand Profile",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Marketing - Brand Profile, Edit form (opened via Edit icon on Brand Profile card), main h1 heading",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-subheading",
+          "elementName": "Edit Brand Profile description",
+          "elementType": "label",
+          "sourceText": "Completed fields will appear on your customers\u2019 device and app.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Edit Brand Profile form, subtitle paragraph directly under the h1 heading",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-browse-files-button",
+          "elementName": "Browse Files button (logo upload)",
+          "elementType": "button",
+          "sourceText": "Browse Files",
+          "accessibleName": "Browse Files",
+          "placeholder": null,
+          "context": "Edit Brand Profile form, logo upload drop-zone action button",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-dragdrop-text",
+          "elementName": "Drag and drop logo instructions",
+          "elementType": "label",
+          "sourceText": "Drag and drop logo file here",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Edit Brand Profile form, logo upload drop-zone instructional text",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-filetypes-text",
+          "elementName": "Supported file types text",
+          "elementType": "label",
+          "sourceText": "Supported file types: PNG, SVG, JPG (2MB max)",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Edit Brand Profile form, logo upload drop-zone helper text",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-dimensions-text",
+          "elementName": "Suggested dimensions text",
+          "elementType": "label",
+          "sourceText": "Suggested dimensions: 300 x 80 pixels",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Edit Brand Profile form, logo upload drop-zone helper text",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-transparent-bg-text",
+          "elementName": "Transparent background tip text",
+          "elementType": "label",
+          "sourceText": "For best results, use a logo with a transparent background.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Edit Brand Profile form, logo upload drop-zone helper text",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-section-heading-customer-service-info",
+          "elementName": "Customer Service Information section heading",
+          "elementType": "heading",
+          "sourceText": "Customer Service Information",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "h2 heading of the Customer Service Information section within the Edit Brand Profile form",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-field-label-company-name",
+          "elementName": "Company Name field label (edit form, required)",
+          "elementType": "label",
+          "sourceText": "Company Name *",
+          "accessibleName": "Company Name *",
+          "placeholder": null,
+          "context": "Edit Brand Profile form, Customer Service Information section; asterisk denotes a required field. Field value is account-specific business data and excluded from this baseline",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-field-label-phone",
+          "elementName": "Phone field label",
+          "elementType": "label",
+          "sourceText": "Phone",
+          "accessibleName": "Phone",
+          "placeholder": "1 (702) 123-4567",
+          "context": "Edit Brand Profile form, Customer Service Information section. Field value is account-specific business data and excluded from this baseline",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-country-code-button",
+          "elementName": "Country code selector button",
+          "elementType": "button",
+          "sourceText": "United States: + 1",
+          "accessibleName": "United States: + 1",
+          "placeholder": null,
+          "context": "Edit Brand Profile form, phone number field country/dial-code selector button",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-field-label-email",
+          "elementName": "Email field label (edit form)",
+          "elementType": "label",
+          "sourceText": "Email",
+          "accessibleName": "Email",
+          "placeholder": null,
+          "context": "Edit Brand Profile form, Customer Service Information section. Field value is account-specific email data and excluded from this baseline",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-field-label-customer-service-url",
+          "elementName": "Customer Service URL field label",
+          "elementType": "label",
+          "sourceText": "Customer Service URL",
+          "accessibleName": "Customer Service URL",
+          "placeholder": null,
+          "context": "Edit Brand Profile form, Customer Service Information section. Field value is account-specific business data and excluded from this baseline",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-field-label-inapp-scheduling",
+          "elementName": "In-App Scheduling Button field label (edit form)",
+          "elementType": "label",
+          "sourceText": "In-App Scheduling Button",
+          "accessibleName": "In-App Scheduling Button",
+          "placeholder": null,
+          "context": "Edit Brand Profile form, Customer Service Information section. Field value is account-specific business data and excluded from this baseline",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-field-label-custom-message",
+          "elementName": "Custom Message field label (edit form)",
+          "elementType": "label",
+          "sourceText": "Custom Message",
+          "accessibleName": "Custom Message",
+          "placeholder": "Enter a custom message.",
+          "context": "Edit Brand Profile form; includes a character counter (observed as 5/40 for existing content, count is dynamic and not a static UI string). Field value is account-specific business data and excluded from this baseline",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-cancel-button",
+          "elementName": "Cancel button (Edit Brand Profile form)",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Edit Brand Profile form footer action; discards changes and returns to the default Brand Profile view",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "edit-brand-profile-publish-button",
+          "elementName": "Publish button (Edit Brand Profile form)",
+          "elementType": "button",
+          "sourceText": "Publish",
+          "accessibleName": "Publish",
+          "placeholder": null,
+          "context": "Edit Brand Profile form footer action; disabled state observed with no unsaved changes",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-edit-form.png"
+        },
+        {
+          "elementId": "service-settings-edit-heading-page",
+          "elementName": "Edit Brand Profile page heading (Service Settings form)",
+          "elementType": "heading",
+          "sourceText": "Edit Brand Profile",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Marketing - Brand Profile, Service Settings edit form (opened via Edit icon on Service Settings card), main h1 heading reused across edit forms",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-service-settings-edit.png"
+        },
+        {
+          "elementId": "service-settings-edit-section-heading",
+          "elementName": "Service Settings section heading (edit form)",
+          "elementType": "heading",
+          "sourceText": "Service Settings",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "h2 heading of the Service Settings edit form",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-service-settings-edit.png"
+        },
+        {
+          "elementId": "service-settings-edit-select-devices-label",
+          "elementName": "Select Devices field label",
+          "elementType": "label",
+          "sourceText": "Select Devices",
+          "accessibleName": "Select Devices",
+          "placeholder": null,
+          "context": "Service Settings edit form, field group label above the device selector",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-service-settings-edit.png"
+        },
+        {
+          "elementId": "service-settings-edit-description",
+          "elementName": "Select Devices description",
+          "elementType": "label",
+          "sourceText": "Automatically apply this service to new installations of selected compatible devices.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service Settings edit form, helper text under the Select Devices label",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-service-settings-edit.png"
+        },
+        {
+          "elementId": "service-settings-edit-chip-all-devices",
+          "elementName": "All Devices selection chip",
+          "elementType": "label",
+          "sourceText": "All Devices",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Service Settings edit form, selected device chip/tag within the Select Devices control",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-service-settings-edit.png"
+        },
+        {
+          "elementId": "service-settings-edit-remove-chip-button",
+          "elementName": "Remove All Devices chip button",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "Remove All Devices",
+          "placeholder": null,
+          "context": "Service Settings edit form, icon-only button to remove the 'All Devices' selection chip; no visible text label, accessible name captured only",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-service-settings-edit.png"
+        },
+        {
+          "elementId": "service-settings-edit-cancel-button",
+          "elementName": "Cancel button (Service Settings form)",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Service Settings edit form footer action; discards changes and returns to the default Brand Profile view",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-service-settings-edit.png"
+        },
+        {
+          "elementId": "service-settings-edit-save-button",
+          "elementName": "Save button (Service Settings form)",
+          "elementType": "button",
+          "sourceText": "Save",
+          "accessibleName": "Save",
+          "placeholder": null,
+          "context": "Service Settings edit form footer action; disabled state observed with no unsaved changes",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-service-settings-edit.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-page-title",
+          "elementName": "Browser page title (branch with no Brand Profile)",
+          "elementType": "other",
+          "sourceText": "Branch 2 Brand Profile",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Browser tab title template observed as '{Branch Name} Brand Profile' after selecting a branch with no Brand Profile set up (Branch 2 selected from the Select Branch dropdown)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-page-heading",
+          "elementName": "Brand Profile page heading (branch-scoped)",
+          "elementType": "heading",
+          "sourceText": "Brand Profile: Branch 2",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "h1 heading template observed as 'Brand Profile: {Branch Name}' once a specific branch other than the company-level default is selected; 'Branch 2' is the selected branch name used during this exploration",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-subheading",
+          "elementName": "Brand Profile page description (branch-scoped)",
+          "elementType": "label",
+          "sourceText": "Review your Brand Profile on devices and apps. Make changes and publish when ready.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Subtitle paragraph directly under the h1 heading; identical text to the default Brand Profile view",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-heading",
+          "elementName": "Brand Profile Not Set Up heading",
+          "elementType": "heading",
+          "sourceText": "Brand Profile Not Set Up",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "h2 heading of the empty-state card shown when the selected branch has no Brand Profile configured",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-message",
+          "elementName": "Brand Profile Not Set Up description",
+          "elementType": "label",
+          "sourceText": "A Brand Profile is required to unlock this page.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty-state message explaining why the page is locked for this branch",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-start-setup-button",
+          "elementName": "Start Setup button",
+          "elementType": "button",
+          "sourceText": "Start Setup",
+          "accessibleName": "Start Setup",
+          "placeholder": null,
+          "context": "Empty-state call-to-action button to begin Brand Profile setup for the selected branch",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-sample-heading",
+          "elementName": "Sample Branded Experience heading",
+          "elementType": "heading",
+          "sourceText": "Sample Branded Experience:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "h2 heading introducing the generic sample preview shown on the empty-state (not-set-up) screen",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-tab-mobile-apps",
+          "elementName": "Mobile Apps sample preview tab",
+          "elementType": "tab",
+          "sourceText": "Mobile Apps",
+          "accessibleName": "Mobile Apps",
+          "placeholder": null,
+          "context": "Sample preview tab list on the not-set-up empty-state screen",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-tab-thermostats",
+          "elementName": "Thermostats sample preview tab",
+          "elementType": "tab",
+          "sourceText": "Thermostats",
+          "accessibleName": "Thermostats",
+          "placeholder": null,
+          "context": "Sample preview tab list on the not-set-up empty-state screen",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-heading-resideo-connect",
+          "elementName": "Resideo Connect sample preview heading",
+          "elementType": "heading",
+          "sourceText": "Resideo Connect",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "h3 heading above the Resideo Connect sample app preview mockup on the not-set-up screen",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-heading-resideo-home",
+          "elementName": "Resideo Home sample preview heading",
+          "elementType": "heading",
+          "sourceText": "Resideo Home",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "h3 heading above the Resideo Home sample app preview mockup on the not-set-up screen",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-sample-company-name",
+          "elementName": "Sample company name placeholder",
+          "elementType": "label",
+          "sourceText": "HomeCo",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Generic, non-account-specific sample/demo company name shown inside the Sample Branded Experience preview mockups (Resideo Connect and Resideo Home) when no Brand Profile is configured",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-sample-custom-message",
+          "elementName": "Sample custom message placeholder",
+          "elementType": "label",
+          "sourceText": "Your Custom Message Here",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Generic sample custom-message placeholder shown inside the Sample Branded Experience preview mockups",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-sample-phone",
+          "elementName": "Sample phone number placeholder",
+          "elementType": "label",
+          "sourceText": "5-555-555-5555",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Generic sample phone number shown inside the Sample Branded Experience preview mockup (Resideo Connect)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-sample-email",
+          "elementName": "Sample email placeholder",
+          "elementType": "label",
+          "sourceText": "support@HomeCo.com",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Generic sample support email shown inside the Sample Branded Experience preview mockup (Resideo Connect); not a real/account email address",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-sample-website",
+          "elementName": "Sample website placeholder",
+          "elementType": "label",
+          "sourceText": "www.HomeCo.com",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Generic sample website URL shown inside the Sample Branded Experience preview mockup (Resideo Connect)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        },
+        {
+          "elementId": "brand-profile-not-setup-sample-resources-label",
+          "elementName": "Resources label in sample preview mockup",
+          "elementType": "label",
+          "sourceText": "Resources",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Static label rendered inside the Resideo Connect sample preview mockup on the not-set-up screen",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-brand-profile-not-setup-branch2.png"
+        }
+      ]
+    }
+  ]
+}

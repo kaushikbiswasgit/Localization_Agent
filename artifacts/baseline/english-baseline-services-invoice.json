@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": [
+      "Services - Invoice"
+    ],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-09T17:45:00.000+05:30",
+    "approvedAt": "2026-12-09T17:45:00.000+05:30",
+    "validation": {
+      "sourceLanguageVerified": true,
+      "screenCoverage": "complete",
+      "duplicateReview": "completed",
+      "screenshotRequired": true,
+      "screenshotEvidenceCollected": false
+    },
+    "limitations": [
+      "Application version or build identifier was not exposed in the inspected UI.",
+      "No screenshot evidence was retained for this screen: the invoice displays the account holder's actual name and billing address under 'Bill To', which are excluded as sensitive personal information. Only static UI labels were captured; the 'Bill To' name/address values, invoice number, dates, billing period, and monetary totals are dynamic/account-specific and were excluded from sourceText, consistent with how billing records are excluded in the existing 'Manage Service' baseline (english-baseline-manageservice.json).",
+      "Service line item names ('Pro-IQ\u2122 Engage', 'Customer Alerts') and their per-unit prices are subscription/catalog data rather than personal data and were captured as rendered.",
+      "The automatic-charge notice and the Sales Tax label contain dynamic values (a date and a tax rate); their sentence/label structure is preserved with placeholders rather than the literal values.",
+      "The user avatar/initials button in the global header was excluded as account-specific data."
+    ]
+  },
+  "screens": [
+    {
+      "screenId": "services-invoice",
+      "screenName": "Services - Invoice",
+      "screenUrl": "https://pro.stage.resideo.com/billing/invoice/19050750378138?contractId=51304464538",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Home",
+          "elementType": "link",
+          "sourceText": "Home",
+          "accessibleName": "Home",
+          "placeholder": null,
+          "context": "Global header navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Brand logo",
+          "elementType": "image",
+          "sourceText": null,
+          "accessibleName": "Resideo",
+          "placeholder": null,
+          "context": "Brand logo image at the top of the invoice.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Print / Save",
+          "elementType": "button",
+          "sourceText": "Print / Save",
+          "accessibleName": "Print / Save",
+          "placeholder": null,
+          "context": "Action button at the top of the invoice.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Invoice heading",
+          "elementType": "heading",
+          "sourceText": "INVOICE",
+          "accessibleName": "INVOICE",
+          "placeholder": null,
+          "context": "Primary heading for the invoice document.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Invoice number label",
+          "elementType": "text",
+          "sourceText": "Invoice #:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label in the invoice header metadata block; the adjacent invoice number is dynamic/account-specific and excluded.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Invoice date label",
+          "elementType": "text",
+          "sourceText": "Invoice Date:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label in the invoice header metadata block; the adjacent date is dynamic and excluded.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Billing period label",
+          "elementType": "text",
+          "sourceText": "Billing Period:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label in the invoice header metadata block; the adjacent date range is dynamic and excluded.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Paid On label",
+          "elementType": "text",
+          "sourceText": "Paid On:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label in the invoice header metadata block; the adjacent date is dynamic and excluded.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Bill To label",
+          "elementType": "text",
+          "sourceText": "Bill To:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label above the billing name and address block; the account holder's name and address were excluded as sensitive personal information.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Automatic charge notice",
+          "elementType": "text",
+          "sourceText": "The card on file was automatically charged for the total amount due on {paidOnDate}.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Notice text above the invoice line items. '{paidOnDate}' is a dynamic date value whose sentence structure is preserved.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Line item - Pro-IQ Engage",
+          "elementType": "text",
+          "sourceText": "Pro-IQ\u2122 Engage",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Invoice line item name for a subscribed service feature.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Line item price - Pro-IQ Engage",
+          "elementType": "text",
+          "sourceText": "$0.08/Month*",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Invoice line item price for Pro-IQ Engage.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Line item - Customer Alerts",
+          "elementType": "text",
+          "sourceText": "Customer Alerts",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Invoice line item name for a subscribed service feature.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Line item price - Customer Alerts",
+          "elementType": "text",
+          "sourceText": "$0.16/Month*",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Invoice line item price for Customer Alerts.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Subtotal label",
+          "elementType": "text",
+          "sourceText": "Subtotal",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Invoice totals summary label; the adjacent amount is dynamic and excluded.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Sales Tax label",
+          "elementType": "text",
+          "sourceText": "Sales Tax ({taxRate}%)",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Invoice totals summary label; '{taxRate}' is a dynamic percentage whose structure is preserved. The adjacent amount is dynamic and excluded.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Total label",
+          "elementType": "text",
+          "sourceText": "Total",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Invoice totals summary label; the adjacent amount is dynamic and excluded.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Footnote - monthly billing",
+          "elementType": "text",
+          "sourceText": "* Each Service will be billed monthly per quantity.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Footnote text below the invoice totals.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Footnote - proration",
+          "elementType": "text",
+          "sourceText": "** Proration will be automatically applied if the Service is not active for the full month.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Footnote text below the invoice totals.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Support contact notice",
+          "elementType": "text",
+          "sourceText": "Need assistance? Contact proSupport@resideo.com or call 1-855-639-4473",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Support contact information footnote below the invoice totals.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Reseller notice",
+          "elementType": "text",
+          "sourceText": "Resideo Technologies, Inc. is the authorized reseller and merchant of the products and services offered within this store.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Legal/reseller disclosure footnote at the bottom of the invoice.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Resideo.com",
+          "elementType": "link",
+          "sourceText": "Resideo.com|",
+          "accessibleName": "Resideo.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "HoneywellHome.com",
+          "elementType": "link",
+          "sourceText": "HoneywellHome.com|",
+          "accessibleName": "HoneywellHome.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Privacy Policy",
+          "elementType": "link",
+          "sourceText": "Privacy Policy|",
+          "accessibleName": "Privacy Policy|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Terms & Conditions",
+          "elementType": "link",
+          "sourceText": "Terms & Conditions|",
+          "accessibleName": "Terms & Conditions|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Order FAQ",
+          "elementType": "link",
+          "sourceText": "Order FAQ",
+          "accessibleName": "Order FAQ",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Copyright notice",
+          "elementType": "text",
+          "sourceText": "\u00a9 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Global footer copyright text.",
+          "screenshotReference": null
+        }
+      ]
+    }
+  ]
+}

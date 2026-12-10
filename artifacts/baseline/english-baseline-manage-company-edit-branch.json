@@ -1,0 +1,311 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": ["Manage Company - Edit Branch"],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-10T18:12:01+05:30",
+    "approvedAt": "2026-12-10T18:12:01+05:30"
+  },
+  "screens": [
+    {
+      "screenId": "manage-company-edit-branch",
+      "screenName": "Manage Company - Edit Branch",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Manage Company sidebar navigation link",
+          "elementType": "navigation",
+          "sourceText": "Manage Company",
+          "accessibleName": "Manage Company",
+          "placeholder": null,
+          "context": "Main sidebar navigation; entry point used to reach Company Info page",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Company Info sub-navigation link",
+          "elementType": "navigation",
+          "sourceText": "Company Info",
+          "accessibleName": "Company Info",
+          "placeholder": null,
+          "context": "Sub-navigation item under Manage Company in sidebar",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branches tab",
+          "elementType": "tab",
+          "sourceText": "Branches",
+          "accessibleName": "Branches",
+          "placeholder": null,
+          "context": "Company Info page, secondary tab list (Branches / Audit Log)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Audit Log tab",
+          "elementType": "tab",
+          "sourceText": "Audit Log",
+          "accessibleName": "Audit Log",
+          "placeholder": null,
+          "context": "Company Info page, secondary tab list (Branches / Audit Log)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branches section heading",
+          "elementType": "heading",
+          "sourceText": "Branches",
+          "accessibleName": "Branches",
+          "placeholder": null,
+          "context": "Company Info page, Branches list section heading (level 2)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Branch button",
+          "elementType": "button",
+          "sourceText": "Add Branch",
+          "accessibleName": "Add Branch",
+          "placeholder": null,
+          "context": "Branches section header, opens Add Branch flow (out of scope for this screen)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search by Branch Name input",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Search by Branch Name",
+          "placeholder": "Search by Branch Name",
+          "context": "Branches list toolbar, text search field",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search button",
+          "elementType": "button",
+          "sourceText": "Search",
+          "accessibleName": "Search",
+          "placeholder": null,
+          "context": "Branches list toolbar, next to Search by Branch Name input",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Table view toggle button",
+          "elementType": "button",
+          "sourceText": "Table",
+          "accessibleName": "Table",
+          "placeholder": null,
+          "context": "Branches list toolbar, toggles between card and table layout",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch card Edit button",
+          "elementType": "button",
+          "sourceText": "Edit {Branch Name} branch",
+          "accessibleName": "Edit Branch 2 branch",
+          "placeholder": null,
+          "context": "Each branch card in the Branches list has its own Edit button; accessible name follows the pattern 'Edit {Branch Name} branch' (e.g. 'Edit Branch 2 branch', 'Edit Branch 3 branch', 'Edit New branch branch', 'Edit Test 22 oct stage branch'). Button itself has no visible label text, only an icon with this accessible name.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch card Address field label",
+          "elementType": "label",
+          "sourceText": "Address",
+          "accessibleName": "Address",
+          "placeholder": null,
+          "context": "Branch card, static field label (actual address value excluded as branch data)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch card Phone field label",
+          "elementType": "label",
+          "sourceText": "Phone",
+          "accessibleName": "Phone",
+          "placeholder": null,
+          "context": "Branch card, static field label (actual phone value excluded as branch data)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch card Service Setup Incomplete status badge",
+          "elementType": "label",
+          "sourceText": "Service Setup Incomplete",
+          "accessibleName": null,
+          "context": "Status badge shown on branch cards whose service setup is not complete (e.g. Branch 2, Branch 3)",
+          "placeholder": null,
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch card View button",
+          "elementType": "button",
+          "sourceText": "View",
+          "accessibleName": "View",
+          "placeholder": null,
+          "context": "Each branch card footer; navigates to branch detail view (separate screen, out of scope here)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-view.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Edit Branch dialog heading",
+          "elementType": "heading",
+          "sourceText": "Edit Branch",
+          "accessibleName": "Edit Branch",
+          "placeholder": null,
+          "context": "Heading (level 2) of the Edit Branch form opened via branch card Edit button; captured using Branch 2",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Edit Branch dialog subheading",
+          "elementType": "label",
+          "sourceText": "Manage branch details and contact information.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Descriptive subtext directly under the Edit Branch heading",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Delete Branch button",
+          "elementType": "button",
+          "sourceText": "Delete Branch",
+          "accessibleName": "Delete branch",
+          "placeholder": null,
+          "context": "Edit Branch form header, top-right action button",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Name field label",
+          "elementType": "label",
+          "sourceText": "Name *",
+          "accessibleName": "Name *",
+          "placeholder": null,
+          "context": "Edit Branch form, required text field label (asterisk denotes required field)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Name field validation message",
+          "elementType": "validation message",
+          "sourceText": "Branch name is required",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Edit Branch form, inline alert shown under Name field when the field is cleared and loses focus. Captured during read-only exploration; field value was restored to 'Branch 2' and form was cancelled without saving.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-validation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Address field label",
+          "elementType": "label",
+          "sourceText": "Address *",
+          "accessibleName": "Address *",
+          "placeholder": null,
+          "context": "Edit Branch form, required address lookup/autocomplete field label",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Suite field label",
+          "elementType": "label",
+          "sourceText": "Suite (optional)",
+          "accessibleName": "Suite (optional)",
+          "placeholder": null,
+          "context": "Edit Branch form, optional text field label",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Zip / Postal Code field label",
+          "elementType": "label",
+          "sourceText": "Zip / Postal Code *",
+          "accessibleName": "Zip / Postal Code *",
+          "placeholder": null,
+          "context": "Edit Branch form, required text field label",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "City field label",
+          "elementType": "label",
+          "sourceText": "City *",
+          "accessibleName": "City *",
+          "placeholder": null,
+          "context": "Edit Branch form, required text field label",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "State / Province / Region field label",
+          "elementType": "label",
+          "sourceText": "State / Province / Region *",
+          "accessibleName": "State / Province / Region *",
+          "placeholder": null,
+          "context": "Edit Branch form, required dropdown/combobox field label; current value for Branch 2 was 'New York'. Full option list was not enumerated since the screen's configured step did not call for opening this dropdown (no interaction performed to avoid unnecessary state changes).",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Country/Region field label",
+          "elementType": "label",
+          "sourceText": "Country/Region *",
+          "accessibleName": "Country/Region *",
+          "placeholder": null,
+          "context": "Edit Branch form, required dropdown/combobox field label; current value for Branch 2 was 'United States of America'. Dropdown options not enumerated (not required by configured steps).",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Phone field label",
+          "elementType": "label",
+          "sourceText": "Phone *",
+          "accessibleName": "Phone *",
+          "placeholder": "1 (702) 123-4567",
+          "context": "Edit Branch form, required phone number field with country-code selector button labeled 'United States: + 1'",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Phone country code selector button",
+          "elementType": "button",
+          "sourceText": "United States: + 1",
+          "accessibleName": "United States: + 1",
+          "placeholder": null,
+          "context": "Edit Branch form, country-code selector attached to the Phone field",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancel button",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Edit Branch form footer; used to discard changes and return to Company Info without saving",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-edit-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Save button",
+          "elementType": "button",
+          "sourceText": "Save",
+          "accessibleName": "Save",
+          "placeholder": null,
+          "context": "Edit Branch form footer; disabled by default until a change is made to the form. Not clicked during this exploration to avoid modifying branch data.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-edit-branch-edit-form.png"
+        }
+      ]
+    }
+  ]
+}

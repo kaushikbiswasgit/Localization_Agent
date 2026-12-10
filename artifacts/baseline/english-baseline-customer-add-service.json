@@ -1,0 +1,471 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": ["Customer - Add Service"],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-10T14:54:00+05:30",
+    "approvedAt": "2026-12-10T14:54:00+05:30"
+  },
+  "screens": [
+    {
+      "screenId": "customer-add-service",
+      "screenName": "Customer - Add Service",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Customer Accounts navigation link",
+          "elementType": "navigation",
+          "sourceText": "Customer Accounts",
+          "accessibleName": "Customer Accounts",
+          "placeholder": null,
+          "context": "Sidebar Navigation, entry point used to reach Account Lookup",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer detail page heading (customer name)",
+          "elementType": "heading",
+          "sourceText": "Kaushik Biswas",
+          "accessibleName": "Kaushik Biswas",
+          "placeholder": null,
+          "context": "Customer detail page, after clicking the 1st customer row in Account Lookup. Note: customer name is account-specific test data, included only as structural/navigational context, not a translation string.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-01-before-remove.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services section heading",
+          "elementType": "heading",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Customer detail page, Services section header, prior to removing existing service",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-01-before-remove.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Service button (customer detail page)",
+          "elementType": "button",
+          "sourceText": "Add Service",
+          "accessibleName": "Add Service",
+          "placeholder": null,
+          "context": "Customer detail page, Services section header area; opens the Add Service wizard. Observed disabled immediately after a service removal action until the page state settles, and enabled otherwise.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-03-after-remove.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table column header - Service Type",
+          "elementType": "label",
+          "sourceText": "Service Type",
+          "accessibleName": "Service Type",
+          "placeholder": null,
+          "context": "Customer detail page, Services section table header",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-01-before-remove.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table column header - Associated Device",
+          "elementType": "label",
+          "sourceText": "Associated Device",
+          "accessibleName": "Associated Device",
+          "placeholder": null,
+          "context": "Customer detail page, Services section table header",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-01-before-remove.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table column header - Service Status",
+          "elementType": "label",
+          "sourceText": "Service Status",
+          "accessibleName": "Service Status",
+          "placeholder": null,
+          "context": "Customer detail page, Services section table header, includes an info icon tooltip trigger",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-01-before-remove.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table column header - Customer Consent",
+          "elementType": "label",
+          "sourceText": "Customer Consent",
+          "accessibleName": "Customer Consent",
+          "placeholder": null,
+          "context": "Customer detail page, Services section table header, includes an info icon tooltip trigger",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-01-before-remove.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service row - Service Type value (Brand Profile, before removal)",
+          "elementType": "other",
+          "sourceText": "Brand Profile",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Services table row, the service that was removed and later re-added in this flow",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-01-before-remove.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service row - Service Status value",
+          "elementType": "other",
+          "sourceText": "Pending",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Services table row, Service Status column value",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-01-before-remove.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Service row - Customer Consent value (dynamic date template)",
+          "elementType": "other",
+          "sourceText": "Pending (sent: {date})",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Services table row, Customer Consent column. Observed literal value was 'Pending (sent: 12/10/2026)'; the date portion is a dynamic value and has been generalized to a {date} placeholder to preserve the template structure.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-01-before-remove.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Remove link/button (Services table row action)",
+          "elementType": "button",
+          "sourceText": "Remove",
+          "accessibleName": "Remove",
+          "placeholder": null,
+          "context": "Customer detail page, Services table row action column; removes the associated service plan. Only present for services not in a non-removable state.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-01-before-remove.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Remove Service Plan dialog title",
+          "elementType": "dialog",
+          "sourceText": "Remove Service Plan",
+          "accessibleName": "Remove Service Plan",
+          "placeholder": null,
+          "context": "Confirmation dialog shown after clicking Remove on a service row",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-02-remove-confirmation-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Remove Service Plan dialog body intro text",
+          "elementType": "label",
+          "sourceText": "This service plan will be removed from this location:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Remove Service Plan confirmation dialog, descriptive text above plan details",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-02-remove-confirmation-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Remove Service Plan dialog - Current Service Plan label",
+          "elementType": "label",
+          "sourceText": "Current Service Plan:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Remove Service Plan confirmation dialog, label preceding the plan name",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-02-remove-confirmation-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Remove Service Plan dialog - Device label",
+          "elementType": "label",
+          "sourceText": "Device:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Remove Service Plan confirmation dialog, label preceding the associated device name and MAC ID",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-02-remove-confirmation-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Remove Service Plan dialog - Cancel button",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Remove Service Plan confirmation dialog, dismisses the dialog without removing the service",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-02-remove-confirmation-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Remove Service Plan dialog - Remove button",
+          "elementType": "button",
+          "sourceText": "Remove",
+          "accessibleName": "Remove",
+          "placeholder": null,
+          "context": "Remove Service Plan confirmation dialog, confirms removal of the service plan",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-02-remove-confirmation-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Service wizard page heading",
+          "elementType": "heading",
+          "sourceText": "Add Service",
+          "accessibleName": "Add Service",
+          "placeholder": null,
+          "context": "Add Service wizard, page heading on all 3 steps",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-04-select-service.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Service wizard customer/location context line",
+          "elementType": "label",
+          "sourceText": "{Customer Name} | {Location Name} | {Street Address, City, State ZIP}",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Service wizard, sub-heading identifying the customer and location for which the service is being added. Observed literal example: 'Kaushik Biswas | Home | 123 William Street, New York, NY 10038'. Generalized to a template because the customer name, location label, and address are account/location-specific dynamic data, not static translation strings.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-04-select-service.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Wizard step indicator - Step 1 label",
+          "elementType": "tab",
+          "sourceText": "Select Service",
+          "accessibleName": "Step 1 of 3, Select Service",
+          "placeholder": null,
+          "context": "Add Service wizard, 3-step progress indicator, step 1",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-04-select-service.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Wizard step indicator - Step 2 label",
+          "elementType": "tab",
+          "sourceText": "Select Device",
+          "accessibleName": "Step 2 of 3, Select Device",
+          "placeholder": null,
+          "context": "Add Service wizard, 3-step progress indicator, step 2",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-05-select-device.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Wizard step indicator - Step 3 label",
+          "elementType": "tab",
+          "sourceText": "Review",
+          "accessibleName": "Step 3 of 3, Review",
+          "placeholder": null,
+          "context": "Add Service wizard, 3-step progress indicator, step 3",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-06-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 1 - Select a Service Plan heading",
+          "elementType": "heading",
+          "sourceText": "Select a Service Plan",
+          "accessibleName": "Select a Service Plan",
+          "placeholder": null,
+          "context": "Add Service wizard, Step 1 (Select Service) body heading",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-04-select-service.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 1 - plan recommendation helper text",
+          "elementType": "label",
+          "sourceText": "Plan recommendations are based on the device types that have been added to this location",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Service wizard, Step 1 (Select Service), descriptive helper text under the heading",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-04-select-service.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 1 - Service plan option: Brand Profile name",
+          "elementType": "label",
+          "sourceText": "Brand Profile",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Service wizard, Step 1 (Select Service), selectable plan card name. This was the only plan option presented/available (pre-selected) because it was the only service previously removed from this customer/device; the Add Service wizard only offers plans not already active. No alternate plan choice was presented, so no selection ambiguity existed for this run.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-04-select-service.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 1 - Service plan option: Brand Profile tagline",
+          "elementType": "label",
+          "sourceText": "Always-On Connection to Customers",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Service wizard, Step 1 (Select Service), selectable plan card tagline under 'Brand Profile'",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-04-select-service.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 1 - Service plan option: Brand Profile feature bullet",
+          "elementType": "label",
+          "sourceText": "Customer App Branding",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Service wizard, Step 1 (Select Service), feature bullet point listed under the 'Brand Profile' plan card",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-04-select-service.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Wizard - Cancel button",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Add Service wizard, present on all steps, exits the wizard without saving",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-04-select-service.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Wizard - Next button",
+          "elementType": "button",
+          "sourceText": "Next",
+          "accessibleName": "Next",
+          "placeholder": null,
+          "context": "Add Service wizard, Step 1 and Step 2, advances to the next step",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-04-select-service.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 2 - Select a Device heading",
+          "elementType": "heading",
+          "sourceText": "Select a Device",
+          "accessibleName": "Select a Device",
+          "placeholder": null,
+          "context": "Add Service wizard, Step 2 (Select Device) body heading",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-05-select-device.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 2 - Device checkbox accessible name",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Select ElitePro S1200 Thermostat",
+          "placeholder": null,
+          "context": "Add Service wizard, Step 2 (Select Device), checkbox for the only eligible device; shown checked and disabled (single-device location, no alternate choice was available, so no selection ambiguity existed for this run)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-05-select-device.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 2 - Device card manufacturer label",
+          "elementType": "label",
+          "sourceText": "Honeywell Home",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Service wizard, Step 2 (Select Device), device card manufacturer/brand label",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-05-select-device.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 2 - Device card model name",
+          "elementType": "label",
+          "sourceText": "ElitePro S1200 Thermostat",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Service wizard, Step 2 (Select Device), device card model/type name",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-05-select-device.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Wizard - Previous button",
+          "elementType": "button",
+          "sourceText": "Previous",
+          "accessibleName": "Previous",
+          "placeholder": null,
+          "context": "Add Service wizard, Step 2 and Step 3, returns to the prior step",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-05-select-device.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 3 - Review heading",
+          "elementType": "heading",
+          "sourceText": "Review",
+          "accessibleName": "Review",
+          "placeholder": null,
+          "context": "Add Service wizard, Step 3 (Review) body heading",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-06-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 3 - Service Plan section heading",
+          "elementType": "heading",
+          "sourceText": "Service Plan",
+          "accessibleName": "Service Plan",
+          "placeholder": null,
+          "context": "Add Service wizard, Step 3 (Review), sub-section heading summarizing the selected plan",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-06-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 3 - Edit link/button on Service Plan summary",
+          "elementType": "button",
+          "sourceText": "Edit",
+          "accessibleName": "Edit",
+          "placeholder": null,
+          "context": "Add Service wizard, Step 3 (Review), allows navigating back to edit the Service Plan selection",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-06-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 3 - Service Type label",
+          "elementType": "label",
+          "sourceText": "Service Type",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Service wizard, Step 3 (Review), label for the selected service type value",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-06-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 3 - Service Type value",
+          "elementType": "other",
+          "sourceText": "Brand Profile",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Service wizard, Step 3 (Review), selected service type value under 'Service Type' label",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-06-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 3 - Devices label",
+          "elementType": "label",
+          "sourceText": "Devices",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Service wizard, Step 3 (Review), label for the selected device value",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-06-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Step 3 - Devices value",
+          "elementType": "other",
+          "sourceText": "ElitePro S1200 Thermostat",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Service wizard, Step 3 (Review), selected device value under 'Devices' label",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-06-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Wizard - Save button",
+          "elementType": "button",
+          "sourceText": "Save",
+          "accessibleName": "Save",
+          "placeholder": null,
+          "context": "Add Service wizard, Step 3 (Review), submits the new service and returns to the customer detail page",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-06-review.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Changes Saved toast notification",
+          "elementType": "notification",
+          "sourceText": "Changes Saved",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Transient confirmation toast shown on the customer detail page immediately after clicking Save on the Add Service wizard Review step",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-07-save-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services table row - re-added service type value (post-save)",
+          "elementType": "other",
+          "sourceText": "Brand Profile",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Customer detail page, Services table, confirms the removed service was successfully re-added via the wizard; appears alongside the pre-existing 'Customer Alerts' service row",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-add-service-07-save-confirmation.png"
+        }
+      ]
+    }
+  ]
+}

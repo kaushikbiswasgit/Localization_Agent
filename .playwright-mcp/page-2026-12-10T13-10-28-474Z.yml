@@ -1,0 +1,114 @@
+- generic [ref=f24e19]:
+  - banner [ref=f24e21]:
+    - generic [ref=f24e23]:
+      - link "Home" [ref=f24e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f24e30]:
+        - button "header-notifications-inactive" [ref=f24e32] [cursor=pointer]
+        - button "KB" [ref=f24e36] [cursor=pointer]
+  - generic [ref=f24e42]:
+    - navigation "Main navigation" [ref=f24e45]:
+      - list [ref=f24e46]:
+        - listitem [ref=f24e47]:
+          - link "Dashboard" [ref=f24e48] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f24e49]:
+          - link "Customer Accounts" [ref=f24e50] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f24e52]:
+          - link "Manage Company" [ref=f24e53] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+          - list [ref=f24e55]:
+            - listitem [ref=f24e56]:
+              - link "Company Info" [ref=f24e57] [cursor=pointer]:
+                - /url: /mybusiness/company/contact
+            - listitem [ref=f24e58]:
+              - link "Employees" [active] [ref=f24e59] [cursor=pointer]:
+                - /url: /mybusiness/company/employees
+            - listitem [ref=f24e60]:
+              - link "Integrations" [ref=f24e61] [cursor=pointer]:
+                - /url: /mybusiness/integrations
+            - listitem [ref=f24e62]:
+              - link "Partners" [ref=f24e63] [cursor=pointer]:
+                - /url: /mybusiness/company/partners
+        - listitem [ref=f24e64]:
+          - link "Marketing" [ref=f24e65] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f24e67]:
+          - link "Tools" [ref=f24e68] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f24e70]:
+          - link "Services" [ref=f24e71] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f24e72]:
+          - link "Business Intelligence" [ref=f24e73] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f24e74]:
+          - link "Training & Support" [ref=f24e75] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f24e76]:
+      - generic [ref=f24e3965]:
+        - generic [ref=f24e3967]:
+          - heading "Employees" [level=1] [ref=f24e3968]
+          - paragraph [ref=f24e3969]: Manage employee access across all statuses—active, invited, archived, and pending requests.
+        - list [ref=f24e3971]:
+          - listitem "Active" [ref=f24e3972]:
+            - link "Active" [ref=f24e3974] [cursor=pointer]:
+              - /url: /mybusiness/company/employees
+          - listitem "Invited" [ref=f24e3975]:
+            - link "Invited" [ref=f24e3977] [cursor=pointer]:
+              - /url: /mybusiness/company/employees/invited
+          - listitem "Archived" [ref=f24e3978]:
+            - link "Archived" [ref=f24e3980] [cursor=pointer]:
+              - /url: /mybusiness/company/employees/archived
+          - listitem "Requested Access" [ref=f24e3981]:
+            - link "Requested Access" [ref=f24e3983] [cursor=pointer]:
+              - /url: /mybusiness/company/employees/requested
+      - main [ref=f24e3985]:
+        - generic [ref=f24e3986]:
+          - generic [ref=f24e3987]:
+            - generic [ref=f24e3988]:
+              - heading "Active Employees" [level=2] [ref=f24e3989]
+              - button "Invite Employee" [ref=f24e3990] [cursor=pointer]
+            - generic [ref=f24e3994]:
+              - generic [ref=f24e3996]:
+                - textbox "Search" [ref=f24e3997]
+                - button "Search" [ref=f24e3998] [cursor=pointer]
+              - button "Filters" [ref=f24e4001] [cursor=pointer]
+          - table [ref=f24e4008]:
+            - rowgroup [ref=f24e4009]:
+              - row [ref=f24e4010]:
+                - columnheader "Name" [ref=f24e4011] [cursor=pointer]:
+                  - button "Name" [ref=f24e4012]
+                - columnheader "Email" [ref=f24e4013]
+                - columnheader "Role" [ref=f24e4014] [cursor=pointer]:
+                  - button "Role" [ref=f24e4015]
+                - columnheader "Branch" [ref=f24e4016]
+                - columnheader "Actions" [ref=f24e4017]
+            - rowgroup [ref=f24e4018]:
+              - row [ref=f24e4019]:
+                - cell [ref=f24e4020]:
+                  - link "Biswas, Kaushik" [ref=f24e4021] [cursor=pointer]:
+                    - /url: /mybusiness/company/employees/UGFydG5lclVzZXI6MDFhMTYyNWMtYzEzNC03OGM3LTkxYTYtMjEzZTNkNzczMDY4/view
+                - cell "kaushik.biswas+22octstage@resideo.com" [ref=f24e4022]
+                - cell "Owner" [ref=f24e4024]
+                - cell "Branch 2 Branch 3 +2" [ref=f24e4026]:
+                  - generic [ref=f24e4027]:
+                    - generic [ref=f24e4028]: Branch 2
+                    - generic [ref=f24e4029]: Branch 3
+                    - generic [ref=f24e4030]: "+2"
+                - cell [ref=f24e4032]:
+                  - button "Options" [ref=f24e4035]
+  - contentinfo [ref=f24e187]:
+    - paragraph [ref=f24e188]:
+      - link "Resideo.com|" [ref=f24e189] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f24e190] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f24e191] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f24e192] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f24e193] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f24e194]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

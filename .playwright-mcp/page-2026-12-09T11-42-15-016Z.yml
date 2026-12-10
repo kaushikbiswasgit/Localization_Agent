@@ -1,0 +1,130 @@
+- generic [ref=f11e1]:
+  - generic [ref=f11e19]:
+    - banner [ref=f11e21]:
+      - generic [ref=f11e23]:
+        - link "Home" [ref=f11e24] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f11e30]:
+          - button "header-notifications-inactive" [ref=f11e32] [cursor=pointer]
+          - button "KB" [ref=f11e36] [cursor=pointer]
+    - generic [ref=f11e42]:
+      - navigation "Main navigation" [ref=f11e45]:
+        - list [ref=f11e46]:
+          - listitem [ref=f11e47]:
+            - link "Dashboard" [ref=f11e48] [cursor=pointer]:
+              - /url: /mybusiness/dashboard
+          - listitem [ref=f11e49]:
+            - link "Customer Accounts" [ref=f11e50] [cursor=pointer]:
+              - /url: /mybusiness/customers/account-lookup
+          - listitem [ref=f11e52]:
+            - link "Manage Company" [ref=f11e53] [cursor=pointer]:
+              - /url: /mybusiness/company/contact
+          - listitem [ref=f11e55]:
+            - link "Marketing" [ref=f11e56] [cursor=pointer]:
+              - /url: /mybusiness/services/brand-profile
+          - listitem [ref=f11e58]:
+            - link "Tools" [ref=f11e59] [cursor=pointer]:
+              - /url: /mybusiness/configuration-templates
+          - listitem [ref=f11e61]:
+            - link "Services" [ref=f11e62] [cursor=pointer]:
+              - /url: /billing/subscription/details
+          - listitem [ref=f11e63]:
+            - link "Business Intelligence" [ref=f11e64] [cursor=pointer]:
+              - /url: /mybusiness/business-intelligence
+          - listitem [ref=f11e65]:
+            - link "Training & Support" [ref=f11e66] [cursor=pointer]:
+              - /url: /mybusiness/training
+      - generic [ref=f11e67]:
+        - generic [ref=f11e337]:
+          - generic [ref=f11e338]:
+            - heading "Business Intelligence" [level=1] [ref=f11e340]
+            - generic [ref=f11e344]:
+              - log [ref=f11e346]
+              - generic [ref=f11e794]:
+                - button "Clear All Branches" [ref=f11e795]:
+                  - generic [ref=f11e796]:
+                    - generic [ref=f11e797]: All Branches
+                    - generic [aria-hidden] [ref=f11e798] [cursor=pointer]
+                - combobox [ref=f11e801]
+          - generic [ref=f11e362]:
+            - button "Pro-IQ Customers" [ref=f11e363] [cursor=pointer]
+            - button "New Construction" [ref=f11e364] [cursor=pointer]
+            - button "Employee Installs" [ref=f11e365] [cursor=pointer]
+        - main [ref=f11e366]:
+          - generic [ref=f11e802]:
+            - generic [ref=f11e803]:
+              - heading "Employee Installs" [level=2] [ref=f11e804]
+              - generic [ref=f11e805]:
+                - generic [ref=f11e806]: Timeframe
+                - generic [ref=f11e807]: Dec 2 – Dec 9, 2026
+            - generic [ref=f11e808]:
+              - heading "Top Performing Employees" [level=3] [ref=f11e810]
+              - generic [ref=f11e811]:
+                - generic [ref=f11e812]:
+                  - paragraph [ref=f11e813]: Device Type
+                  - generic [ref=f11e815]:
+                    - log [ref=f11e817]: 4 results available.Use Up and Down to choose options, press Enter to select the currently focused option, press Escape to exit the menu, press Tab to select the option and exit the menu.
+                    - generic [ref=f11e819] [cursor=pointer]:
+                      - generic "All" [ref=f11e822]
+                      - combobox "Select an option" [expanded] [active] [ref=f11e823]
+                    - listbox [ref=f11e903]:
+                      - option "All" [selected] [ref=f11e904] [cursor=pointer]:
+                        - generic "All" [ref=f11e906]
+                      - option "Cameras" [ref=f11e907] [cursor=pointer]:
+                        - generic "Cameras" [ref=f11e909]
+                      - option "Comfort & Air" [ref=f11e910] [cursor=pointer]:
+                        - generic "Comfort & Air" [ref=f11e912]
+                      - option "Water" [ref=f11e913] [cursor=pointer]:
+                        - generic "Water" [ref=f11e915]
+                - generic [ref=f11e828]:
+                  - paragraph [ref=f11e829]: Time Period
+                  - generic [ref=f11e831]:
+                    - log [ref=f11e833]
+                    - generic [ref=f11e835] [cursor=pointer]:
+                      - generic "Last 7 Days" [ref=f11e838]
+                      - combobox "Select an option" [ref=f11e839]
+            - generic [ref=f11e845]:
+              - paragraph [ref=f11e850]: No Data Available
+              - generic [ref=f11e852]:
+                - generic [ref=f11e853]: "0"
+                - generic [ref=f11e854]: Devices Installed by All Employees
+                - generic [ref=f11e855]: "- - % in Last 7 Days"
+                - img [ref=f11e858] [cursor=pointer]
+            - generic [ref=f11e861]:
+              - generic [ref=f11e862]:
+                - heading "Install Log" [level=3] [ref=f11e863]
+                - button "Export CSV" [disabled] [ref=f11e864]
+              - generic [ref=f11e867]:
+                - generic [ref=f11e869]:
+                  - generic [ref=f11e870] [cursor=pointer]
+                  - textbox "MMM DD, YYYY - MMM DD, YYYY" [ref=f11e875] [cursor=pointer]: Dec 02, 2026 - Dec 09, 2026
+                - generic [ref=f11e878]:
+                  - textbox "Search by Employee" [ref=f11e879]
+                  - button "Search" [ref=f11e880] [cursor=pointer]
+              - generic [ref=f11e884]:
+                - table [ref=f11e886]:
+                  - rowgroup [ref=f11e887]:
+                    - row [ref=f11e888]:
+                      - columnheader "Install Date" [ref=f11e889] [cursor=pointer]:
+                        - button "Install Date" [ref=f11e890]
+                      - columnheader "Installed By" [ref=f11e891]
+                      - columnheader "Device Type" [ref=f11e892]
+                      - columnheader "Customer" [ref=f11e893]
+                  - rowgroup
+                - generic [ref=f11e899]:
+                  - generic [ref=f11e900]: No Results
+                  - generic [ref=f11e901]: There is no data matching your filters. Try another search.
+    - contentinfo [ref=f11e219]:
+      - paragraph [ref=f11e220]:
+        - link "Resideo.com|" [ref=f11e221] [cursor=pointer]:
+          - /url: https://resideo.com
+        - link "HoneywellHome.com|" [ref=f11e222] [cursor=pointer]:
+          - /url: https://honeywellhome.com
+        - link "Privacy Policy|" [ref=f11e223] [cursor=pointer]:
+          - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+        - link "Terms & Conditions|" [ref=f11e224] [cursor=pointer]:
+          - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+        - link "Order FAQ" [ref=f11e225] [cursor=pointer]:
+          - /url: https://www.resideo.com/us/en/pro/order-faq/
+      - paragraph [ref=f11e226]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.
+  - generic [aria-hidden] [ref=f11e654]: "10"

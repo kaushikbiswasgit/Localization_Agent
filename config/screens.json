@@ -36,7 +36,169 @@
     "Business Intelligence - ProIQ Customers": [
         "Click on Business Intelligence at Sidebar Navigation",
         "By default ProIQ Customers view is displayed"
+    ],
+    "Training & Support": [
+        "Click on Training & Support at Sidebar Navigation",
+        "Fetch all visible english text",
+        "Click on + expand icon under frequently asked questions"
+    ],
+    "Services -View Service": [
+      "Click on Services at Sidebar Navigation",
+      "Click on View Service under Available Service"
+    ],
+    "Business Intelligence - New Construction": [
+        "Click on Business Intelligence at Sidebar Navigation",
+        "Click on New Construction tab",
+        "Fetch the text",
+        "Click on dropdown to fetch the text"
+    ],
+     "Business Intelligence - Employee Installs": [
+        "Click on Business Intelligence at Sidebar Navigation",
+        "Click on Employee Installs tab",
+        "Fetch the text",
+        "Click on dropdown to fetch the text"
+    ],
+    "Services - Change Service": [
+      "Click on Services at Sidebar Navigation",
+      "Click on Change Service under Available Service"
+    ],
+    "Services - Cancel Service": [
+      "Click on Services at Sidebar Navigation",
+      "Click on Manage Service",
+      "Click on Cancel Service under Service Information"
+    ],
+    "Services - Change Payment": [
+      "Click on Services at Sidebar Navigation",
+      "Click on Manage Service",
+      "Click on Change Payment button"
+    ],
+    "Services - Invoice": [
+      "Click on Services at Sidebar Navigation",
+      "Click on Manage Service",
+      "Click on Invoice link under Billing History section"
+    ],
+    "Tools": [
+      "Click on Tools at Sidebar Navigation"
+    ],
+    "Customer - Account Lookup":[
+        "Click on Customer Account at Sidebar Navigation",
+        "Fetch the text under Account lookup"
+    ],
+    "Customer - Add Customer":[
+        "Click on Customer Account at Sidebar Navigation",
+        "Click on Add Customer button",
+        "Fetch all the text under Customer Info",
+        "Enter United statescustomer details under Customer Info",
+        "Click on Next button",
+        "Fetch all the text under Location Info",
+        "Enter United states location details under Location Info",
+        "Click on Next button",
+        "Fetch all the text under Review",
+        "Click on save button",
+        "Fetch all the default customer details page" 
+    ],
+     "Customer - Add Device":[
+        "Click on Customer Account at Sidebar Navigation",
+        "Click on 1st Customer account",
+        "Click on Add Device button",
+        "Fetch all the text under Add Device",
+        "Enter Mac id 5CFCE14B5E82 and click on Next",
+        "Fetch all the text of Select Device type screen",
+        "Scroll down and Select the device type as ElitePro S1200/X8S Smart Thermostat and click on Next",
+        "Fetch all the text of Invite Customer screen",
+        "Click on Send Now and Click on Next",
+        "Fetch all the text of Review Screen",
+        "Click on Save button",
+        "Fetch all the text of the pop up"
+    ],
+
+    "Customer - Add Service":[
+        "Click on Customer Account at Sidebar Navigation",
+        "Click on 1st Customer account",
+        "Click on Remove button under Services section",
+        "Click on Remove button in confirmation popup",
+        "Click on Add Service button",
+        "Fetch all the text",
+        "Click on Next button",
+        "Fetch all the text",
+        "Click on Next button",
+        "Fetch all the text",
+        "Click on Save button"
+    ],
+    "Customer - Customer Alerts":[
+        "Click on Customer Account at Sidebar Navigation",
+        "Click on Customer Alerts section",
+        "Capture the text for Active, Flagged and Dismissed"
+    ],
+    "Customer - Alerts Settings":[
+        "Click on Customer Account at Sidebar Navigation",
+        "Click on Customer Alerts section",
+        "Click on Alerts Settings button",
+        "Fetch all the text for Thermostat, Water, All, Urgent, Warning, Notice, Filter"
+    ],
+    "Manage Company - Edit Company": [
+        "Click on Manage Company at Sidebar Navigation",
+        "Company details displayed under Company Info",
+        "Click on Edit button at the top and fetch all the text"
+    ],
+    "Manage Company - Edit Branch": [
+        "Click on Manage Company at Sidebar Navigation",
+        "Company details displayed under Company Info",
+        "Click on Edit button on any branch and fetch all the text"
+    ],
+ "Manage Company - Add Branch": [
+        "Click on Manage Company at Sidebar Navigation",
+        "Company details displayed under Company Info",
+        "Click on Add Branch button and fetch all the text"
+    ],
+    "Marketing - Brand Profile":[
+        "Click on Marketing at Sidebar Navigation",
+        "Brand Profile by default selected",
+        "Fetch all the text which has Brand profile",
+        "Click on Edit icon and fetch all the text",
+        "Click on Cancel button",
+        "Click on edit button on service settings and fetch all text",
+        "Click on Cancel button",
+        "Click on dropdown and select any option",
+        "Once you see the Brand profile not setup, fetch the text of that screen"
+    ],
+    "Manage Company - Setup Customer Alerts":[
+       "Click on Manage Company at Sidebar Navigation",
+        "Company details displayed under Company Info",
+        "Click on View button on the desired branch which has Brand profile setup Incomplete status",
+        "Click on Start Setup on Customer Alerts",
+        "Fetch all the text of the Service Settings screen",
+        "Click on Next button",
+        "Fetch all the text of the Alerts Settings screen including Thermostat, Water, All, Urgent, Warning, Notice, Filter",
+        "Click on Next button",
+        "Fetch all the text of the Review screen"
+    ],
+    "Manage Company - Employees":[
+       "Click on Manage Company at Sidebar Navigation",
+        "Click on Employees section",
+        "Fetch all the text from Active, Invited, Archived and Requested Access",
+        "Click on Invite Employee button and fetch all the text",
+        "Click on Cancel button",
+        "Click on filters button and fetch all the text"
+    ],
+
+    "Manage Company - Partners":[
+       "Click on Manage Company at Sidebar Navigation",
+        "Click on Partners section",
+        "Fetch all the text from Active and Archived",
+        "Click on Add Partner button and fetch all the text",
+        "Click on Cancel button",
+        "Click on filters button and fetch all the text"
+    ],
+     "Manage Company - Audit Log": [
+        "Click on Manage Company at Sidebar Navigation",
+        "Company details displayed under Company Info",
+        "Click on audit log tab and fetch all the text"
     ]
+
+
+
+
 
   }
 }

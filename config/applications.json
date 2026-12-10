@@ -4,9 +4,7 @@
   "sourceLanguage": "en",
   "sourceLanguageName": "English",
   "targetLanguage": "fr",
-  "testingScope": ["Business Intelligence - ProIQ Customers",
-"Branches Complete Setup Page", "Branches Incomplete Setup Page", "Company Page", 
-"Customer Page", "Manage Service", "Dashboard"],
+  "testingScope": ["Manage Company - Audit Log"],
   "authentication": {
     "mode": "manual"
   },

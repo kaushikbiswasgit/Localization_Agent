@@ -1,0 +1,171 @@
+- generic [ref=f24e19]:
+  - banner [ref=f24e21]:
+    - generic [ref=f24e23]:
+      - link "Home" [ref=f24e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f24e30]:
+        - button "header-notifications-inactive" [ref=f24e32] [cursor=pointer]
+        - button "KB" [ref=f24e36] [cursor=pointer]
+  - generic [ref=f24e42]:
+    - navigation "Main navigation" [ref=f24e45]:
+      - list [ref=f24e46]:
+        - listitem [ref=f24e47]:
+          - link "Dashboard" [ref=f24e48] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f24e49]:
+          - link "Customer Accounts" [ref=f24e50] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f24e52]:
+          - link "Manage Company" [ref=f24e53] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+          - list [ref=f24e55]:
+            - listitem [ref=f24e56]:
+              - link "Company Info" [ref=f24e57] [cursor=pointer]:
+                - /url: /mybusiness/company/contact
+            - listitem [ref=f24e58]:
+              - link "Employees" [ref=f24e59] [cursor=pointer]:
+                - /url: /mybusiness/company/employees
+            - listitem [ref=f24e60]:
+              - link "Integrations" [ref=f24e61] [cursor=pointer]:
+                - /url: /mybusiness/integrations
+            - listitem [ref=f24e62]:
+              - link "Partners" [ref=f24e63] [cursor=pointer]:
+                - /url: /mybusiness/company/partners
+        - listitem [ref=f24e64]:
+          - link "Marketing" [ref=f24e65] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f24e67]:
+          - link "Tools" [ref=f24e68] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f24e70]:
+          - link "Services" [ref=f24e71] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f24e72]:
+          - link "Business Intelligence" [ref=f24e73] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f24e74]:
+          - link "Training & Support" [ref=f24e75] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f24e195]:
+      - generic [ref=f24e197]:
+        - generic [ref=f24e198]:
+          - heading "Edit Company" [level=2] [ref=f24e199]
+          - generic [ref=f24e200]: Manage company details and contact information.
+        - button "Delete Company" [ref=f24e201] [cursor=pointer]
+      - generic [ref=f24e208]:
+        - generic [ref=f24e209]:
+          - generic [ref=f24e210]: Business Type
+          - generic [ref=f24e211]: HVAC
+        - generic [ref=f24e213]:
+          - generic [ref=f24e214]: Name *
+          - textbox "Name *" [ref=f24e215]: Test 22 oct stage
+        - generic [ref=f24e217]:
+          - generic [ref=f24e218]: Address *
+          - generic "Address *" [ref=f24e220]:
+            - generic [ref=f24e221] [cursor=pointer]
+        - generic [ref=f24e224]:
+          - generic [ref=f24e226]:
+            - generic [ref=f24e227]: Suite (optional)
+            - textbox "Suite (optional)" [ref=f24e228]
+          - generic [ref=f24e230]:
+            - generic [ref=f24e231]: Zip / Postal Code *
+            - textbox "Zip / Postal Code *" [ref=f24e232]: "10038"
+        - generic [ref=f24e233]:
+          - generic [ref=f24e235]:
+            - generic [ref=f24e236]: City *
+            - textbox "City *" [ref=f24e237]: New York
+          - generic [ref=f24e239]:
+            - generic [ref=f24e240]: State / Province / Region *
+            - generic [ref=f24e241]:
+              - log [ref=f24e243]: 57 results available.Use Up and Down to choose options, press Enter to select the currently focused option, press Escape to exit the menu, press Tab to select the option and exit the menu.
+              - generic [ref=f24e245]:
+                - generic [ref=f24e246]: New York
+                - combobox [expanded] [active] [ref=f24e248]
+              - listbox [ref=f24e283]:
+                - option "Alabama" [ref=f24e284]
+                - option "Alaska" [ref=f24e285]
+                - option "American Samoa" [ref=f24e286]
+                - option "Arizona" [ref=f24e287]
+                - option "Arkansas" [ref=f24e288]
+                - option "California" [ref=f24e289]
+                - option "Colorado" [ref=f24e290]
+                - option "Connecticut" [ref=f24e291]
+                - option "Delaware" [ref=f24e292]
+                - option "District of Columbia" [ref=f24e293]
+                - option "Florida" [ref=f24e294]
+                - option "Georgia" [ref=f24e295]
+                - option "Guam" [ref=f24e296]
+                - option "Hawaii" [ref=f24e297]
+                - option "Idaho" [ref=f24e298]
+                - option "Illinois" [ref=f24e299]
+                - option "Indiana" [ref=f24e300]
+                - option "Iowa" [ref=f24e301]
+                - option "Kansas" [ref=f24e302]
+                - option "Kentucky" [ref=f24e303]
+                - option "Louisiana" [ref=f24e304]
+                - option "Maine" [ref=f24e305]
+                - option "Maryland" [ref=f24e306]
+                - option "Massachusetts" [ref=f24e307]
+                - option "Michigan" [ref=f24e308]
+                - option "Minnesota" [ref=f24e309]
+                - option "Mississippi" [ref=f24e310]
+                - option "Missouri" [ref=f24e311]
+                - option "Montana" [ref=f24e312]
+                - option "Nebraska" [ref=f24e313]
+                - option "Nevada" [ref=f24e314]
+                - option "New Hampshire" [ref=f24e315]
+                - option "New Jersey" [ref=f24e316]
+                - option "New Mexico" [ref=f24e317]
+                - option "New York" [selected] [ref=f24e318]
+                - option "North Carolina" [ref=f24e319]
+                - option "North Dakota" [ref=f24e320]
+                - option "Northern Mariana Islands" [ref=f24e321]
+                - option "Ohio" [ref=f24e322]
+                - option "Oklahoma" [ref=f24e323]
+                - option "Oregon" [ref=f24e324]
+                - option "Pennsylvania" [ref=f24e325]
+                - option "Puerto Rico" [ref=f24e326]
+                - option "Rhode Island" [ref=f24e327]
+                - option "South Carolina" [ref=f24e328]
+                - option "South Dakota" [ref=f24e329]
+                - option "Tennessee" [ref=f24e330]
+                - option "Texas" [ref=f24e331]
+                - option "United States Minor Outlying Islands" [ref=f24e332]
+                - option "United States Virgin Islands" [ref=f24e333]
+                - option "Utah" [ref=f24e334]
+                - option "Vermont" [ref=f24e335]
+                - option "Virginia" [ref=f24e336]
+                - option "Washington" [ref=f24e337]
+                - option "West Virginia" [ref=f24e338]
+                - option "Wisconsin" [ref=f24e339]
+                - option "Wyoming" [ref=f24e340]
+        - generic [ref=f24e255]:
+          - generic [ref=f24e256]: Country *
+          - generic [ref=f24e257]:
+            - log [ref=f24e259]
+            - generic [ref=f24e261]:
+              - generic [ref=f24e262]: United States of America
+              - combobox [ref=f24e264]
+        - generic [ref=f24e269]:
+          - generic [ref=f24e270]: Phone *
+          - generic [ref=f24e272]:
+            - textbox "Phone *" [ref=f24e273]:
+              - /placeholder: 1 (702) 123-4567
+              - text: +1 (771) 622-6262
+            - 'button "United States: + 1" [ref=f24e275]'
+      - generic [ref=f24e279]:
+        - button "Cancel" [ref=f24e280] [cursor=pointer]
+        - button "Save" [disabled] [ref=f24e281]
+  - contentinfo [ref=f24e187]:
+    - paragraph [ref=f24e188]:
+      - link "Resideo.com|" [ref=f24e189] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f24e190] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f24e191] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f24e192] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f24e193] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f24e194]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

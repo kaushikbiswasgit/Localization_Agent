@@ -1,0 +1,699 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": [
+      "Business Intelligence - New Construction"
+    ],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-09T17:10:00.000+05:30",
+    "approvedAt": "2026-12-09T17:10:00.000+05:30",
+    "validation": {
+      "sourceLanguageVerified": true,
+      "screenCoverage": "complete",
+      "duplicateReview": "completed",
+      "screenshotRequired": true,
+      "screenshotEvidenceCollected": true
+    },
+    "limitations": [
+      "Application version or build identifier was not exposed in the inspected UI.",
+      "The Branches filter dropdown lists company-specific branch names (e.g. 'Branch 2', 'Branch 3', 'New branch', 'Test 22 oct stage') which were excluded as account-specific data; only the generic 'All Branches' option and the search placeholder were captured.",
+      "The Builder filter only offered the generic 'All' option in this test account; no additional builder names were available to inspect.",
+      "Displayed KPI counts ('0'), percentage placeholders ('- -%') and the displayed timeframe are dynamic values captured as rendered; no personal, financial or payment data was present.",
+      "The 'New Customers' help tooltip contains a source misspelling ('recieved' instead of 'received'); this is preserved verbatim as the true source text rather than corrected.",
+      "The user avatar/initials button in the global header was excluded as account-specific data."
+    ]
+  },
+  "screens": [
+    {
+      "screenId": "businessintelligence-newconstruction",
+      "screenName": "Business Intelligence - New Construction",
+      "screenUrl": "https://pro.stage.resideo.com/mybusiness/business-intelligence",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Home",
+          "elementType": "link",
+          "sourceText": "Home",
+          "accessibleName": "Home",
+          "placeholder": null,
+          "context": "Global header navigation.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Notifications control",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "header-notifications-inactive",
+          "placeholder": null,
+          "context": "Global header notification icon. The exposed accessible name appears to be a technical key rather than user-facing English.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dashboard",
+          "elementType": "link",
+          "sourceText": "Dashboard",
+          "accessibleName": "Dashboard",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Accounts",
+          "elementType": "link",
+          "sourceText": "Customer Accounts",
+          "accessibleName": "Customer Accounts",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Manage Company",
+          "elementType": "link",
+          "sourceText": "Manage Company",
+          "accessibleName": "Manage Company",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Marketing",
+          "elementType": "link",
+          "sourceText": "Marketing",
+          "accessibleName": "Marketing",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Tools",
+          "elementType": "link",
+          "sourceText": "Tools",
+          "accessibleName": "Tools",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services",
+          "elementType": "link",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Business Intelligence",
+          "elementType": "link",
+          "sourceText": "Business Intelligence",
+          "accessibleName": "Business Intelligence",
+          "placeholder": null,
+          "context": "Main navigation item; active/current page.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Training & Support",
+          "elementType": "link",
+          "sourceText": "Training & Support",
+          "accessibleName": "Training & Support",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Page heading",
+          "elementType": "heading",
+          "sourceText": "Business Intelligence",
+          "accessibleName": "Business Intelligence",
+          "placeholder": null,
+          "context": "Primary heading for the Business Intelligence screen.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branches filter chip",
+          "elementType": "button",
+          "sourceText": "All Branches",
+          "accessibleName": "All Branches",
+          "placeholder": null,
+          "context": "Selected-value chip for the branches multi-select filter, with a clear icon.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branches search placeholder",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": null,
+          "placeholder": "Search...",
+          "context": "Search box inside the branches multi-select dropdown panel.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "All Branches option",
+          "elementType": "button",
+          "sourceText": "All Branches",
+          "accessibleName": "All Branches",
+          "placeholder": null,
+          "context": "Select-all option inside the branches multi-select dropdown panel.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dropdown screen-reader instructions",
+          "elementType": "text",
+          "sourceText": "{N} results available.Use Up and Down to choose options, press Enter to select the currently focused option, press Escape to exit the menu, press Tab to select the option and exit the menu.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Live-region instructional text announced when any of the filter dropdowns (Branches, Builder, Time Period, Customer Status) is opened. '{N}' is a dynamic result count.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Pro-IQ Customers tab",
+          "elementType": "tab",
+          "sourceText": "Pro-IQ Customers",
+          "accessibleName": "Pro-IQ Customers",
+          "placeholder": null,
+          "context": "Business Intelligence sub-navigation tab.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "New Construction tab",
+          "elementType": "tab",
+          "sourceText": "New Construction",
+          "accessibleName": "New Construction",
+          "placeholder": null,
+          "context": "Business Intelligence sub-navigation tab; active/current tab.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Employee Installs tab",
+          "elementType": "tab",
+          "sourceText": "Employee Installs",
+          "accessibleName": "Employee Installs",
+          "placeholder": null,
+          "context": "Business Intelligence sub-navigation tab.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "New Construction Insights heading",
+          "elementType": "heading",
+          "sourceText": "New Construction Insights",
+          "accessibleName": "New Construction Insights",
+          "placeholder": null,
+          "context": "New Construction tab section heading.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Timeframe label",
+          "elementType": "text",
+          "sourceText": "Timeframe",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label for the displayed date range.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Timeframe value",
+          "elementType": "text",
+          "sourceText": "Dec 2 \u2013 Dec 9, 2026",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Displayed date range value; dynamic based on the current date and selected Time Period filter.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Install Summary heading",
+          "elementType": "heading",
+          "sourceText": "Install Summary",
+          "accessibleName": "Install Summary",
+          "placeholder": null,
+          "context": "New Construction tab section heading.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Builder filter label",
+          "elementType": "text",
+          "sourceText": "Builder",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label for the Builder filter dropdown.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Builder filter option - All",
+          "elementType": "input",
+          "sourceText": "All",
+          "accessibleName": "All",
+          "placeholder": null,
+          "context": "Builder filter dropdown; only option available in this test account.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Time Period filter label",
+          "elementType": "text",
+          "sourceText": "Time Period",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label for the Time Period filter dropdown.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Time Period option - Last 7 Days",
+          "elementType": "input",
+          "sourceText": "Last 7 Days",
+          "accessibleName": "Last 7 Days",
+          "placeholder": null,
+          "context": "Time Period filter dropdown option; selected by default.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Time Period option - Last 30 Days",
+          "elementType": "input",
+          "sourceText": "Last 30 Days",
+          "accessibleName": "Last 30 Days",
+          "placeholder": null,
+          "context": "Time Period filter dropdown option.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Time Period option - Last 90 Days",
+          "elementType": "input",
+          "sourceText": "Last 90 Days",
+          "accessibleName": "Last 90 Days",
+          "placeholder": null,
+          "context": "Time Period filter dropdown option.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Time Period option - Last 6 Months",
+          "elementType": "input",
+          "sourceText": "Last 6 Months",
+          "accessibleName": "Last 6 Months",
+          "placeholder": null,
+          "context": "Time Period filter dropdown option.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Time Period option - Year to Date",
+          "elementType": "input",
+          "sourceText": "Year to Date",
+          "accessibleName": "Year to Date",
+          "placeholder": null,
+          "context": "Time Period filter dropdown option.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Time Period option - Lifetime",
+          "elementType": "input",
+          "sourceText": "Lifetime",
+          "accessibleName": "Lifetime",
+          "placeholder": null,
+          "context": "Time Period filter dropdown option.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Conversion over Time heading",
+          "elementType": "heading",
+          "sourceText": "Customer Conversion over Time",
+          "accessibleName": "Customer Conversion over Time",
+          "placeholder": null,
+          "context": "Chart heading in the Install Summary section.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Chart legend - Devices Installed",
+          "elementType": "text",
+          "sourceText": "Devices Installed",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Legend label for the Customer Conversion over Time chart.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Chart legend - Pending Customers",
+          "elementType": "text",
+          "sourceText": "Pending Customers",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Legend label for the Customer Conversion over Time chart.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Chart legend - New Customers",
+          "elementType": "text",
+          "sourceText": "New Customers",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Legend label for the Customer Conversion over Time chart.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "KPI heading - Locations with Devices Installed",
+          "elementType": "heading",
+          "sourceText": "Locations with Devices Installed",
+          "accessibleName": "Locations with Devices Installed",
+          "placeholder": null,
+          "context": "KPI card heading in the Install Summary section.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "KPI trend placeholder - Locations with Devices Installed",
+          "elementType": "text",
+          "sourceText": "- - % in Last 7 Days",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "KPI card trend text; dynamic placeholder shown when no comparison data is available. The 'Last 7 Days' portion reflects the selected Time Period filter.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "KPI tooltip - Locations with Devices Installed",
+          "elementType": "tooltip",
+          "sourceText": "Total number of new construction devices successfully installed.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Help tooltip shown on hovering the info icon for the 'Locations with Devices Installed' KPI card.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "KPI heading - Customer Conversion Rate",
+          "elementType": "heading",
+          "sourceText": "Customer Conversion Rate",
+          "accessibleName": "Customer Conversion Rate",
+          "placeholder": null,
+          "context": "KPI card heading in the Install Summary section.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "KPI tooltip - Customer Conversion Rate",
+          "elementType": "tooltip",
+          "sourceText": "Percentage of installed devices where the customer has approved to share their contact info.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Help tooltip shown on hovering the info icon for the 'Customer Conversion Rate' KPI card.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "KPI heading - Pending Customers",
+          "elementType": "heading",
+          "sourceText": "Pending Customers",
+          "accessibleName": "Pending Customers",
+          "placeholder": null,
+          "context": "KPI card heading in the Install Summary section.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "KPI tooltip - Pending Customers",
+          "elementType": "tooltip",
+          "sourceText": "Total number of installed devices awaiting the customer's approval to share their contact info.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Help tooltip shown on hovering the info icon for the 'Pending Customers' KPI card.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "KPI heading - New Customers",
+          "elementType": "heading",
+          "sourceText": "New Customers",
+          "accessibleName": "New Customers",
+          "placeholder": null,
+          "context": "KPI card heading in the Install Summary section.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "KPI tooltip - New Customers",
+          "elementType": "tooltip",
+          "sourceText": "Total number of installed devices that have recieved the customer's approval to share their contact info.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Help tooltip shown on hovering the info icon for the 'New Customers' KPI card. Note: source text contains the misspelling 'recieved', preserved verbatim rather than corrected.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Install List heading",
+          "elementType": "heading",
+          "sourceText": "Customer Install List",
+          "accessibleName": "Customer Install List",
+          "placeholder": null,
+          "context": "Section heading for the customer install table.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Status filter label",
+          "elementType": "text",
+          "sourceText": "Customer Status",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label for the Customer Status filter dropdown.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Status option - New",
+          "elementType": "input",
+          "sourceText": "New",
+          "accessibleName": "New",
+          "placeholder": null,
+          "context": "Customer Status filter dropdown option.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Status option - Pending",
+          "elementType": "input",
+          "sourceText": "Pending",
+          "accessibleName": "Pending",
+          "placeholder": null,
+          "context": "Customer Status filter dropdown option; selected by default.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Status option - Declined",
+          "elementType": "input",
+          "sourceText": "Declined",
+          "accessibleName": "Declined",
+          "placeholder": null,
+          "context": "Customer Status filter dropdown option.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Export",
+          "elementType": "button",
+          "sourceText": "Export",
+          "accessibleName": "Export",
+          "placeholder": null,
+          "context": "Action button for the customer install table; disabled when there is no data to export.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Select all rows checkbox",
+          "elementType": "checkbox",
+          "sourceText": null,
+          "accessibleName": "Select all rows",
+          "placeholder": null,
+          "context": "Row-selection header checkbox for the customer install table.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Status column",
+          "elementType": "columnheader",
+          "sourceText": "Status",
+          "accessibleName": "Status",
+          "placeholder": null,
+          "context": "Customer install table header.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Install Date column",
+          "elementType": "columnheader",
+          "sourceText": "Install Date",
+          "accessibleName": "Install Date",
+          "placeholder": null,
+          "context": "Customer install table header; sortable.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Location column",
+          "elementType": "columnheader",
+          "sourceText": "Location",
+          "accessibleName": "Location",
+          "placeholder": null,
+          "context": "Customer install table header; sortable.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "MAC ID column",
+          "elementType": "columnheader",
+          "sourceText": "MAC ID",
+          "accessibleName": "MAC ID",
+          "placeholder": null,
+          "context": "Customer install table header.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Installed By column",
+          "elementType": "columnheader",
+          "sourceText": "Installed By",
+          "accessibleName": "Installed By",
+          "placeholder": null,
+          "context": "Customer install table header; sortable.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Builder column",
+          "elementType": "columnheader",
+          "sourceText": "Builder",
+          "accessibleName": "Builder",
+          "placeholder": null,
+          "context": "Customer install table header; sortable.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "No Results heading",
+          "elementType": "heading",
+          "sourceText": "No Results",
+          "accessibleName": "No Results",
+          "placeholder": null,
+          "context": "Empty state heading for the customer install table when no rows match the filters.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "No Results message",
+          "elementType": "text",
+          "sourceText": "There is no data matching your filters. Try another search.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty state description for the customer install table.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Reset Filters",
+          "elementType": "button",
+          "sourceText": "Reset Filters",
+          "accessibleName": "Reset Filters",
+          "placeholder": null,
+          "context": "Empty state action for the customer install table.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resideo.com",
+          "elementType": "link",
+          "sourceText": "Resideo.com|",
+          "accessibleName": "Resideo.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "HoneywellHome.com",
+          "elementType": "link",
+          "sourceText": "HoneywellHome.com|",
+          "accessibleName": "HoneywellHome.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Privacy Policy",
+          "elementType": "link",
+          "sourceText": "Privacy Policy|",
+          "accessibleName": "Privacy Policy|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Terms & Conditions",
+          "elementType": "link",
+          "sourceText": "Terms & Conditions|",
+          "accessibleName": "Terms & Conditions|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Order FAQ",
+          "elementType": "link",
+          "sourceText": "Order FAQ",
+          "accessibleName": "Order FAQ",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Copyright notice",
+          "elementType": "text",
+          "sourceText": "\u00a9 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Global footer copyright text.",
+          "screenshotReference": "artifacts/baseline/businessintelligence-newconstruction.png"
+        }
+      ]
+    }
+  ]
+}

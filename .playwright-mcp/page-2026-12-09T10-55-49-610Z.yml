@@ -1,0 +1,6 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e5]:
+    - navigation "Resideo Pro" [ref=f4e7]:
+      - link "Accueil" [ref=f4e9] [cursor=pointer]:
+        - /url: /
+  - status "Loading page content" [ref=f4e15]

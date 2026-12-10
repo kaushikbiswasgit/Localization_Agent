@@ -1,0 +1,212 @@
+- generic [ref=f10e3]:
+  - banner [ref=f10e5]:
+    - generic [ref=f10e7]:
+      - link "Home" [ref=f10e8] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f10e14]:
+        - button "header-notifications-inactive" [ref=f10e16] [cursor=pointer]
+        - button "KB" [ref=f10e20] [cursor=pointer]
+  - generic [ref=f10e821]:
+    - navigation "Main navigation" [ref=f10e824]:
+      - list [ref=f10e825]:
+        - listitem [ref=f10e826]:
+          - link "Dashboard" [ref=f10e827] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f10e828]:
+          - link "Customer Accounts" [ref=f10e829] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+          - list [ref=f10e831]:
+            - listitem [ref=f10e832]:
+              - link "Account Lookup" [ref=f10e833] [cursor=pointer]:
+                - /url: /mybusiness/customers/account-lookup
+            - listitem [ref=f10e834]:
+              - link "Customer Alerts" [ref=f10e835] [cursor=pointer]:
+                - /url: /mybusiness/alerts/dashboard
+            - listitem [ref=f10e836]:
+              - link "Device Lookup" [ref=f10e837] [cursor=pointer]:
+                - /url: /mybusiness/customers/device-lookup
+        - listitem [ref=f10e838]:
+          - link "Manage Company" [ref=f10e839] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f10e841]:
+          - link "Marketing" [ref=f10e842] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f10e844]:
+          - link "Tools" [ref=f10e845] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f10e847]:
+          - link "Services" [ref=f10e848] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f10e849]:
+          - link "Business Intelligence" [ref=f10e850] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f10e851]:
+          - link "Training & Support" [ref=f10e852] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f10e1036]:
+      - generic [ref=f10e1039]:
+        - heading "Add Device" [level=1] [ref=f10e1040]
+        - generic [ref=f10e1041]:
+          - generic [ref=f10e1042]:
+            - button "Step 1 of 4, Enter MAC ID" [ref=f10e1069] [cursor=pointer]
+            - generic [ref=f10e1045]: Enter MAC ID
+          - generic [ref=f10e1072]:
+            - button "Step 2 of 4, Select Device Type" [ref=f10e1073] [cursor=pointer]:
+              - generic [ref=f10e1074]: "2"
+            - generic [ref=f10e1075]: Select Device Type
+          - generic [ref=f10e1076]:
+            - button "Step 3 of 4, Invite Customer" [disabled] [ref=f10e1077]:
+              - generic [ref=f10e1078]: "3"
+            - generic [ref=f10e1079]: Invite Customer
+          - generic [ref=f10e1080]:
+            - button "Step 4 of 4, Review" [disabled] [ref=f10e1081]:
+              - generic [ref=f10e1082]: "4"
+            - generic [ref=f10e1083]: Review
+      - generic [ref=f10e1084]:
+        - generic [ref=f10e1085]:
+          - heading "Select Device Type" [level=3] [ref=f10e1086]
+          - generic [ref=f10e1087]: Select a device type from the list to continue.
+        - generic [ref=f10e1088]:
+          - generic [ref=f10e1090]:
+            - textbox "Search" [ref=f10e1091]
+            - button "Search" [ref=f10e1092] [cursor=pointer]
+          - generic [ref=f10e1096]:
+            - button "All" [ref=f10e1097] [cursor=pointer]
+            - button "Comfort & Air" [ref=f10e1098] [cursor=pointer]
+            - button "Security" [ref=f10e1099] [cursor=pointer]
+            - button "Video" [ref=f10e1100] [cursor=pointer]
+            - button "Water" [ref=f10e1101] [cursor=pointer]
+          - list [ref=f10e1102]:
+            - listitem [ref=f10e1103]:
+              - button "Honeywell Home Control4 Smart Thermostat" [ref=f10e1104] [cursor=pointer]:
+                - generic [ref=f10e1105]:
+                  - generic [ref=f10e1106]: Honeywell Home
+                  - generic [ref=f10e1107]: Control4 Smart Thermostat
+            - listitem [ref=f10e1110]:
+              - button "First Alert CX4 Bullet Camera" [disabled] [ref=f10e1111]:
+                - generic [ref=f10e1112]:
+                  - generic [ref=f10e1113]: First Alert
+                  - generic [ref=f10e1114]: CX4 Bullet Camera
+            - listitem [ref=f10e1117]:
+              - button "First Alert CX4 Dome Camera" [disabled] [ref=f10e1118]:
+                - generic [ref=f10e1119]:
+                  - generic [ref=f10e1120]: First Alert
+                  - generic [ref=f10e1121]: CX4 Dome Camera
+            - listitem [ref=f10e1124]:
+              - button "First Alert CX4 Turret Camera" [disabled] [ref=f10e1125]:
+                - generic [ref=f10e1126]:
+                  - generic [ref=f10e1127]: First Alert
+                  - generic [ref=f10e1128]: CX4 Turret Camera
+            - listitem [ref=f10e1131]:
+              - button "First Alert CX6 Turret Camera" [disabled] [ref=f10e1132]:
+                - generic [ref=f10e1133]:
+                  - generic [ref=f10e1134]: First Alert
+                  - generic [ref=f10e1135]: CX6 Turret Camera
+            - listitem [ref=f10e1138]:
+              - button "Honeywell Home ElitePRO S1000/X7S Smart Thermostat" [ref=f10e1139] [cursor=pointer]:
+                - generic [ref=f10e1140]:
+                  - generic [ref=f10e1141]: Honeywell Home
+                  - generic [ref=f10e1142]: ElitePRO S1000/X7S Smart Thermostat
+            - listitem [ref=f10e1145]:
+              - button "Honeywell Home ElitePRO S1100/X8Q Smart Thermostat" [ref=f10e1146] [cursor=pointer]:
+                - generic [ref=f10e1147]:
+                  - generic [ref=f10e1148]: Honeywell Home
+                  - generic [ref=f10e1149]: ElitePRO S1100/X8Q Smart Thermostat
+            - listitem [ref=f10e1152]:
+              - button "Honeywell Home ElitePRO S1200/X8S Smart Thermostat" [active] [pressed] [ref=f10e1153] [cursor=pointer]:
+                - generic [ref=f10e1154]:
+                  - generic [ref=f10e1155]: Honeywell Home
+                  - generic [ref=f10e1156]: ElitePRO S1200/X8S Smart Thermostat
+            - listitem [ref=f10e1159]:
+              - button "Honeywell Home ElitePRO S900/X7B Smart Thermostat" [ref=f10e1160] [cursor=pointer]:
+                - generic [ref=f10e1161]:
+                  - generic [ref=f10e1162]: Honeywell Home
+                  - generic [ref=f10e1163]: ElitePRO S900/X7B Smart Thermostat
+            - listitem [ref=f10e1166]:
+              - button "Honeywell Home FocusPRO S200/X2S Thermostat" [ref=f10e1167] [cursor=pointer]:
+                - generic [ref=f10e1168]:
+                  - generic [ref=f10e1169]: Honeywell Home
+                  - generic [ref=f10e1170]: FocusPRO S200/X2S Thermostat
+            - listitem [ref=f10e1173]:
+              - button "First Alert L1 Leak & Freeze Detector" [ref=f10e1174] [cursor=pointer]:
+                - generic [ref=f10e1175]:
+                  - generic [ref=f10e1176]: First Alert
+                  - generic [ref=f10e1177]: L1 Leak & Freeze Detector
+            - listitem [ref=f10e1180]:
+              - button "First Alert L2 WiFi Water Sensor & Switch" [ref=f10e1181] [cursor=pointer]:
+                - generic [ref=f10e1182]:
+                  - generic [ref=f10e1183]: First Alert
+                  - generic [ref=f10e1184]: L2 WiFi Water Sensor & Switch
+            - listitem [ref=f10e1187]:
+              - button "First Alert L5 WiFi Water Leak Shutoff Valve" [ref=f10e1188] [cursor=pointer]:
+                - generic [ref=f10e1189]:
+                  - generic [ref=f10e1190]: First Alert
+                  - generic [ref=f10e1191]: L5 WiFi Water Leak Shutoff Valve
+            - listitem [ref=f10e1194]:
+              - button "First Alert L7 Smart Water Flow Monitor & Shut Off Valve" [ref=f10e1195] [cursor=pointer]:
+                - generic [ref=f10e1196]:
+                  - generic [ref=f10e1197]: First Alert
+                  - generic [ref=f10e1198]: L7 Smart Water Flow Monitor & Shut Off Valve
+            - listitem [ref=f10e1201]:
+              - button "First Alert ProSeries 7\" AIO Panel" [ref=f10e1202] [cursor=pointer]:
+                - generic [ref=f10e1203]:
+                  - generic [ref=f10e1204]: First Alert
+                  - generic [ref=f10e1205]: ProSeries 7" AIO Panel
+            - listitem [ref=f10e1208]:
+              - button "Honeywell Home T10/T10+ Smart Thermostat" [ref=f10e1209] [cursor=pointer]:
+                - generic [ref=f10e1210]:
+                  - generic [ref=f10e1211]: Honeywell Home
+                  - generic [ref=f10e1212]: T10/T10+ Smart Thermostat
+            - listitem [ref=f10e1215]:
+              - button "Honeywell Home T5+ Smart Thermostat" [ref=f10e1216] [cursor=pointer]:
+                - generic [ref=f10e1217]:
+                  - generic [ref=f10e1218]: Honeywell Home
+                  - generic [ref=f10e1219]: T5+ Smart Thermostat
+            - listitem [ref=f10e1222]:
+              - button "Honeywell Home T6 Pro Smart Thermostat" [ref=f10e1223] [cursor=pointer]:
+                - generic [ref=f10e1224]:
+                  - generic [ref=f10e1225]: Honeywell Home
+                  - generic [ref=f10e1226]: T6 Pro Smart Thermostat
+            - listitem [ref=f10e1229]:
+              - button "Honeywell Home T9 Smart Thermostat" [ref=f10e1230] [cursor=pointer]:
+                - generic [ref=f10e1231]:
+                  - generic [ref=f10e1232]: Honeywell Home
+                  - generic [ref=f10e1233]: T9 Smart Thermostat
+            - listitem [ref=f10e1236]:
+              - button "First Alert Vista HX" [ref=f10e1237] [cursor=pointer]:
+                - generic [ref=f10e1238]:
+                  - generic [ref=f10e1239]: First Alert
+                  - generic [ref=f10e1240]: Vista HX
+            - listitem [ref=f10e1243]:
+              - button "First Alert VX1 HD Doorbell" [ref=f10e1244] [cursor=pointer]:
+                - generic [ref=f10e1245]:
+                  - generic [ref=f10e1246]: First Alert
+                  - generic [ref=f10e1247]: VX1 HD Doorbell
+            - listitem [ref=f10e1250]:
+              - button "First Alert VX3 HD Outdoor Camera" [ref=f10e1251] [cursor=pointer]:
+                - generic [ref=f10e1252]:
+                  - generic [ref=f10e1253]: First Alert
+                  - generic [ref=f10e1254]: VX3 HD Outdoor Camera
+            - listitem [ref=f10e1257]:
+              - button "First Alert VX5 HD Indoor Camera" [ref=f10e1258] [cursor=pointer]:
+                - generic [ref=f10e1259]:
+                  - generic [ref=f10e1260]: First Alert
+                  - generic [ref=f10e1261]: VX5 HD Indoor Camera
+        - generic [ref=f10e1266]:
+          - button "Cancel" [ref=f10e1267] [cursor=pointer]
+          - generic [ref=f10e1268]:
+            - button "Previous" [ref=f10e1269] [cursor=pointer]
+            - button "Next" [ref=f10e1270] [cursor=pointer]
+  - contentinfo [ref=f10e100]:
+    - paragraph [ref=f10e101]:
+      - link "Resideo.com|" [ref=f10e102] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f10e103] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f10e104] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f10e105] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f10e106] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f10e107]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

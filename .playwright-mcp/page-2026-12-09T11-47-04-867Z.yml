@@ -1,0 +1,155 @@
+- generic [ref=f18e3]:
+  - banner [ref=f18e5]:
+    - generic [ref=f18e7]:
+      - link "Home" [ref=f18e8] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f18e14]:
+        - button "header-notifications-inactive" [ref=f18e16] [cursor=pointer]
+        - button "KB" [ref=f18e20] [cursor=pointer]
+  - generic [ref=f18e97]:
+    - navigation "Main navigation" [ref=f18e100]:
+      - list [ref=f18e101]:
+        - listitem [ref=f18e102]:
+          - link "Dashboard" [ref=f18e103] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f18e104]:
+          - link "Customer Accounts" [ref=f18e105] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f18e107]:
+          - link "Manage Company" [ref=f18e108] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f18e110]:
+          - link "Marketing" [ref=f18e111] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f18e113]:
+          - link "Tools" [ref=f18e114] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f18e116]:
+          - link "Services" [ref=f18e117] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f18e118]:
+          - link "Business Intelligence" [ref=f18e119] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f18e120]:
+          - link "Training & Support" [ref=f18e121] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f18e123]:
+      - navigation [ref=f18e124]:
+        - generic [ref=f18e125]:
+          - link "Dashboard" [ref=f18e126] [cursor=pointer]:
+            - /url: /
+          - link "Services" [ref=f18e127] [cursor=pointer]:
+            - /url: /billing/subscription/details
+          - text: Change Service
+      - heading "Change Service" [level=2] [ref=f18e128]
+      - generic [ref=f18e129]: Choose the Service that works best for your business
+      - generic [ref=f18e130]:
+        - generic [ref=f18e131]:
+          - generic [ref=f18e133]:
+            - heading "Pro-IQ™ Engage" [level=2] [ref=f18e134]
+            - generic [ref=f18e135]:
+              - generic [ref=f18e136]: USD $0.08
+              - generic [ref=f18e137]: per household / month
+            - button "SELECT SERVICE" [ref=f18e138] [cursor=pointer]
+          - generic [ref=f18e139]:
+            - heading "Pro IQ™ Analyze" [level=2] [ref=f18e140]
+            - generic [ref=f18e141]:
+              - generic [ref=f18e142]: USD $0.24
+              - generic [ref=f18e143]: per household / month
+            - generic [ref=f18e144]: CURRENT SERVICE
+          - generic [ref=f18e145]:
+            - heading "Pro-IQ™ Predict" [level=2] [ref=f18e146]
+            - generic [ref=f18e147]:
+              - generic [ref=f18e148]: USD $5.00
+              - generic [ref=f18e149]: per household / month
+            - button "SELECT SERVICE" [ref=f18e150] [cursor=pointer]
+        - table [ref=f18e152]:
+          - rowgroup [ref=f18e153]:
+            - row [ref=f18e154]:
+              - columnheader [ref=f18e155]
+              - columnheader "Pro-IQ Engage" [ref=f18e156]
+              - columnheader "Pro-IQ Analyze" [ref=f18e157]
+              - columnheader "Pro-IQ Predict" [ref=f18e158]
+          - rowgroup [ref=f18e159]:
+            - row [ref=f18e160]:
+              - cell "Company Management Create My Company Add/Remove employees" [ref=f18e161]:
+                - generic [ref=f18e162]: Company Management
+                - list [ref=f18e163]:
+                  - listitem [ref=f18e164]: Create My Company
+                  - listitem [ref=f18e165]: Add/Remove employees
+              - cell [ref=f18e166]
+              - cell [ref=f18e170]
+              - cell [ref=f18e174]
+            - row [ref=f18e178]:
+              - cell "Resideo Technician App Device configuration Save install templates Parts & training resources" [ref=f18e179]:
+                - generic [ref=f18e180]: Resideo Technician App
+                - list [ref=f18e181]:
+                  - listitem [ref=f18e182]: Device configuration
+                  - listitem [ref=f18e183]: Save install templates
+                  - listitem [ref=f18e184]: Parts & training resources
+              - cell [ref=f18e185]
+              - cell [ref=f18e189]
+              - cell [ref=f18e193]
+            - row [ref=f18e197]:
+              - cell "Customer Management Record of customer / location / device RNC claiming option" [ref=f18e198]:
+                - generic [ref=f18e199]: Customer Management
+                - list [ref=f18e200]:
+                  - listitem [ref=f18e201]: Record of customer / location / device
+                  - listitem [ref=f18e202]: RNC claiming option
+              - cell [ref=f18e203]
+              - cell [ref=f18e207]
+              - cell [ref=f18e211]
+            - row [ref=f18e215]:
+              - cell "Homeowner App Branding Pro brand impressions in Resideo Connect app Custom messaging Click to book options Ability to send custom alerts" [ref=f18e216]:
+                - generic [ref=f18e217]: Homeowner App Branding
+                - list [ref=f18e218]:
+                  - listitem [ref=f18e219]: Pro brand impressions in Resideo Connect app
+                  - listitem [ref=f18e220]: Custom messaging
+                  - listitem [ref=f18e221]: Click to book options
+                  - listitem [ref=f18e222]: Ability to send custom alerts
+              - cell [ref=f18e223]
+              - cell [ref=f18e227]
+              - cell [ref=f18e231]
+            - row [ref=f18e235]:
+              - cell "Remote Configuration and Control Remotely edit ISUs Remotely edit thermostats Remotely edit installer setup configurations" [ref=f18e236]:
+                - generic [ref=f18e237]: Remote Configuration and Control
+                - list [ref=f18e238]:
+                  - listitem [ref=f18e239]: Remotely edit ISUs
+                  - listitem [ref=f18e240]: Remotely edit thermostats
+                  - listitem [ref=f18e241]: Remotely edit installer setup configurations
+              - cell [ref=f18e242]
+              - cell [ref=f18e243]
+              - cell [ref=f18e247]
+            - row [ref=f18e251]:
+              - cell "Customer Alerts Device & data alerts Trends & history Device current status" [ref=f18e252]:
+                - generic [ref=f18e253]: Customer Alerts
+                - list [ref=f18e254]:
+                  - listitem [ref=f18e255]: Device & data alerts
+                  - listitem [ref=f18e256]: Trends & history
+                  - listitem [ref=f18e257]: Device current status
+              - cell [ref=f18e258]
+              - cell [ref=f18e259]
+              - cell [ref=f18e263]
+            - row [ref=f18e267]:
+              - cell "Predictive Component-Level Alerts Prevent equipment failures Optimize operational efficiency Diagnose component issues remotely" [ref=f18e268]:
+                - generic [ref=f18e269]: Predictive Component-Level Alerts
+                - list [ref=f18e270]:
+                  - listitem [ref=f18e271]: Prevent equipment failures
+                  - listitem [ref=f18e272]: Optimize operational efficiency
+                  - listitem [ref=f18e273]: Diagnose component issues remotely
+              - cell [ref=f18e274]
+              - cell [ref=f18e275]
+              - cell [ref=f18e276]
+  - contentinfo [ref=f18e57]:
+    - paragraph [ref=f18e58]:
+      - link "Resideo.com|" [ref=f18e59] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f18e60] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f18e61] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f18e62] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f18e63] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f18e64]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

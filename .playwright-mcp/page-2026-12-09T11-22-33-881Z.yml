@@ -1,0 +1,86 @@
+- generic [ref=f4e19]:
+  - banner [ref=f4e21]:
+    - generic [ref=f4e23]:
+      - link "Home" [ref=f4e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e30]:
+        - button "header-notifications-inactive" [ref=f4e32] [cursor=pointer]
+        - button "KB" [ref=f4e36] [cursor=pointer]
+  - generic [ref=f4e413]:
+    - navigation [ref=f4e415]:
+      - generic [ref=f4e416]:
+        - link "Dashboard" [ref=f4e695] [cursor=pointer]:
+          - /url: /
+        - link "Services" [ref=f4e696] [cursor=pointer]:
+          - /url: /billing/subscription/details
+        - text: Pro-IQ™ Predict
+    - generic [ref=f4e420]:
+      - generic [ref=f4e421]:
+        - generic [ref=f4e422]:
+          - img "Thumb 1" [ref=f4e424] [cursor=pointer]
+          - img "Thumb 2" [ref=f4e426] [cursor=pointer]
+          - img "Thumb 3" [ref=f4e428] [cursor=pointer]
+        - generic [ref=f4e429]:
+          - img "Pro-IQ™ Predict" [ref=f4e431]
+          - generic [ref=f4e432]: Roll over image to zoom. Right click on thumbnail to save image.
+      - generic [ref=f4e433]:
+        - img "Resideo" [ref=f4e434]
+        - heading "Pro-IQ™ Predict" [level=2] [ref=f4e435]
+        - generic [ref=f4e436]: "SKU: PROIQAL2"
+        - generic [ref=f4e437]:
+          - generic [ref=f4e438]: "Select a Plan :"
+          - combobox [ref=f4e439] [cursor=pointer]:
+            - option "Pro-IQ™ Predict" [selected]
+        - generic [ref=f4e440]: Pro-IQ™ Predict is our most advanced plan and part of the Resideo Pro-IQ™ connected suite of services. It delivers predictive diagnostics and real-tim... Read more
+      - generic [ref=f4e441]:
+        - generic [ref=f4e442]:
+          - generic [ref=f4e443]: USD $5.00
+          - generic [ref=f4e444]: per household / month
+        - button "Change Service" [ref=f4e445] [cursor=pointer]
+    - generic [ref=f4e446]:
+      - generic [ref=f4e448]:
+        - button "Compare Plan" [ref=f4e449] [cursor=pointer]
+        - button "Overview" [ref=f4e450] [cursor=pointer]
+        - button "Get Started" [active] [ref=f4e451] [cursor=pointer]
+        - button "Resources" [ref=f4e452] [cursor=pointer]
+        - button "Specifications" [ref=f4e453] [cursor=pointer]
+      - generic [ref=f4e697]:
+        - heading "How to Get Started" [level=2] [ref=f4e698]
+        - list [ref=f4e699]:
+          - listitem [ref=f4e700]: If your company does not have a Resideo One Portal account, create one here and complete your company profile
+          - listitem [ref=f4e701]: Add new team members and invite them to your company account via your Resideo One Portal Account
+          - listitem [ref=f4e702]: Enroll in Pro-IQ™ Predict, Subscribe to Homeowner App Branding
+          - listitem [ref=f4e703]: Upload your Logo and Contact Information and Submit for Approval
+          - listitem [ref=f4e704]:
+            - strong [ref=f4e705]: "For your Technicians:"
+          - list [ref=f4e706]:
+            - listitem [ref=f4e707]: Accept the invite to the company account and create their own login credentials
+            - listitem [ref=f4e708]: Download the Resideo Technician app and Login
+            - listitem [ref=f4e709]: Use the Resideo Technician app to install and claim smart water leak detectors, smart thermostats or video doorbell.
+            - listitem [ref=f4e710]: Use the Resideo Technician app to add customers, create locations, and assign the smart thermostats, water leak detectors, or video cameras.
+            - listitem [ref=f4e711]: Use the Resideo Technician app to install Pro-IQ Predict monitoring devices.
+            - listitem [ref=f4e712]: Use the Resideo One portal to review alerts and data.
+          - listitem [ref=f4e713]:
+            - strong [ref=f4e714]: "For your Customers:"
+          - list [ref=f4e715]:
+            - listitem [ref=f4e716]: They will receive an invite to download the Resideo Connect app and create their homeowner account
+            - listitem [ref=f4e717]: Upon login, they will complete their device registration and get their device connected to WiFi
+        - paragraph [ref=f4e718]:
+          - link [ref=f4e719] [cursor=pointer]:
+            - /url: https://apps.apple.com/us/app/resideo-technician/id1470259201
+          - link "Google Play Store" [ref=f4e720] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.resideo.rezi_pro
+            - img "Google Play Store"
+  - contentinfo [ref=f4e176]:
+    - paragraph [ref=f4e177]:
+      - link "Resideo.com|" [ref=f4e178] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e179] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f4e180] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f4e181] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f4e182] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e183]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

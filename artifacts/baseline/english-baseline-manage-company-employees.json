@@ -1,0 +1,791 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": ["Manage Company - Employees"],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-10T18:40:09+05:30",
+    "approvedAt": "2026-12-10T18:40:09+05:30"
+  },
+  "screens": [
+    {
+      "screenId": "manage-company-employees",
+      "screenName": "Manage Company - Employees",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Manage Company sidebar navigation link",
+          "elementType": "navigation",
+          "sourceText": "Manage Company",
+          "accessibleName": "Manage Company",
+          "placeholder": null,
+          "context": "Sidebar Navigation, top-level entry; expands submenu with Company Info, Employees, Integrations, Partners",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees sidebar submenu link",
+          "elementType": "navigation",
+          "sourceText": "Employees",
+          "accessibleName": "Employees",
+          "placeholder": null,
+          "context": "Sidebar Navigation, submenu item under Manage Company; navigates to /mybusiness/company/employees",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees page heading",
+          "elementType": "heading",
+          "sourceText": "Employees",
+          "accessibleName": "Employees",
+          "placeholder": null,
+          "context": "Employees screen, main page heading (level 1) above the status tabs",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees page description",
+          "elementType": "label",
+          "sourceText": "Manage employee access across all statuses—active, invited, archived, and pending requests.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Employees screen, descriptive paragraph directly under the 'Employees' page heading",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active tab",
+          "elementType": "tab",
+          "sourceText": "Active",
+          "accessibleName": "Active",
+          "placeholder": null,
+          "context": "Employees screen, status tab list (Active, Invited, Archived, Requested Access); navigates to /mybusiness/company/employees",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invited tab",
+          "elementType": "tab",
+          "sourceText": "Invited",
+          "accessibleName": "Invited",
+          "placeholder": null,
+          "context": "Employees screen, status tab list; navigates to /mybusiness/company/employees/invited",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invited-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Archived tab",
+          "elementType": "tab",
+          "sourceText": "Archived",
+          "accessibleName": "Archived",
+          "placeholder": null,
+          "context": "Employees screen, status tab list; navigates to /mybusiness/company/employees/archived",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-archived-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Requested Access tab",
+          "elementType": "tab",
+          "sourceText": "Requested Access",
+          "accessibleName": "Requested Access",
+          "placeholder": null,
+          "context": "Employees screen, status tab list; navigates to /mybusiness/company/employees/requested",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-requested-access-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active Employees section heading",
+          "elementType": "heading",
+          "sourceText": "Active Employees",
+          "accessibleName": "Active Employees",
+          "placeholder": null,
+          "context": "Employees screen, Active tab, section heading (level 2) above the employees table",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invite Employee button",
+          "elementType": "button",
+          "sourceText": "Invite Employee",
+          "accessibleName": "Invite Employee",
+          "placeholder": null,
+          "context": "Employees screen, present on Active/Invited/Archived/Requested Access tabs; opens the Invite Employees form at /mybusiness/company/employees/new",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search input",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Search",
+          "placeholder": null,
+          "context": "Employees screen, Active/Invited/Archived tabs; text search box above the employees table. Exact placeholder text could not be confirmed from the accessibility snapshot (accessible name only); not present on Requested Access tab.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search submit button",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "Search",
+          "placeholder": null,
+          "context": "Employees screen, Active/Invited/Archived tabs; icon-only button adjacent to the Search input, submits the search",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Filters button",
+          "elementType": "button",
+          "sourceText": "Filters",
+          "accessibleName": "Filters",
+          "placeholder": null,
+          "context": "Employees screen, Active/Invited/Archived tabs; opens the Filters dialog. Not present on Requested Access tab.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active table - Name column header",
+          "elementType": "label",
+          "sourceText": "Name",
+          "accessibleName": "Name",
+          "placeholder": null,
+          "context": "Employees screen, Active tab, employees table column header (sortable)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active table - Email column header",
+          "elementType": "label",
+          "sourceText": "Email",
+          "accessibleName": "Email",
+          "placeholder": null,
+          "context": "Employees screen, Active tab, employees table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active table - Role column header",
+          "elementType": "label",
+          "sourceText": "Role",
+          "accessibleName": "Role",
+          "placeholder": null,
+          "context": "Employees screen, Active tab, employees table column header (sortable)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active table - Branch column header",
+          "elementType": "label",
+          "sourceText": "Branch",
+          "accessibleName": "Branch",
+          "placeholder": null,
+          "context": "Employees screen, Active tab, employees table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active table - Actions column header",
+          "elementType": "label",
+          "sourceText": "Actions",
+          "accessibleName": "Actions",
+          "placeholder": null,
+          "context": "Employees screen, Active/Archived tabs, employees table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Row Options button",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "Options",
+          "placeholder": null,
+          "context": "Employees screen, Active/Archived tabs, per-row Actions cell; opens a row-level actions menu. Menu contents were not expanded to avoid risk of modifying the real active Owner account record.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invited Employees section heading",
+          "elementType": "heading",
+          "sourceText": "Invited Employees",
+          "accessibleName": "Invited Employees",
+          "placeholder": null,
+          "context": "Employees screen, Invited tab, section heading (level 2) above the invited employees table",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invited-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invited table - Email column header",
+          "elementType": "label",
+          "sourceText": "Email",
+          "accessibleName": "Email",
+          "placeholder": null,
+          "context": "Employees screen, Invited tab, invited employees table column header (sortable)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invited-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invited table - Phone column header",
+          "elementType": "label",
+          "sourceText": "Phone",
+          "accessibleName": "Phone",
+          "placeholder": null,
+          "context": "Employees screen, Invited tab, invited employees table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invited-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invited table - Invite Type column header",
+          "elementType": "label",
+          "sourceText": "Invite Type",
+          "accessibleName": "Invite Type",
+          "placeholder": null,
+          "context": "Employees screen, Invited tab, invited employees table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invited-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invited table - Role column header",
+          "elementType": "label",
+          "sourceText": "Role",
+          "accessibleName": "Role",
+          "placeholder": null,
+          "context": "Employees screen, Invited tab, invited employees table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invited-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invited table - Branch column header",
+          "elementType": "label",
+          "sourceText": "Branch",
+          "accessibleName": "Branch",
+          "placeholder": null,
+          "context": "Employees screen, Invited tab, invited employees table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invited-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invited table - Sent column header",
+          "elementType": "label",
+          "sourceText": "Sent",
+          "accessibleName": "Sent",
+          "placeholder": null,
+          "context": "Employees screen, Invited tab, invited employees table column header (sortable)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invited-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invited table - Expires column header",
+          "elementType": "label",
+          "sourceText": "Expires",
+          "accessibleName": "Expires",
+          "placeholder": null,
+          "context": "Employees screen, Invited tab, invited employees table column header (sortable)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invited-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invited table - Actions column header",
+          "elementType": "label",
+          "sourceText": "Actions",
+          "accessibleName": "Actions",
+          "placeholder": null,
+          "context": "Employees screen, Invited tab, invited employees table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invited-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resend invitation button",
+          "elementType": "button",
+          "sourceText": "Resend",
+          "accessibleName": "Resend",
+          "placeholder": null,
+          "context": "Employees screen, Invited tab, per-row Actions cell; resends the email/SMS invitation",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invited-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancel invitation action",
+          "elementType": "label",
+          "sourceText": "Cancel",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Employees screen, Invited tab, per-row Actions cell, next to the Resend button; cancels a pending invitation. Rendered as plain text next to the Resend button in the accessibility tree rather than an explicit button role, so interactive behavior could not be independently confirmed.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invited-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Archived Employees section heading",
+          "elementType": "heading",
+          "sourceText": "Archived Employees",
+          "accessibleName": "Archived Employees",
+          "placeholder": null,
+          "context": "Employees screen, Archived tab, section heading (level 2) above the archived employees table",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-archived-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Archived table - Name column header",
+          "elementType": "label",
+          "sourceText": "Name",
+          "accessibleName": "Name",
+          "placeholder": null,
+          "context": "Employees screen, Archived tab, archived employees table column header (sortable)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-archived-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Archived table - Email column header",
+          "elementType": "label",
+          "sourceText": "Email",
+          "accessibleName": "Email",
+          "placeholder": null,
+          "context": "Employees screen, Archived tab, archived employees table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-archived-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Archived table - Role column header",
+          "elementType": "label",
+          "sourceText": "Role",
+          "accessibleName": "Role",
+          "placeholder": null,
+          "context": "Employees screen, Archived tab, archived employees table column header (sortable)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-archived-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Archived table - Branch column header",
+          "elementType": "label",
+          "sourceText": "Branch",
+          "accessibleName": "Branch",
+          "placeholder": null,
+          "context": "Employees screen, Archived tab, archived employees table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-archived-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Archived employees empty state",
+          "elementType": "empty-state",
+          "sourceText": "There are no archived employees.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Employees screen, Archived tab; shown in place of the table body because no archived employees currently exist for this test company",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-archived-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees Pending Review section heading",
+          "elementType": "heading",
+          "sourceText": "Employees Pending Review",
+          "accessibleName": "Employees Pending Review",
+          "placeholder": null,
+          "context": "Employees screen, Requested Access tab, section heading (level 2) above the requested-access table. Note: heading text differs from the tab label 'Requested Access'.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-requested-access-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Requested Access table - Name column header",
+          "elementType": "label",
+          "sourceText": "Name",
+          "accessibleName": "Name",
+          "placeholder": null,
+          "context": "Employees screen, Requested Access tab, table column header (sortable)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-requested-access-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Requested Access table - Email column header",
+          "elementType": "label",
+          "sourceText": "Email",
+          "accessibleName": "Email",
+          "placeholder": null,
+          "context": "Employees screen, Requested Access tab, table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-requested-access-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Requested Access table - Status column header",
+          "elementType": "label",
+          "sourceText": "Status",
+          "accessibleName": "Status",
+          "placeholder": null,
+          "context": "Employees screen, Requested Access tab, table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-requested-access-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Requested Access table - Actions column header",
+          "elementType": "label",
+          "sourceText": "Actions",
+          "accessibleName": "Actions",
+          "placeholder": null,
+          "context": "Employees screen, Requested Access tab, table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-requested-access-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Requested access empty state",
+          "elementType": "empty-state",
+          "sourceText": "There are no employees who have requested access.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Employees screen, Requested Access tab; shown in place of the table body because no access requests currently exist for this test company",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-requested-access-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invite Employees form heading",
+          "elementType": "heading",
+          "sourceText": "Invite Employees",
+          "accessibleName": "Invite Employees",
+          "placeholder": null,
+          "context": "Invite Employees form (/mybusiness/company/employees/new), opened via the Invite Employee button; page-level heading (level 1)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invite Employees form description",
+          "elementType": "label",
+          "sourceText": "Add details for one or more employees.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Invite Employees form, descriptive text directly under the page heading",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Download Template button",
+          "elementType": "button",
+          "sourceText": "Download Template",
+          "accessibleName": "Download Template",
+          "placeholder": null,
+          "context": "Invite Employees form, header action area, next to Bulk Upload",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Bulk Upload button",
+          "elementType": "button",
+          "sourceText": "Bulk Upload",
+          "accessibleName": "Bulk Upload",
+          "placeholder": null,
+          "context": "Invite Employees form, header action area, next to Download Template",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invite form - Email column header",
+          "elementType": "label",
+          "sourceText": "Email",
+          "accessibleName": "Email",
+          "placeholder": null,
+          "context": "Invite Employees form, entry-row table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invite form - Role column header",
+          "elementType": "label",
+          "sourceText": "Role",
+          "accessibleName": "Role",
+          "placeholder": null,
+          "context": "Invite Employees form, entry-row table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invite form - Branches column header",
+          "elementType": "label",
+          "sourceText": "Branches",
+          "accessibleName": "Branches",
+          "placeholder": null,
+          "context": "Invite Employees form, entry-row table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invite form - Phone (optional) column header",
+          "elementType": "label",
+          "sourceText": "Phone (optional)",
+          "accessibleName": "Phone (optional)",
+          "placeholder": null,
+          "context": "Invite Employees form, entry-row table column header; composed of 'Phone' text plus an '(optional)' qualifier",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invite form - Send Using column header",
+          "elementType": "label",
+          "sourceText": "Send Using",
+          "accessibleName": "Send Using",
+          "placeholder": null,
+          "context": "Invite Employees form, entry-row table column header; includes an info icon with a tooltip",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Send Using tooltip",
+          "elementType": "tooltip",
+          "sourceText": "Choose how the invitation is delivered. SMS Text is only available for the Technician role.",
+          "accessibleName": "Choose how the invitation is delivered. SMS Text is only available for the Technician role.",
+          "placeholder": null,
+          "context": "Invite Employees form, tooltip revealed by hovering the info icon next to the 'Send Using' column header",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Email entry field",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Enter email...",
+          "placeholder": "Enter email...",
+          "context": "Invite Employees form, entry row, Email column text input",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Role select placeholder",
+          "elementType": "label",
+          "sourceText": "Select",
+          "accessibleName": "Select an option",
+          "placeholder": "Select",
+          "context": "Invite Employees form, entry row, Role column dropdown placeholder before a role is chosen",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Role option - Owner",
+          "elementType": "option",
+          "sourceText": "Owner Full software access plus permission to manage Owners.",
+          "accessibleName": "Owner Full software access plus permission to manage Owners.",
+          "placeholder": null,
+          "context": "Invite Employees form, Role dropdown option list; option label 'Owner' with description 'Full software access plus permission to manage Owners.'",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Role option - Admin",
+          "elementType": "option",
+          "sourceText": "Admin Full access to all customers, tools and reports. Can manage employees.",
+          "accessibleName": "Admin Full access to all customers, tools and reports. Can manage employees.",
+          "placeholder": null,
+          "context": "Invite Employees form, Role dropdown option list; option label 'Admin' with description 'Full access to all customers, tools and reports. Can manage employees.'",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Role option - Advanced Technician",
+          "elementType": "option",
+          "sourceText": "Advanced Technician Manage customers; access some tools and reports.",
+          "accessibleName": "Advanced Technician Manage customers; access some tools and reports.",
+          "placeholder": null,
+          "context": "Invite Employees form, Role dropdown option list; option label 'Advanced Technician' with description 'Manage customers; access some tools and reports.'",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Role option - Technician",
+          "elementType": "option",
+          "sourceText": "Technician Create customers in the field with the mobile app.",
+          "accessibleName": "Technician Create customers in the field with the mobile app.",
+          "placeholder": null,
+          "context": "Invite Employees form, Role dropdown option list; option label 'Technician' with description 'Create customers in the field with the mobile app.'",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branches select placeholder",
+          "elementType": "label",
+          "sourceText": "Select",
+          "accessibleName": null,
+          "placeholder": "Select",
+          "context": "Invite Employees form, entry row, Branches column dropdown placeholder before a branch is chosen. Options were not enumerated for this field to avoid altering shared company branch data; branch names themselves are account-specific.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Phone number input placeholder",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "1 (702) 123-4567",
+          "placeholder": "1 (702) 123-4567",
+          "context": "Invite Employees form, entry row, Phone (optional) column; pre-filled with the default country calling code '+1'",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Country code selector button",
+          "elementType": "button",
+          "sourceText": "United States: + 1",
+          "accessibleName": "United States: + 1",
+          "placeholder": null,
+          "context": "Invite Employees form, entry row, Phone (optional) column; default country/dialing-code selector next to the phone input",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Send Using default value",
+          "elementType": "label",
+          "sourceText": "Email",
+          "accessibleName": "Select an option",
+          "placeholder": null,
+          "context": "Invite Employees form, entry row, Send Using column; disabled dropdown defaulting to 'Email' until a role is chosen",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Another button",
+          "elementType": "button",
+          "sourceText": "Add Another",
+          "accessibleName": "Add Another",
+          "placeholder": null,
+          "context": "Invite Employees form, below the entry-row table; adds another employee row to the invite form",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Adding employee(s) count message",
+          "elementType": "label",
+          "sourceText": "Adding 1 employee(s)",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Invite Employees form, footer bar, left of Cancel/Save & Invite buttons; dynamic count template where '1' reflects the current number of entry rows (template likely '{count} employee(s)')",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Invite form Cancel button",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Invite Employees form, footer bar; discards the form and returns to the previously visited Employees tab without sending any invitation",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Save & Invite button",
+          "elementType": "button",
+          "sourceText": "Save & Invite",
+          "accessibleName": "Save & Invite",
+          "placeholder": null,
+          "context": "Invite Employees form, footer bar; submits the invitations. Observed in its default disabled state because the required fields were left incomplete (form was not submitted, per read-only exploration policy)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-invite-form-role-options.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Filters dialog heading",
+          "elementType": "heading",
+          "sourceText": "Filters",
+          "accessibleName": "Filters",
+          "placeholder": null,
+          "context": "Filters modal dialog, opened via the Filters button on the Active/Invited/Archived tabs; dialog title (level 2)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-filters-modal.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Filters dialog Close button",
+          "elementType": "button",
+          "sourceText": "Close",
+          "accessibleName": "Close",
+          "placeholder": null,
+          "context": "Filters modal dialog, top-right icon button; closes the dialog without applying changes",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-filters-modal.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branches filter label",
+          "elementType": "label",
+          "sourceText": "Branches",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Filters modal dialog, label above the Branches dropdown",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-filters-modal.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branches filter default value",
+          "elementType": "option",
+          "sourceText": "All",
+          "accessibleName": "All",
+          "placeholder": null,
+          "context": "Filters modal dialog, Branches dropdown, default/selected option meaning no branch filter is applied. Other listed options (e.g. 'Branch 2', 'Branch 3') are account-specific branch names and were intentionally excluded from the baseline.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-filters-modal.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Roles filter label",
+          "elementType": "label",
+          "sourceText": "Roles",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Filters modal dialog, label above the Roles dropdown",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-filters-modal.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Roles filter default value",
+          "elementType": "option",
+          "sourceText": "All",
+          "accessibleName": "All",
+          "placeholder": null,
+          "context": "Filters modal dialog, Roles dropdown, default/selected option meaning no role filter is applied",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-filters-modal.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Roles filter option - Owner",
+          "elementType": "option",
+          "sourceText": "Owner",
+          "accessibleName": "Owner",
+          "placeholder": null,
+          "context": "Filters modal dialog, Roles dropdown option list",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-filters-modal.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Roles filter option - Admin",
+          "elementType": "option",
+          "sourceText": "Admin",
+          "accessibleName": "Admin",
+          "placeholder": null,
+          "context": "Filters modal dialog, Roles dropdown option list",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-filters-modal.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Roles filter option - Advanced Technician",
+          "elementType": "option",
+          "sourceText": "Advanced Technician",
+          "accessibleName": "Advanced Technician",
+          "placeholder": null,
+          "context": "Filters modal dialog, Roles dropdown option list",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-filters-modal.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Roles filter option - Technician",
+          "elementType": "option",
+          "sourceText": "Technician",
+          "accessibleName": "Technician",
+          "placeholder": null,
+          "context": "Filters modal dialog, Roles dropdown option list",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-filters-modal.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Filters Apply button",
+          "elementType": "button",
+          "sourceText": "Apply",
+          "accessibleName": "Apply",
+          "placeholder": null,
+          "context": "Filters modal dialog, footer action button; applies the selected Branches/Roles filters. Not clicked, to avoid altering the active tab's displayed result set during read-only exploration.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-filters-modal.png"
+        }
+      ]
+    }
+  ]
+}

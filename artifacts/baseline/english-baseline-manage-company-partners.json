@@ -1,0 +1,411 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": ["Manage Company - Partners"],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-10T18:48:46+05:30",
+    "approvedAt": "2026-12-10T18:48:46+05:30"
+  },
+  "screens": [
+    {
+      "screenId": "manage-company-partners",
+      "screenName": "Manage Company - Partners",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Manage Company sidebar navigation link",
+          "elementType": "navigation",
+          "sourceText": "Manage Company",
+          "accessibleName": "Manage Company",
+          "placeholder": null,
+          "context": "Sidebar Navigation, top-level entry; expands submenu with Company Info, Employees, Integrations, Partners",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Partners sidebar submenu link",
+          "elementType": "navigation",
+          "sourceText": "Partners",
+          "accessibleName": "Partners",
+          "placeholder": null,
+          "context": "Sidebar Navigation, submenu item under Manage Company; navigates to /mybusiness/company/partners",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Partners page heading",
+          "elementType": "heading",
+          "sourceText": "Partners",
+          "accessibleName": "Partners",
+          "placeholder": null,
+          "context": "Partners screen, main page heading (level 1) above the status tabs",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active tab",
+          "elementType": "tab",
+          "sourceText": "Active",
+          "accessibleName": "Active",
+          "placeholder": null,
+          "context": "Partners screen, status tab list (Active, Archived); navigates to /mybusiness/company/partners",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Archived tab",
+          "elementType": "tab",
+          "sourceText": "Archived",
+          "accessibleName": "Archived",
+          "placeholder": null,
+          "context": "Partners screen, status tab list; navigates to /mybusiness/company/partners/archived",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-archived-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Partner List section heading",
+          "elementType": "heading",
+          "sourceText": "Partner List",
+          "accessibleName": "Partner List",
+          "placeholder": null,
+          "context": "Partners screen, Active tab, section heading (level 2) above the partners table",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Partner button",
+          "elementType": "button",
+          "sourceText": "Add Partner",
+          "accessibleName": "Add Partner",
+          "placeholder": null,
+          "context": "Partners screen, Active tab; opens the Add Partner dialog",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search input",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Search",
+          "placeholder": null,
+          "context": "Partners screen, Active tab; text search box above the partners table. Exact placeholder text could not be confirmed from the accessibility snapshot (accessible name only)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search submit button",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "Search",
+          "placeholder": null,
+          "context": "Partners screen, Active tab; icon-only button adjacent to the Search input, submits the search",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Filters button",
+          "elementType": "button",
+          "sourceText": "Filters",
+          "accessibleName": "Filters",
+          "placeholder": null,
+          "context": "Partners screen, Active tab; opens the Filters dialog",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active table - Company column header",
+          "elementType": "label",
+          "sourceText": "Company",
+          "accessibleName": "Company",
+          "placeholder": null,
+          "context": "Partners screen, Active tab, partners table column header (sortable)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active table - Partner Type column header",
+          "elementType": "label",
+          "sourceText": "Partner Type",
+          "accessibleName": "Partner Type",
+          "placeholder": null,
+          "context": "Partners screen, Active tab, partners table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active table - Branch column header",
+          "elementType": "label",
+          "sourceText": "Branch",
+          "accessibleName": "Branch",
+          "placeholder": null,
+          "context": "Partners screen, Active tab, partners table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active table - Actions column header",
+          "elementType": "label",
+          "sourceText": null,
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Partners screen, Active tab, partners table; trailing column header has no visible/accessible text, sits above the per-row 'More actions' button",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Row More actions button",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "More actions",
+          "placeholder": null,
+          "context": "Partners screen, Active tab, per-row trailing cell; opens a row-level actions menu. Menu contents were not expanded to avoid risk of modifying the real active partner record for this test company",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-active-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Archived Partners section heading",
+          "elementType": "heading",
+          "sourceText": "Archived Partners",
+          "accessibleName": "Archived Partners",
+          "placeholder": null,
+          "context": "Partners screen, Archived tab, section heading (level 2) above the archived partners table",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-archived-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Archived table - Company column header",
+          "elementType": "label",
+          "sourceText": "Company",
+          "accessibleName": "Company",
+          "placeholder": null,
+          "context": "Partners screen, Archived tab, archived partners table column header (sortable)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-archived-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Archived table - Partner Type column header",
+          "elementType": "label",
+          "sourceText": "Partner Type",
+          "accessibleName": "Partner Type",
+          "placeholder": null,
+          "context": "Partners screen, Archived tab, archived partners table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-archived-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Archived table - Actions column header",
+          "elementType": "label",
+          "sourceText": null,
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Partners screen, Archived tab, archived partners table; trailing column header has no visible/accessible text",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-archived-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Archived partners empty state heading",
+          "elementType": "empty-state",
+          "sourceText": "No Partners Archived",
+          "accessibleName": "No Partners Archived",
+          "placeholder": null,
+          "context": "Partners screen, Archived tab; empty-state heading (level 4) shown in place of the table body because no archived partners currently exist for this test company",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-archived-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Archived partners empty state description",
+          "elementType": "empty-state",
+          "sourceText": "No partnerships have been archived.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Partners screen, Archived tab; descriptive text directly under the 'No Partners Archived' empty-state heading",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-archived-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Partner dialog title",
+          "elementType": "heading",
+          "sourceText": "Add Partner",
+          "accessibleName": "Add Partner",
+          "placeholder": null,
+          "context": "Add Partner dialog, opened via the Add Partner button on the Active tab; dialog title",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-add-partner-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Partner dialog close button",
+          "elementType": "button",
+          "sourceText": "×",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Partner dialog, top-right icon button; closes the dialog without saving. Rendered as a plain '×' glyph rather than an accessible 'Close' label in the accessibility snapshot",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-add-partner-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Partner Type field label",
+          "elementType": "label",
+          "sourceText": "Partner Type",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Partner dialog, label above the Partner Type dropdown",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-add-partner-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Partner Type field value",
+          "elementType": "option",
+          "sourceText": "Builder",
+          "accessibleName": "Partner Type",
+          "placeholder": null,
+          "context": "Add Partner dialog, Partner Type dropdown; observed pre-selected to 'Builder' and disabled, so no other options could be enumerated. Builder is also the only Partner Type value seen in the existing Active partners table",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-add-partner-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch field label",
+          "elementType": "label",
+          "sourceText": "Branch",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Partner dialog, label above the Branch multi-select dropdown",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-add-partner-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch select placeholder",
+          "elementType": "label",
+          "sourceText": "Select",
+          "accessibleName": null,
+          "placeholder": "Select",
+          "context": "Add Partner dialog, Branch multi-select dropdown placeholder before any branch is chosen",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-add-partner-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch dropdown search input",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": null,
+          "placeholder": "Search...",
+          "context": "Add Partner dialog, Branch multi-select dropdown; opened search/filter box above the branch option list",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-add-partner-branch-dropdown.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch dropdown 'All Branches' option",
+          "elementType": "option",
+          "sourceText": "All Branches",
+          "accessibleName": "All Branches",
+          "placeholder": null,
+          "context": "Add Partner dialog, Branch multi-select dropdown; top checkbox option to select every branch at once. Individual listed branch names (e.g. 'Branch 2', 'Branch 3', 'New branch', 'Test 22 oct stage') are account-specific data and were intentionally excluded from the baseline",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-add-partner-branch-dropdown.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Company Name field label",
+          "elementType": "label",
+          "sourceText": "Company Name",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Add Partner dialog, label above the Company Name text input",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-add-partner-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Company Name input",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Company Name",
+          "placeholder": null,
+          "context": "Add Partner dialog, free-text field for the partner company's name; no distinct placeholder text was exposed beyond the accessible name",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-add-partner-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Partner dialog Cancel button",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Add Partner dialog, footer bar; discards the form and returns to the Partners list without saving. Clicked during this exploration to close the dialog without submitting, per read-only exploration policy",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-add-partner-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Partner dialog Save button",
+          "elementType": "button",
+          "sourceText": "Save",
+          "accessibleName": "Save",
+          "placeholder": null,
+          "context": "Add Partner dialog, footer bar; submits the new partner. Observed in its default disabled state because required fields (Branch, Company Name) were left empty (form was not submitted, per read-only exploration policy)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-add-partner-form.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Filters dialog heading",
+          "elementType": "heading",
+          "sourceText": "Filters",
+          "accessibleName": "Filters",
+          "placeholder": null,
+          "context": "Filters modal dialog, opened via the Filters button on the Active tab; dialog title (level 2)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-filters-modal.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Filters dialog Close button",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "Close",
+          "placeholder": null,
+          "context": "Filters modal dialog, top-right icon button ('×' glyph); closes the dialog without applying changes. Clicked during this exploration to close the dialog without applying any filter, per read-only exploration policy",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-filters-modal.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch filter section heading",
+          "elementType": "heading",
+          "sourceText": "Branch",
+          "accessibleName": "Branch",
+          "placeholder": null,
+          "context": "Filters modal dialog, section heading above the branch checkbox list; only filter category present on this screen (no separate 'Partner Type' or 'Roles' filter group was found)",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-filters-modal.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branch filter Select All link",
+          "elementType": "button",
+          "sourceText": "Select All",
+          "accessibleName": "Select All",
+          "placeholder": null,
+          "context": "Filters modal dialog, Branch section; link-styled button that checks every branch checkbox. Individual listed branch names are account-specific data and were intentionally excluded from the baseline",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-filters-modal.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Filters Clear All button",
+          "elementType": "button",
+          "sourceText": "Clear All",
+          "accessibleName": "Clear All",
+          "placeholder": null,
+          "context": "Filters modal dialog, footer action button; unchecks all selected branch filters",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-filters-modal.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Filters Apply button",
+          "elementType": "button",
+          "sourceText": "Apply",
+          "accessibleName": "Apply",
+          "placeholder": null,
+          "context": "Filters modal dialog, footer action button; applies the selected Branch filter(s). Not clicked, to avoid altering the Active tab's displayed result set during read-only exploration",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-partners-filters-modal.png"
+        }
+      ]
+    }
+  ]
+}

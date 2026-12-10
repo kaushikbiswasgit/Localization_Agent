@@ -1,0 +1,122 @@
+- generic [ref=f24e19]:
+  - banner [ref=f24e21]:
+    - generic [ref=f24e23]:
+      - link "Home" [ref=f24e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f24e30]:
+        - button "header-notifications-inactive" [ref=f24e32] [cursor=pointer]
+        - button "KB" [ref=f24e36] [cursor=pointer]
+  - generic [ref=f24e42]:
+    - navigation "Main navigation" [ref=f24e45]:
+      - list [ref=f24e46]:
+        - listitem [ref=f24e47]:
+          - link "Dashboard" [ref=f24e48] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f24e49]:
+          - link "Customer Accounts" [ref=f24e50] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f24e52]:
+          - link "Manage Company" [ref=f24e53] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+          - list [ref=f24e55]:
+            - listitem [ref=f24e56]:
+              - link "Company Info" [ref=f24e57] [cursor=pointer]:
+                - /url: /mybusiness/company/contact
+            - listitem [ref=f24e58]:
+              - link "Employees" [ref=f24e59] [cursor=pointer]:
+                - /url: /mybusiness/company/employees
+            - listitem [ref=f24e60]:
+              - link "Integrations" [ref=f24e61] [cursor=pointer]:
+                - /url: /mybusiness/integrations
+            - listitem [ref=f24e62]:
+              - link "Partners" [ref=f24e63] [cursor=pointer]:
+                - /url: /mybusiness/company/partners
+        - listitem [ref=f24e64]:
+          - link "Marketing" [ref=f24e65] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f24e67]:
+          - link "Tools" [ref=f24e68] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f24e70]:
+          - link "Services" [ref=f24e71] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f24e72]:
+          - link "Business Intelligence" [ref=f24e73] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f24e74]:
+          - link "Training & Support" [ref=f24e75] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f24e4149]:
+      - generic [ref=f24e4151]:
+        - generic [ref=f24e4152]:
+          - heading "Invite Employees" [level=1] [ref=f24e4153]
+          - generic [ref=f24e4154]: Add details for one or more employees.
+        - generic [ref=f24e4156]:
+          - button "Download Template" [ref=f24e4157] [cursor=pointer]
+          - button "Bulk Upload" [ref=f24e4158] [cursor=pointer]
+      - generic [ref=f24e4159]:
+        - main [ref=f24e4160]:
+          - table [ref=f24e4164]:
+            - rowgroup [ref=f24e4165]:
+              - row [ref=f24e4166]:
+                - columnheader "Email" [ref=f24e4167]
+                - columnheader "Role" [ref=f24e4168]
+                - columnheader "Branches" [ref=f24e4169]
+                - columnheader "Phone (optional)" [ref=f24e4170]:
+                  - text: Phone
+                  - generic [ref=f24e4171]: (optional)
+                - columnheader "Send Using" [ref=f24e4172]:
+                  - text: Send Using
+                  - img [ref=f24e4174] [cursor=pointer]
+                - columnheader [ref=f24e4177]
+            - rowgroup [ref=f24e4178]:
+              - row [ref=f24e4179]:
+                - cell [ref=f24e4180]:
+                  - textbox "Enter email..." [ref=f24e4183]
+                - cell "Select" [ref=f24e4184]:
+                  - generic [ref=f24e4189]:
+                    - log [ref=f24e4191]
+                    - generic [ref=f24e4193] [cursor=pointer]:
+                      - generic "Select" [ref=f24e4196]
+                      - combobox "Select an option" [ref=f24e4197]
+                - cell [ref=f24e4202]:
+                  - generic [ref=f24e4205]:
+                    - log [ref=f24e4207]
+                    - generic [ref=f24e4210]:
+                      - text: Select
+                      - combobox [ref=f24e4211]
+                    - textbox [aria-hidden]
+                - cell [ref=f24e4216]:
+                  - generic [ref=f24e4220]:
+                    - textbox "1 (702) 123-4567" [ref=f24e4221]: "+1"
+                    - 'button "United States: + 1" [ref=f24e4223]'
+                - cell [ref=f24e4226]:
+                  - generic [ref=f24e4229]:
+                    - generic:
+                      - log
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic "Email"
+                          - combobox "Select an option" [disabled]
+                - cell [ref=f24e4230]
+          - button "Add Another" [ref=f24e4231] [cursor=pointer]
+        - generic [ref=f24e4233]:
+          - generic [ref=f24e4234]: Adding 1 employee(s)
+          - generic [ref=f24e4235]:
+            - button "Cancel" [ref=f24e4236] [cursor=pointer]
+            - button "Save & Invite" [disabled] [ref=f24e4237]
+  - contentinfo [ref=f24e187]:
+    - paragraph [ref=f24e188]:
+      - link "Resideo.com|" [ref=f24e189] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f24e190] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f24e191] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f24e192] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f24e193] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f24e194]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

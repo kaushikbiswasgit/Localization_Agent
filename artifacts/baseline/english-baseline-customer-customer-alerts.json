@@ -1,0 +1,421 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": ["Customer - Customer Alerts"],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-10T15:10:18+05:30",
+    "approvedAt": "2026-12-10T15:10:18+05:30"
+  },
+  "screens": [
+    {
+      "screenId": "customer-customer-alerts",
+      "screenName": "Customer - Customer Alerts",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Customer Accounts navigation link",
+          "elementType": "navigation",
+          "sourceText": "Customer Accounts",
+          "accessibleName": "Customer Accounts",
+          "placeholder": null,
+          "context": "Sidebar Navigation, top-level entry used to reach Account Lookup and expand the Customer Accounts submenu",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Alerts submenu link",
+          "elementType": "navigation",
+          "sourceText": "Customer Alerts",
+          "accessibleName": "Customer Alerts",
+          "placeholder": null,
+          "context": "Sidebar Navigation, submenu item under Customer Accounts (alongside Account Lookup and Device Lookup); navigates to /mybusiness/alerts/dashboard. See note on ambiguity in summary: this is the submenu link used to reach the Customer Alerts section, reachable from the Customer Account area as directed by the configured test steps.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Page heading",
+          "elementType": "heading",
+          "sourceText": "Customer Alerts",
+          "accessibleName": "Customer Alerts",
+          "placeholder": null,
+          "context": "Customer Alerts dashboard page, level 1 heading, shown identically on Active, Flagged and Dismissed views",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branches filter label",
+          "elementType": "label",
+          "sourceText": "Branches",
+          "accessibleName": "Branches",
+          "placeholder": null,
+          "context": "Customer Alerts dashboard page, label above the branch-selection combobox, shown identically on all three tabs",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Branches combobox default value",
+          "elementType": "input",
+          "sourceText": "All Branches",
+          "accessibleName": "Branches",
+          "placeholder": null,
+          "context": "Customer Alerts dashboard page, default selected value of the Branches dropdown/combobox, shown identically on all three tabs",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Alert Settings button",
+          "elementType": "button",
+          "sourceText": "Alert Settings",
+          "accessibleName": "Alert Settings",
+          "placeholder": null,
+          "context": "Customer Alerts dashboard page, header area button, shown identically on all three tabs; opens the Alerts Settings screen (captured separately under Customer - Alerts Settings baseline)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active tab link",
+          "elementType": "tab",
+          "sourceText": "Active",
+          "accessibleName": "Active",
+          "placeholder": null,
+          "context": "Customer Alerts dashboard page, tab navigation list (Active / Flagged / Dismissed); navigates to /mybusiness/alerts/dashboard",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Flagged tab link",
+          "elementType": "tab",
+          "sourceText": "Flagged",
+          "accessibleName": "Flagged",
+          "placeholder": null,
+          "context": "Customer Alerts dashboard page, tab navigation list (Active / Flagged / Dismissed); navigates to /mybusiness/alerts/dashboard/flagged",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-02-flagged.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dismissed tab link",
+          "elementType": "tab",
+          "sourceText": "Dismissed",
+          "accessibleName": "Dismissed",
+          "placeholder": null,
+          "context": "Customer Alerts dashboard page, tab navigation list (Active / Flagged / Dismissed); navigates to /mybusiness/alerts/dashboard/dismissed",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-03-dismissed.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active Alerts panel heading",
+          "elementType": "heading",
+          "sourceText": "Active Alerts",
+          "accessibleName": "Active Alerts",
+          "placeholder": null,
+          "context": "Active tab, level 3 panel heading next to an info/tooltip icon",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active Alerts info tooltip",
+          "elementType": "tooltip",
+          "sourceText": "Data stored for last 30 days.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, tooltip revealed on hover over the info icon beside the 'Active Alerts' heading",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Flagged Alerts panel heading",
+          "elementType": "heading",
+          "sourceText": "Flagged Alerts",
+          "accessibleName": "Flagged Alerts",
+          "placeholder": null,
+          "context": "Flagged tab, level 3 panel heading next to an info/tooltip icon",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-02-flagged.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Flagged Alerts info tooltip",
+          "elementType": "tooltip",
+          "sourceText": "Data stored for 3 years.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Flagged tab, tooltip revealed on hover over the info icon beside the 'Flagged Alerts' heading",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Dismissed Alerts panel heading",
+          "elementType": "heading",
+          "sourceText": "Dismissed Alerts",
+          "accessibleName": "Dismissed Alerts",
+          "placeholder": null,
+          "context": "Dismissed tab, level 3 panel heading next to an info/tooltip icon",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-03-dismissed.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dismissed Alerts info tooltip",
+          "elementType": "tooltip",
+          "sourceText": "Data stored for 30 days, then moved to Customer\u2019s Alert History.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Dismissed tab, tooltip revealed on hover over the info icon beside the 'Dismissed Alerts' heading",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Urgent severity filter button",
+          "elementType": "button",
+          "sourceText": "Urgent",
+          "accessibleName": "0 Urgent",
+          "placeholder": null,
+          "context": "Severity filter button, shown identically on Active, Flagged and Dismissed tabs. Observed leading count was '0' at capture time (dynamic value); static label text is 'Urgent'.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Warning severity filter button",
+          "elementType": "button",
+          "sourceText": "Warning",
+          "accessibleName": "0 Warning",
+          "placeholder": null,
+          "context": "Severity filter button, shown identically on Active, Flagged and Dismissed tabs. Observed leading count was '0' at capture time (dynamic value); static label text is 'Warning'.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Notice severity filter button",
+          "elementType": "button",
+          "sourceText": "Notice",
+          "accessibleName": "0 Notice",
+          "placeholder": null,
+          "context": "Severity filter button, shown identically on Active, Flagged and Dismissed tabs. Observed leading count was '0' at capture time (dynamic value); static label text is 'Notice'.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Recent Activity section label (Active tab)",
+          "elementType": "label",
+          "sourceText": "Recent Activity",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, stats panel section heading above the activity count tiles",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Flagged in Last 24 Hours stat label (Active tab)",
+          "elementType": "label",
+          "sourceText": "Flagged in Last 24 Hours",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, Recent Activity stats tile label; accompanying count '0' observed at capture time (dynamic value)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dismissed in Last 24 Hours stat label (Active tab)",
+          "elementType": "label",
+          "sourceText": "Dismissed in Last 24 Hours",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, Recent Activity stats tile label; accompanying count '0' observed at capture time (dynamic value)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dismissed in Last 7 Days stat label (Active tab)",
+          "elementType": "label",
+          "sourceText": "Dismissed in Last 7 Days",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, Recent Activity stats tile label; accompanying count '0' observed at capture time (dynamic value)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active Alerts table - Severity column header",
+          "elementType": "label",
+          "sourceText": "Severity",
+          "accessibleName": "Severity",
+          "placeholder": null,
+          "context": "Active tab, alerts table column header (sortable)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active Alerts table - Alert column header",
+          "elementType": "label",
+          "sourceText": "Alert",
+          "accessibleName": "Alert",
+          "placeholder": null,
+          "context": "Active tab, alerts table column header",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active Alerts table - Customer column header",
+          "elementType": "label",
+          "sourceText": "Customer",
+          "accessibleName": "Customer",
+          "placeholder": null,
+          "context": "Active tab, alerts table column header (sortable), shown identically on all three tabs",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active Alerts table - Branch column header",
+          "elementType": "label",
+          "sourceText": "Branch",
+          "accessibleName": "Branch",
+          "placeholder": null,
+          "context": "Active tab, alerts table column header, shown identically on all three tabs",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active Alerts table - Select all rows checkbox",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Select all rows",
+          "placeholder": null,
+          "context": "Active tab, alerts table header row-selection checkbox (no visible label text, accessible name only), shown identically on all three tabs",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "No Alerts Available empty state (Active tab)",
+          "elementType": "label",
+          "sourceText": "No Alerts Available",
+          "accessibleName": "No Alerts Available",
+          "placeholder": null,
+          "context": "Active tab, empty-state heading shown below the table when there are no active alerts for the selected branch filter",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-01-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Total Flagged stat label (Flagged tab)",
+          "elementType": "label",
+          "sourceText": "Total Flagged",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Flagged tab, Recent Activity stats tile label; accompanying count '0' observed at capture time (dynamic value)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-02-flagged.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Flagged in Last 24 Hours stat label (Flagged tab)",
+          "elementType": "label",
+          "sourceText": "Flagged in Last 24 Hours",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Flagged tab, Recent Activity stats tile label; accompanying count '0' observed at capture time (dynamic value). Same text also appears on the Active tab in a different stats context.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-02-flagged.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Flagged in Last 7 Days stat label (Flagged tab)",
+          "elementType": "label",
+          "sourceText": "Flagged in Last 7 Days",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Flagged tab, Recent Activity stats tile label; accompanying count '0' observed at capture time (dynamic value)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-02-flagged.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Flagged search input",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Search Customer Name or Address",
+          "placeholder": "Search Customer Name or Address",
+          "context": "Flagged tab only, search textbox above the alerts table; not present on Active or Dismissed tabs",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-02-flagged.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Flagged search button",
+          "elementType": "button",
+          "sourceText": "Search",
+          "accessibleName": "Search",
+          "placeholder": null,
+          "context": "Flagged tab only, search submit button next to the search textbox",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-02-flagged.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Flagged Alerts table - Date column header",
+          "elementType": "label",
+          "sourceText": "Date",
+          "accessibleName": "Date",
+          "placeholder": null,
+          "context": "Flagged tab, alerts table column header (sortable); this column is present only on the Flagged tab among the three tabs",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-02-flagged.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "No Alerts Available empty state (Flagged tab)",
+          "elementType": "label",
+          "sourceText": "No Alerts Available",
+          "accessibleName": "No Alerts Available",
+          "placeholder": null,
+          "context": "Flagged tab, empty-state heading shown below the table when there are no flagged alerts for the selected branch filter",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-02-flagged.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Total Dismissed stat label (Dismissed tab)",
+          "elementType": "label",
+          "sourceText": "Total Dismissed",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Dismissed tab, Recent Activity stats tile label; accompanying count '0' observed at capture time (dynamic value)",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-03-dismissed.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dismissed in Last 24 Hours stat label (Dismissed tab)",
+          "elementType": "label",
+          "sourceText": "Dismissed in Last 24 Hours",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Dismissed tab, Recent Activity stats tile label; accompanying count '0' observed at capture time (dynamic value). Same text also appears on the Active tab in a different stats context.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-03-dismissed.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dismissed in Last 7 Days stat label (Dismissed tab)",
+          "elementType": "label",
+          "sourceText": "Dismissed in Last 7 Days",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Dismissed tab, Recent Activity stats tile label; accompanying count '0' observed at capture time (dynamic value). Same text also appears on the Active tab in a different stats context.",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-03-dismissed.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dismissed Alerts table - Dismissed by column header",
+          "elementType": "label",
+          "sourceText": "Dismissed by",
+          "accessibleName": "Dismissed by",
+          "placeholder": null,
+          "context": "Dismissed tab only, alerts table column header; not present on Active or Flagged tabs",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-03-dismissed.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "No Alerts Available empty state (Dismissed tab)",
+          "elementType": "label",
+          "sourceText": "No Alerts Available",
+          "accessibleName": "No Alerts Available",
+          "placeholder": null,
+          "context": "Dismissed tab, empty-state heading shown below the table when there are no dismissed alerts for the selected branch filter",
+          "screenshotReference": "artifacts/baseline/screenshots/customer-customer-alerts-03-dismissed.png"
+        }
+      ]
+    }
+  ]
+}

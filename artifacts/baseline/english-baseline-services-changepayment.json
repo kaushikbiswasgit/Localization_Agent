@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": [
+      "Services - Change Payment"
+    ],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-09T17:37:00.000+05:30",
+    "approvedAt": "2026-12-09T17:37:00.000+05:30",
+    "validation": {
+      "sourceLanguageVerified": true,
+      "screenCoverage": "complete",
+      "duplicateReview": "completed",
+      "screenshotRequired": true,
+      "screenshotEvidenceCollected": false
+    },
+    "limitations": [
+      "Application version or build identifier was not exposed in the inspected UI.",
+      "This baseline focuses on the 'Change Payment' dialog reached via Services > Manage Service > Change Payment; the underlying Manage Service page content is already covered by the existing 'Manage Service' baseline (english-baseline-manageservice.json) and was not re-captured here to avoid duplication.",
+      "No screenshot evidence was retained for this screen: the dialog displays the logged-in account's actual email address, which is excluded as sensitive personal information. A screenshot was initially captured and then deleted for this reason.",
+      "The dialog's intro text contains the account's email address as a dynamic value; it was excluded from sourceText and replaced with a '{userEmail}' placeholder, preserving the sentence structure.",
+      "The 'SEND EMAIL' action was not triggered during inspection, to avoid sending an actual payment-update email for this test account.",
+      "The user avatar/initials button in the global header was excluded as account-specific data."
+    ]
+  },
+  "screens": [
+    {
+      "screenId": "services-changepayment",
+      "screenName": "Services - Change Payment",
+      "screenUrl": "https://pro.stage.resideo.com/billing/manage-plan/51304464538",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Dialog title",
+          "elementType": "heading",
+          "sourceText": "Change Payment",
+          "accessibleName": "Change Payment",
+          "placeholder": null,
+          "context": "Title of the Change Payment dialog.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Close dialog",
+          "elementType": "button",
+          "sourceText": "\u00d7",
+          "accessibleName": "\u00d7",
+          "placeholder": null,
+          "context": "Close icon button in the dialog header.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Change payment intro text",
+          "elementType": "text",
+          "sourceText": "To change your payment method, you'll receive an email from Shopify at {userEmail}.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Templated introductory text in the dialog. '{userEmail}' is the logged-in account's email address, a dynamic and sensitive value excluded from this baseline; its structure (rendered in bold) is preserved.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Change payment instructions",
+          "elementType": "text",
+          "sourceText": "The email will include a secure link with instructions to update your payment method. Once completed, the changes will automatically be reflected on this page.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Secondary descriptive text in the dialog.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Back",
+          "elementType": "button",
+          "sourceText": "Back",
+          "accessibleName": "Back",
+          "placeholder": null,
+          "context": "Action button to dismiss the dialog without proceeding.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Send Email",
+          "elementType": "button",
+          "sourceText": "SEND EMAIL",
+          "accessibleName": "SEND EMAIL",
+          "placeholder": null,
+          "context": "Primary confirmation button in the dialog; not activated during inspection to avoid sending an actual email.",
+          "screenshotReference": null
+        }
+      ]
+    }
+  ]
+}

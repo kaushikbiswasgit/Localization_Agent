@@ -1,0 +1,111 @@
+- generic [ref=f4e19]:
+  - banner [ref=f4e21]:
+    - generic [ref=f4e23]:
+      - link "Home" [ref=f4e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e30]:
+        - button "header-notifications-inactive" [ref=f4e32] [cursor=pointer]
+        - button "KB" [ref=f4e36] [cursor=pointer]
+  - generic [ref=f4e413]:
+    - navigation [ref=f4e415]:
+      - generic [ref=f4e416]:
+        - link "Dashboard" [ref=f4e722] [cursor=pointer]:
+          - /url: /
+        - link "Services" [ref=f4e723] [cursor=pointer]:
+          - /url: /billing/subscription/details
+        - text: Pro-IQ™ Predict
+    - generic [ref=f4e420]:
+      - generic [ref=f4e421]:
+        - generic [ref=f4e422]:
+          - img "Thumb 1" [ref=f4e424] [cursor=pointer]
+          - img "Thumb 2" [ref=f4e426] [cursor=pointer]
+          - img "Thumb 3" [ref=f4e428] [cursor=pointer]
+        - generic [ref=f4e429]:
+          - img "Pro-IQ™ Predict" [ref=f4e431]
+          - generic [ref=f4e432]: Roll over image to zoom. Right click on thumbnail to save image.
+      - generic [ref=f4e433]:
+        - img "Resideo" [ref=f4e434]
+        - heading "Pro-IQ™ Predict" [level=2] [ref=f4e435]
+        - generic [ref=f4e436]: "SKU: PROIQAL2"
+        - generic [ref=f4e437]:
+          - generic [ref=f4e438]: "Select a Plan :"
+          - combobox [ref=f4e439] [cursor=pointer]:
+            - option "Pro-IQ™ Predict" [selected]
+        - generic [ref=f4e440]: Pro-IQ™ Predict is our most advanced plan and part of the Resideo Pro-IQ™ connected suite of services. It delivers predictive diagnostics and real-tim... Read more
+      - generic [ref=f4e441]:
+        - generic [ref=f4e442]:
+          - generic [ref=f4e443]: USD $5.00
+          - generic [ref=f4e444]: per household / month
+        - button "Change Service" [ref=f4e445] [cursor=pointer]
+    - generic [ref=f4e446]:
+      - generic [ref=f4e448]:
+        - button "Compare Plan" [ref=f4e449] [cursor=pointer]
+        - button "Overview" [ref=f4e450] [cursor=pointer]
+        - button "Get Started" [ref=f4e451] [cursor=pointer]
+        - button "Resources" [active] [ref=f4e452] [cursor=pointer]
+        - button "Specifications" [ref=f4e453] [cursor=pointer]
+      - generic [ref=f4e724]:
+        - textbox "Search Resources" [ref=f4e727]
+        - generic [ref=f4e728]:
+          - generic [ref=f4e729] [cursor=pointer]: Pro Resource Sell (5)
+          - table [ref=f4e732]:
+            - rowgroup [ref=f4e733]:
+              - row [ref=f4e734]:
+                - columnheader "Asset Title" [ref=f4e735] [cursor=pointer]
+                - columnheader "Date Posted" [ref=f4e739] [cursor=pointer]
+                - columnheader "Size" [ref=f4e743] [cursor=pointer]
+                - columnheader [ref=f4e747]
+            - rowgroup [ref=f4e748]:
+              - row [ref=f4e749]:
+                - cell [ref=f4e750]:
+                  - link "Pro-IQ Services Brochure (English)" [ref=f4e751] [cursor=pointer]:
+                    - /url: https://qa.digitalassets.resideo.com/damroot/Original/10001/Pro-IQ_Brochure.pdf
+                - cell [ref=f4e752]
+                - cell "2.5 MB" [ref=f4e753]
+                - cell [ref=f4e754]:
+                  - button "Download" [ref=f4e755] [cursor=pointer]
+              - row [ref=f4e756]:
+                - cell [ref=f4e757]:
+                  - link "Pro-IQ Essentials™ for Technicians Training from Resideo Academy (English)" [ref=f4e758] [cursor=pointer]:
+                    - /url: https://academy.resideo.com/visitor_catalog_class/show/2302958
+                - cell [ref=f4e759]
+                - cell "0 B" [ref=f4e760]
+                - cell [ref=f4e761]:
+                  - button "View" [ref=f4e762] [cursor=pointer]
+              - row [ref=f4e763]:
+                - cell [ref=f4e764]:
+                  - link "Pro-IQ™ Services Overview (Video)" [ref=f4e765] [cursor=pointer]:
+                    - /url: https://youtu.be/I3lkw_z5JYw
+                - cell [ref=f4e766]
+                - cell "0 B" [ref=f4e767]
+                - cell [ref=f4e768]:
+                  - button "View" [ref=f4e769] [cursor=pointer]
+              - row [ref=f4e770]:
+                - cell [ref=f4e771]:
+                  - link "Pro-IQ Advanced Brochure (English)" [ref=f4e772] [cursor=pointer]:
+                    - /url: https://qa.digitalassets.resideo.com/damroot/Original/10004/Pro-IQ_Brochure_Advanced.pdf
+                - cell [ref=f4e773]
+                - cell "1.8 MB" [ref=f4e774]
+                - cell [ref=f4e775]:
+                  - button "Download" [ref=f4e776] [cursor=pointer]
+              - row [ref=f4e777]:
+                - cell [ref=f4e778]:
+                  - link "Pro-IQ Essentials™ for Administrators Training from Resideo Academy (English)" [ref=f4e779] [cursor=pointer]:
+                    - /url: https://academy.resideo.com/visitor_catalog_class/show/2302957
+                - cell [ref=f4e780]
+                - cell "0 B" [ref=f4e781]
+                - cell [ref=f4e782]:
+                  - button "View" [ref=f4e783] [cursor=pointer]
+  - contentinfo [ref=f4e176]:
+    - paragraph [ref=f4e177]:
+      - link "Resideo.com|" [ref=f4e178] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f4e179] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f4e180] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f4e181] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f4e182] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f4e183]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

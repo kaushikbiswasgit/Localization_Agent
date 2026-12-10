@@ -1,0 +1,257 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": [
+      "Tools"
+    ],
+    "baselineStatus": "PENDING_REVIEW",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-09T17:50:00.000+05:30",
+    "approvedAt": null,
+    "validation": {
+      "sourceLanguageVerified": true,
+      "screenCoverage": "complete",
+      "duplicateReview": "completed",
+      "screenshotRequired": true,
+      "screenshotEvidenceCollected": true
+    },
+    "limitations": [
+      "Application version or build identifier was not exposed in the inspected UI.",
+      "The configured step for this screen was limited to clicking Tools at the sidebar navigation; the 'Add Template' action navigates to a separate 'Add Configuration Template' page, which was not inspected as it is beyond the configured testing scope.",
+      "The user avatar/initials button in the global header was excluded as account-specific data.",
+      "No configuration templates existed in this test account, so only the empty state of the Configuration Templates list was available to inspect."
+    ]
+  },
+  "screens": [
+    {
+      "screenId": "tools",
+      "screenName": "Tools",
+      "screenUrl": "https://pro.stage.resideo.com/mybusiness/configuration-templates",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Home",
+          "elementType": "link",
+          "sourceText": "Home",
+          "accessibleName": "Home",
+          "placeholder": null,
+          "context": "Global header navigation.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Notifications control",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "header-notifications-inactive",
+          "placeholder": null,
+          "context": "Global header notification icon. The exposed accessible name appears to be a technical key rather than user-facing English.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dashboard",
+          "elementType": "link",
+          "sourceText": "Dashboard",
+          "accessibleName": "Dashboard",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Accounts",
+          "elementType": "link",
+          "sourceText": "Customer Accounts",
+          "accessibleName": "Customer Accounts",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Manage Company",
+          "elementType": "link",
+          "sourceText": "Manage Company",
+          "accessibleName": "Manage Company",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Marketing",
+          "elementType": "link",
+          "sourceText": "Marketing",
+          "accessibleName": "Marketing",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Tools",
+          "elementType": "link",
+          "sourceText": "Tools",
+          "accessibleName": "Tools",
+          "placeholder": null,
+          "context": "Main navigation item; active/current page.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Configuration Templates sub-nav item",
+          "elementType": "link",
+          "sourceText": "Configuration Templates",
+          "accessibleName": "Configuration Templates",
+          "placeholder": null,
+          "context": "Sub-navigation item nested under Tools in the sidebar once expanded.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Services",
+          "elementType": "link",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Business Intelligence",
+          "elementType": "link",
+          "sourceText": "Business Intelligence",
+          "accessibleName": "Business Intelligence",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Training & Support",
+          "elementType": "link",
+          "sourceText": "Training & Support",
+          "accessibleName": "Training & Support",
+          "placeholder": null,
+          "context": "Main navigation item.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Page heading",
+          "elementType": "heading",
+          "sourceText": "Configuration Templates",
+          "accessibleName": "Configuration Templates",
+          "placeholder": null,
+          "context": "Primary heading for the Tools / Configuration Templates screen.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Template (header)",
+          "elementType": "button",
+          "sourceText": "Add Template",
+          "accessibleName": "Add Template",
+          "placeholder": null,
+          "context": "Action button near the page heading.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Empty state heading",
+          "elementType": "text",
+          "sourceText": "No Template Yet",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty state heading shown when no configuration templates exist.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Empty state description",
+          "elementType": "text",
+          "sourceText": "Add a template to set up devices with the same settings.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty state description shown when no configuration templates exist.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Template (empty state)",
+          "elementType": "button",
+          "sourceText": "Add Template",
+          "accessibleName": "Add Template",
+          "placeholder": null,
+          "context": "Action button within the empty state panel.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resideo.com",
+          "elementType": "link",
+          "sourceText": "Resideo.com|",
+          "accessibleName": "Resideo.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "HoneywellHome.com",
+          "elementType": "link",
+          "sourceText": "HoneywellHome.com|",
+          "accessibleName": "HoneywellHome.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Privacy Policy",
+          "elementType": "link",
+          "sourceText": "Privacy Policy|",
+          "accessibleName": "Privacy Policy|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Terms & Conditions",
+          "elementType": "link",
+          "sourceText": "Terms & Conditions|",
+          "accessibleName": "Terms & Conditions|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Order FAQ",
+          "elementType": "link",
+          "sourceText": "Order FAQ",
+          "accessibleName": "Order FAQ",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Copyright notice",
+          "elementType": "text",
+          "sourceText": "\u00a9 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Global footer copyright text.",
+          "screenshotReference": "artifacts/baseline/tools.png"
+        }
+      ]
+    }
+  ]
+}

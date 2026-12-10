@@ -1,0 +1,339 @@
+- generic [ref=f24e19]:
+  - banner [ref=f24e21]:
+    - generic [ref=f24e23]:
+      - link "Home" [ref=f24e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f24e30]:
+        - button "header-notifications-inactive" [ref=f24e32] [cursor=pointer]
+        - button "KB" [ref=f24e36] [cursor=pointer]
+  - generic [ref=f24e42]:
+    - navigation "Main navigation" [ref=f24e45]:
+      - list [ref=f24e46]:
+        - listitem [ref=f24e47]:
+          - link "Dashboard" [ref=f24e48] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f24e49]:
+          - link "Customer Accounts" [ref=f24e50] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f24e52]:
+          - link "Manage Company" [ref=f24e53] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f24e64]:
+          - link "Marketing" [ref=f24e65] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f24e67]:
+          - link "Tools" [ref=f24e68] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f24e70]:
+          - link "Services" [ref=f24e71] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f24e72]:
+          - link "Business Intelligence" [ref=f24e73] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f24e74]:
+          - link "Training & Support" [ref=f24e75] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f24e1865]:
+      - generic [ref=f24e1867]:
+        - 'heading "Set Up Customer Alerts: Branch 2" [level=1] [ref=f24e1868]'
+        - generic [ref=f24e1869]:
+          - generic [ref=f24e1870]:
+            - button "Step 1 of 3, Service Settings" [ref=f24e1871] [cursor=pointer]
+            - generic [ref=f24e1873]: Service Settings
+          - generic [ref=f24e1874]:
+            - button "Step 2 of 3, Alert Settings" [ref=f24e1875] [cursor=pointer]:
+              - generic [ref=f24e1876]: "2"
+            - generic [ref=f24e1877]: Alert Settings
+          - generic [ref=f24e1878]:
+            - button "Step 3 of 3, Review" [disabled] [ref=f24e1879]:
+              - generic [ref=f24e1880]: "3"
+            - generic [ref=f24e1881]: Review
+      - generic [ref=f24e1968]:
+        - generic [ref=f24e1969]:
+          - generic [ref=f24e1970]:
+            - heading "Alert Settings" [level=1] [ref=f24e1974]
+            - list [ref=f24e1978]:
+              - listitem "Thermostats" [ref=f24e1979]
+              - listitem "Water" [ref=f24e1982]
+          - main [ref=f24e1985]:
+            - generic [ref=f24e1986]:
+              - button "All" [ref=f24e1987] [cursor=pointer]
+              - button "Urgent" [ref=f24e1988] [cursor=pointer]
+              - button "Warning" [ref=f24e1989] [cursor=pointer]
+              - button "Notice" [ref=f24e1990] [cursor=pointer]
+            - generic [ref=f24e1991]:
+              - heading "Thermostat Alert Settings" [level=3] [ref=f24e1993]
+              - generic [ref=f24e1995]:
+                - log [ref=f24e1997]
+                - combobox [ref=f24e2005]
+            - generic [ref=f24e2010]:
+              - generic [ref=f24e2011] [cursor=pointer]:
+                - generic [ref=f24e2012]: Urgent
+                - generic [ref=f24e2018]: Coil Reached Cutoff Temperature
+                - generic [ref=f24e2021]:
+                  - button "Edit" [ref=f24e2022]
+                  - checkbox [checked] [ref=f24e2027]
+              - generic [ref=f24e2029] [cursor=pointer]:
+                - generic [ref=f24e2030]: Urgent
+                - generic [ref=f24e2036]: Dry Contact Custom Alert
+                - generic [ref=f24e2039]:
+                  - button "Edit" [ref=f24e2040]
+                  - checkbox [checked] [ref=f24e2045]
+              - generic [ref=f24e2047] [cursor=pointer]:
+                - generic [ref=f24e2048]: Urgent
+                - generic [ref=f24e2054]: Dry Contact Detected Error
+                - generic [ref=f24e2057]:
+                  - button "Edit" [ref=f24e2058]
+                  - checkbox [checked] [ref=f24e2063]
+              - generic [ref=f24e2065] [cursor=pointer]:
+                - generic [ref=f24e2066]: Urgent
+                - generic [ref=f24e2072]: Dry Contact Detected Fan Failure
+                - generic [ref=f24e2075]:
+                  - button "Edit" [ref=f24e2076]
+                  - checkbox [checked] [ref=f24e2081]
+              - generic [ref=f24e2083] [cursor=pointer]:
+                - generic [ref=f24e2084]: Urgent
+                - generic [ref=f24e2090]: Dry Contact Detected Full Drain Pan
+                - generic [ref=f24e2093]:
+                  - button "Edit" [ref=f24e2094]
+                  - checkbox [checked] [ref=f24e2099]
+              - generic [ref=f24e2101] [cursor=pointer]:
+                - generic [ref=f24e2102]: Urgent
+                - generic [ref=f24e2108]: Dry Contact Detected Water Leak
+                - generic [ref=f24e2111]:
+                  - button "Edit" [ref=f24e2112]
+                  - checkbox [checked] [ref=f24e2117]
+              - generic [ref=f24e2119] [cursor=pointer]:
+                - generic [ref=f24e2120]: Urgent
+                - generic [ref=f24e2126]: Heat Pump Failure
+                - generic [ref=f24e2129]:
+                  - button "Edit" [ref=f24e2130]
+                  - checkbox [checked] [ref=f24e2135]
+              - generic [ref=f24e2137] [cursor=pointer]:
+                - generic [ref=f24e2138]: Urgent
+                - generic [ref=f24e2144]: Indoor Humidity Above 85%
+                - generic [ref=f24e2147]:
+                  - button "Edit" [ref=f24e2148]
+                  - checkbox [checked] [ref=f24e2153]
+              - generic [ref=f24e2155] [cursor=pointer]:
+                - generic [ref=f24e2156]: Urgent
+                - generic [ref=f24e2162]: Indoor Humidity Below 15%
+                - generic [ref=f24e2165]:
+                  - button "Edit" [ref=f24e2166]
+                  - checkbox [checked] [ref=f24e2171]
+              - generic [ref=f24e2173] [cursor=pointer]:
+                - generic [ref=f24e2174]: Urgent
+                - generic [ref=f24e2180]: Indoor Temperature Above 85°F
+                - generic [ref=f24e2183]:
+                  - button "Edit" [ref=f24e2184]
+                  - checkbox [checked] [ref=f24e2189]
+              - generic [ref=f24e2191] [cursor=pointer]:
+                - generic [ref=f24e2192]: Urgent
+                - generic [ref=f24e2198]: Indoor Temperature Below 45°F
+                - generic [ref=f24e2201]:
+                  - button "Edit" [ref=f24e2202]
+                  - checkbox [checked] [ref=f24e2207]
+              - generic [ref=f24e2209] [cursor=pointer]:
+                - generic [ref=f24e2210]: Urgent
+                - generic [ref=f24e2216]: Internal Sensor Failure
+                - generic [ref=f24e2219]:
+                  - button "Edit" [ref=f24e2220]
+                  - checkbox [checked] [ref=f24e2225]
+              - generic [ref=f24e2227] [cursor=pointer]:
+                - generic [ref=f24e2228]: Warning
+                - generic [ref=f24e2234]: Discharge Air Temperature Sensor Failure
+                - generic [ref=f24e2237]:
+                  - button "Edit" [ref=f24e2238]
+                  - checkbox [checked] [ref=f24e2243]
+              - generic [ref=f24e2245] [cursor=pointer]:
+                - generic [ref=f24e2246]: Warning
+                - generic [ref=f24e2252]: Indoor CO2 worse than 1001 - 1500 ppm.
+                - generic [ref=f24e2255]:
+                  - button "Edit" [ref=f24e2256]
+                  - checkbox [ref=f24e2261]
+              - generic [ref=f24e2263] [cursor=pointer]:
+                - generic [ref=f24e2264]: Warning
+                - generic [ref=f24e2270]: Indoor Temperature Sensor Failure
+                - generic [ref=f24e2273]:
+                  - button "Edit" [ref=f24e2274]
+                  - checkbox [checked] [ref=f24e2279]
+              - generic [ref=f24e2281] [cursor=pointer]:
+                - generic [ref=f24e2282]: Warning
+                - generic [ref=f24e2288]: Indoor VOCs worse than 3.0 - 10.0 µg/m³
+                - generic [ref=f24e2291]:
+                  - button "Edit" [ref=f24e2292]
+                  - checkbox [ref=f24e2297]
+              - generic [ref=f24e2299] [cursor=pointer]:
+                - generic [ref=f24e2300]: Warning
+                - generic [ref=f24e2306]: Outdoor Temperature Sensor Failure
+                - generic [ref=f24e2309]:
+                  - button "Edit" [ref=f24e2310]
+                  - checkbox [checked] [ref=f24e2315]
+              - generic [ref=f24e2317] [cursor=pointer]:
+                - generic [ref=f24e2318]: Warning
+                - generic [ref=f24e2324]: Return Air Temperature Sensor Failure
+                - generic [ref=f24e2327]:
+                  - button "Edit" [ref=f24e2328]
+                  - checkbox [checked] [ref=f24e2333]
+              - generic [ref=f24e2335] [cursor=pointer]:
+                - generic [ref=f24e2336]: Warning
+                - generic [ref=f24e2342]: Service Reminder
+                - generic [ref=f24e2345]:
+                  - button "Edit" [ref=f24e2346]
+                  - checkbox [checked] [ref=f24e2351]
+              - generic [ref=f24e2353] [cursor=pointer]:
+                - generic [ref=f24e2354]: Notice
+                - generic [ref=f24e2360]: Air Filter Replacement Reminder
+                - generic [ref=f24e2363]:
+                  - button "Edit" [ref=f24e2364]
+                  - checkbox [checked] [ref=f24e2369]
+              - generic [ref=f24e2371] [cursor=pointer]:
+                - generic [ref=f24e2372]: Notice
+                - generic [ref=f24e2378]: Date & Time Unknown
+                - generic [ref=f24e2381]:
+                  - button "Edit" [ref=f24e2382]
+                  - checkbox [checked] [ref=f24e2387]
+              - generic [ref=f24e2389] [cursor=pointer]:
+                - generic [ref=f24e2390]: Notice
+                - generic [ref=f24e2396]: Dehumidifier Filter Replacement Reminder
+                - generic [ref=f24e2399]:
+                  - button "Edit" [ref=f24e2400]
+                  - checkbox [checked] [ref=f24e2405]
+              - generic [ref=f24e2407] [cursor=pointer]:
+                - generic [ref=f24e2408]: Notice
+                - generic [ref=f24e2414]: Device is Offline
+                - generic [ref=f24e2417]:
+                  - button "Edit" [ref=f24e2418]
+                  - checkbox [ref=f24e2423]
+              - generic [ref=f24e2425] [cursor=pointer]:
+                - generic [ref=f24e2426]: Notice
+                - generic [ref=f24e2432]: Dry Contact Detected Dirty Air Filter
+                - generic [ref=f24e2435]:
+                  - button "Edit" [ref=f24e2436]
+                  - checkbox [checked] [ref=f24e2441]
+              - generic [ref=f24e2443] [cursor=pointer]:
+                - generic [ref=f24e2444]: Notice
+                - generic [ref=f24e2450]: Humidifier Pad Replacement Reminder
+                - generic [ref=f24e2453]:
+                  - button "Edit" [ref=f24e2454]
+                  - checkbox [checked] [ref=f24e2459]
+              - generic [ref=f24e2461] [cursor=pointer]:
+                - generic [ref=f24e2462]: Notice
+                - generic [ref=f24e2468]: Indoor Air Sensor Communication Error
+                - generic [ref=f24e2471]:
+                  - button "Edit" [ref=f24e2472]
+                  - checkbox [checked] [ref=f24e2477]
+              - generic [ref=f24e2479] [cursor=pointer]:
+                - generic [ref=f24e2480]: Notice
+                - generic [ref=f24e2486]: Indoor Air Sensor Failure
+                - generic [ref=f24e2489]:
+                  - button "Edit" [ref=f24e2490]
+                  - checkbox [checked] [ref=f24e2495]
+              - generic [ref=f24e2497] [cursor=pointer]:
+                - generic [ref=f24e2498]: Notice
+                - generic [ref=f24e2504]: Indoor Air Sensor Low Battery
+                - generic [ref=f24e2507]:
+                  - button "Edit" [ref=f24e2508]
+                  - checkbox [checked] [ref=f24e2513]
+              - generic [ref=f24e2515] [cursor=pointer]:
+                - generic [ref=f24e2516]: Notice
+                - generic [ref=f24e2522]: Outdoor Air Sensor Communication Error
+                - generic [ref=f24e2525]:
+                  - button "Edit" [ref=f24e2526]
+                  - checkbox [checked] [ref=f24e2531]
+              - generic [ref=f24e2533] [cursor=pointer]:
+                - generic [ref=f24e2534]: Notice
+                - generic [ref=f24e2540]: Outdoor Air Sensor Failure
+                - generic [ref=f24e2543]:
+                  - button "Edit" [ref=f24e2544]
+                  - checkbox [checked] [ref=f24e2549]
+              - generic [ref=f24e2551] [cursor=pointer]:
+                - generic [ref=f24e2552]: Notice
+                - generic [ref=f24e2558]: Outdoor Air Sensor Low Battery
+                - generic [ref=f24e2561]:
+                  - button "Edit" [ref=f24e2562]
+                  - checkbox [checked] [ref=f24e2567]
+              - generic [ref=f24e2569] [cursor=pointer]:
+                - generic [ref=f24e2570]: Notice
+                - generic [ref=f24e2576]: Outdoor Air Sensor Not Enrolled
+                - generic [ref=f24e2579]:
+                  - button "Edit" [ref=f24e2580]
+                  - checkbox [checked] [ref=f24e2585]
+              - generic [ref=f24e2587] [cursor=pointer]:
+                - generic [ref=f24e2588]: Notice
+                - generic [ref=f24e2594]: System Performance Issue Detected
+                - generic [ref=f24e2597]:
+                  - button "Edit" [ref=f24e2598]
+                  - checkbox [checked] [ref=f24e2603]
+              - generic [ref=f24e2605] [cursor=pointer]:
+                - generic [ref=f24e2606]: Notice
+                - generic [ref=f24e2612]: Thermostat Memory Error
+                - generic [ref=f24e2615]:
+                  - button "Edit" [ref=f24e2616]
+                  - checkbox [checked] [ref=f24e2621]
+              - generic [ref=f24e2623] [cursor=pointer]:
+                - generic [ref=f24e2624]: Notice
+                - generic [ref=f24e2630]: Thermostat Signal Lost
+                - generic [ref=f24e2633]:
+                  - button "Edit" [ref=f24e2634]
+                  - checkbox [checked] [ref=f24e2639]
+              - generic [ref=f24e2641] [cursor=pointer]:
+                - generic [ref=f24e2642]: Notice
+                - generic [ref=f24e2648]: Unauthorized RedLink Device Detected
+                - generic [ref=f24e2651]:
+                  - button "Edit" [ref=f24e2652]
+                  - checkbox [checked] [ref=f24e2657]
+              - generic [ref=f24e2659] [cursor=pointer]:
+                - generic [ref=f24e2660]: Notice
+                - generic [ref=f24e2666]: UV Bulb Replacement Reminder
+                - generic [ref=f24e2669]:
+                  - button "Edit" [ref=f24e2670]
+                  - checkbox [checked] [ref=f24e2675]
+              - generic [ref=f24e2677] [cursor=pointer]:
+                - generic [ref=f24e2678]: Notice
+                - generic [ref=f24e2684]: Ventilator Core Cleaning Reminder
+                - generic [ref=f24e2687]:
+                  - button "Edit" [ref=f24e2688]
+                  - checkbox [checked] [ref=f24e2693]
+              - generic [ref=f24e2695] [cursor=pointer]:
+                - generic [ref=f24e2696]: Notice
+                - generic [ref=f24e2702]: Ventilator Filter Replacement Reminder
+                - generic [ref=f24e2705]:
+                  - button "Edit" [ref=f24e2706]
+                  - checkbox [checked] [ref=f24e2711]
+              - generic [ref=f24e2713] [cursor=pointer]:
+                - generic [ref=f24e2714]: Notice
+                - generic [ref=f24e2720]: Wired Floor Temperature Sensor Failure
+                - generic [ref=f24e2723]:
+                  - button "Edit" [ref=f24e2724]
+                  - checkbox [checked] [ref=f24e2729]
+              - generic [ref=f24e2731] [cursor=pointer]:
+                - generic [ref=f24e2732]: Notice
+                - generic [ref=f24e2738]: Wireless Communication Error
+                - generic [ref=f24e2741]:
+                  - button "Edit" [ref=f24e2742]
+                  - checkbox [checked] [ref=f24e2747]
+              - generic [ref=f24e2749] [cursor=pointer]:
+                - generic [ref=f24e2750]: Notice
+                - generic [ref=f24e2756]: Wireless Communication Not Available
+                - generic [ref=f24e2759]:
+                  - button "Edit" [ref=f24e2760]
+                  - checkbox [checked] [ref=f24e2765]
+        - generic [ref=f24e2767]:
+          - button "Cancel" [ref=f24e2769] [cursor=pointer]
+          - generic [ref=f24e2770]:
+            - button "Previous" [ref=f24e2771] [cursor=pointer]
+            - button "Next" [ref=f24e2772] [cursor=pointer]
+  - contentinfo [ref=f24e187]:
+    - paragraph [ref=f24e188]:
+      - link "Resideo.com|" [ref=f24e189] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f24e190] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f24e191] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f24e192] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f24e193] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f24e194]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.

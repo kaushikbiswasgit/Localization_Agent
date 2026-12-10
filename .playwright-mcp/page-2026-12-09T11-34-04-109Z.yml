@@ -1,0 +1,65 @@
+- generic [ref=f11e19]:
+  - banner [ref=f11e21]:
+    - generic [ref=f11e23]:
+      - link "Home" [ref=f11e24] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f11e30]:
+        - button "header-notifications-inactive" [ref=f11e32] [cursor=pointer]
+        - button "KB" [ref=f11e36] [cursor=pointer]
+  - generic [ref=f11e42]:
+    - navigation "Main navigation" [ref=f11e45]:
+      - list [ref=f11e46]:
+        - listitem [ref=f11e47]:
+          - link "Dashboard" [ref=f11e48] [cursor=pointer]:
+            - /url: /mybusiness/dashboard
+        - listitem [ref=f11e49]:
+          - link "Customer Accounts" [ref=f11e50] [cursor=pointer]:
+            - /url: /mybusiness/customers/account-lookup
+        - listitem [ref=f11e52]:
+          - link "Manage Company" [ref=f11e53] [cursor=pointer]:
+            - /url: /mybusiness/company/contact
+        - listitem [ref=f11e55]:
+          - link "Marketing" [ref=f11e56] [cursor=pointer]:
+            - /url: /mybusiness/services/brand-profile
+        - listitem [ref=f11e58]:
+          - link "Tools" [ref=f11e59] [cursor=pointer]:
+            - /url: /mybusiness/configuration-templates
+        - listitem [ref=f11e61]:
+          - link "Services" [ref=f11e62] [cursor=pointer]:
+            - /url: /billing/subscription/details
+        - listitem [ref=f11e63]:
+          - link "Business Intelligence" [ref=f11e64] [cursor=pointer]:
+            - /url: /mybusiness/business-intelligence
+        - listitem [ref=f11e65]:
+          - link "Training & Support" [ref=f11e66] [cursor=pointer]:
+            - /url: /mybusiness/training
+    - generic [ref=f11e67]:
+      - generic [ref=f11e337]:
+        - generic [ref=f11e338]:
+          - heading "Business Intelligence" [level=1] [ref=f11e340]
+          - generic [ref=f11e344]:
+            - log [ref=f11e346]
+            - generic [ref=f11e470]:
+              - button "Clear All Branches" [ref=f11e471]:
+                - generic [ref=f11e472]:
+                  - generic [ref=f11e473]: All Branches
+                  - generic [aria-hidden] [ref=f11e474] [cursor=pointer]
+              - combobox [ref=f11e477]
+        - generic [ref=f11e362]:
+          - button "Pro-IQ Customers" [ref=f11e363] [cursor=pointer]
+          - button "New Construction" [active] [ref=f11e364] [cursor=pointer]
+          - button "Employee Installs" [ref=f11e365] [cursor=pointer]
+      - main [ref=f11e366]
+  - contentinfo [ref=f11e219]:
+    - paragraph [ref=f11e220]:
+      - link "Resideo.com|" [ref=f11e221] [cursor=pointer]:
+        - /url: https://resideo.com
+      - link "HoneywellHome.com|" [ref=f11e222] [cursor=pointer]:
+        - /url: https://honeywellhome.com
+      - link "Privacy Policy|" [ref=f11e223] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/privacy/english/
+      - link "Terms & Conditions|" [ref=f11e224] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/en-us
+      - link "Order FAQ" [ref=f11e225] [cursor=pointer]:
+        - /url: https://www.resideo.com/us/en/pro/order-faq/
+    - paragraph [ref=f11e226]: © 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.
