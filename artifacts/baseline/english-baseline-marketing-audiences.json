@@ -1,0 +1,281 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": ["Marketing - Audiences"],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-11T14:19:14+05:30",
+    "approvedAt": "2026-12-11T15:51:00+05:30"
+  },
+  "screens": [
+    {
+      "screenId": "marketing-audiences",
+      "screenName": "Marketing - Audiences",
+      "elements": [
+        {
+          "elementId": "nav-marketing-link",
+          "elementName": "Marketing sidebar navigation link",
+          "elementType": "link",
+          "sourceText": "Marketing",
+          "accessibleName": "Marketing",
+          "placeholder": null,
+          "context": "Main sidebar navigation, parent entry; navigates to /mybusiness/services/brand-profile and expands Marketing sub-navigation",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-tab.png"
+        },
+        {
+          "elementId": "nav-marketing-subnav-brand-profile",
+          "elementName": "Brand Profile sub-navigation link",
+          "elementType": "tab",
+          "sourceText": "Brand Profile",
+          "accessibleName": "Brand Profile",
+          "placeholder": null,
+          "context": "Marketing sub-navigation list, sibling tab of Audiences",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-tab.png"
+        },
+        {
+          "elementId": "nav-marketing-subnav-audiences",
+          "elementName": "Audiences sub-navigation link/tab",
+          "elementType": "tab",
+          "sourceText": "Audiences",
+          "accessibleName": "Audiences",
+          "placeholder": null,
+          "context": "Marketing sub-navigation list; selected/active state when on the Audiences screen (URL resolves to /mybusiness/marketing/audiences)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-tab.png"
+        },
+        {
+          "elementId": "nav-marketing-subnav-campaigns",
+          "elementName": "Campaigns sub-navigation link",
+          "elementType": "tab",
+          "sourceText": "Campaigns",
+          "accessibleName": "Campaigns",
+          "placeholder": null,
+          "context": "Marketing sub-navigation list, sibling tab of Audiences",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-tab.png"
+        },
+        {
+          "elementId": "audiences-page-title",
+          "elementName": "Browser page title (Audiences screen)",
+          "elementType": "other",
+          "sourceText": "Audiences",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Browser tab title when viewing the Marketing - Audiences screen",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-tab.png"
+        },
+        {
+          "elementId": "audiences-page-heading-static",
+          "elementName": "Audiences page heading (static text portion)",
+          "elementType": "heading",
+          "sourceText": "Audiences:",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Marketing - Audiences screen, main page h1 heading; static label portion followed by the Select Branch control",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-tab.png"
+        },
+        {
+          "elementId": "audiences-select-branch",
+          "elementName": "Select Branch dropdown",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Select Branch",
+          "placeholder": null,
+          "context": "Branch/location selector combobox embedded within the page h1 heading on the Audiences screen; currently selected branch value is account-specific data and excluded from this baseline",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-tab.png"
+        },
+        {
+          "elementId": "audiences-create-audience-button-header",
+          "elementName": "Create Audience button (page header)",
+          "elementType": "button",
+          "sourceText": "Create Audience",
+          "accessibleName": "Create Audience",
+          "placeholder": null,
+          "context": "Primary action button in the Audiences screen header, next to the page heading; opens the Create Audience wizard",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-tab.png"
+        },
+        {
+          "elementId": "audiences-empty-state-title",
+          "elementName": "Empty state title",
+          "elementType": "label",
+          "sourceText": "No Audiences Yet",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Audiences screen empty state, shown when the selected branch has no audiences configured",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-tab.png"
+        },
+        {
+          "elementId": "audiences-empty-state-description",
+          "elementName": "Empty state description",
+          "elementType": "label",
+          "sourceText": "Create an audience to save a set of filters or a list of customers.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Audiences screen empty state, descriptive paragraph below the empty state title",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-tab.png"
+        },
+        {
+          "elementId": "audiences-create-audience-button-emptystate",
+          "elementName": "Create Audience button (empty state)",
+          "elementType": "button",
+          "sourceText": "Create Audience",
+          "accessibleName": "Create Audience",
+          "placeholder": null,
+          "context": "Secondary Create Audience button rendered inside the empty state panel of the Audiences screen; duplicate label of the header button but a distinct element/context",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-tab.png"
+        },
+        {
+          "elementId": "create-audience-page-title",
+          "elementName": "Browser page title (Create Audience screen)",
+          "elementType": "other",
+          "sourceText": "Create Audience",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Browser tab title when viewing the Create Audience wizard (step 1 of 3), opened after clicking either Create Audience button",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-create-step1.png"
+        },
+        {
+          "elementId": "create-audience-heading",
+          "elementName": "Create Audience wizard heading",
+          "elementType": "heading",
+          "sourceText": "Create Audience",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Create Audience wizard, main page h1 heading",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-create-step1.png"
+        },
+        {
+          "elementId": "create-audience-step1-indicator",
+          "elementName": "Step 1 indicator/label",
+          "elementType": "tab",
+          "sourceText": "Audience Type",
+          "accessibleName": "Step 1 of 3, Audience Type",
+          "placeholder": null,
+          "context": "Create Audience wizard step indicator, step 1 of 3, currently active",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-create-step1.png"
+        },
+        {
+          "elementId": "create-audience-step2-indicator",
+          "elementName": "Step 2 indicator (disabled)",
+          "elementType": "tab",
+          "sourceText": null,
+          "accessibleName": "Step 2 of 3",
+          "placeholder": null,
+          "context": "Create Audience wizard step indicator, step 2 of 3; disabled until step 1 is completed, step label text not yet visible/available",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-create-step1.png"
+        },
+        {
+          "elementId": "create-audience-step3-indicator",
+          "elementName": "Step 3 indicator (disabled)",
+          "elementType": "tab",
+          "sourceText": null,
+          "accessibleName": "Step 3 of 3",
+          "placeholder": null,
+          "context": "Create Audience wizard step indicator, step 3 of 3; disabled until prior steps are completed, step label text not yet visible/available",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-create-step1.png"
+        },
+        {
+          "elementId": "create-audience-step1-section-heading",
+          "elementName": "Audience Type section heading",
+          "elementType": "heading",
+          "sourceText": "Audience Type",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Create Audience wizard, step 1 content area, h3 section heading",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-create-step1.png"
+        },
+        {
+          "elementId": "create-audience-step1-section-description",
+          "elementName": "Audience Type section description",
+          "elementType": "label",
+          "sourceText": "Choose how customers are added to this audience.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Create Audience wizard, step 1 content area, descriptive text below the Audience Type section heading",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-create-step1.png"
+        },
+        {
+          "elementId": "create-audience-radio-smart-audience-title",
+          "elementName": "Smart Audience radio option title",
+          "elementType": "label",
+          "sourceText": "Smart Audience",
+          "accessibleName": "Smart Audience Select customers who match a set of filters.",
+          "placeholder": null,
+          "context": "Audience Type radio group, first option title",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-create-step1.png"
+        },
+        {
+          "elementId": "create-audience-radio-smart-audience-description",
+          "elementName": "Smart Audience radio option description",
+          "elementType": "label",
+          "sourceText": "Select customers who match a set of filters.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Audience Type radio group, first option description text",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-create-step1.png"
+        },
+        {
+          "elementId": "create-audience-radio-manual-audience-title",
+          "elementName": "Manually Selected Audience radio option title",
+          "elementType": "label",
+          "sourceText": "Manually Selected Audience",
+          "accessibleName": "Manually Selected Audience Select customers one by one.",
+          "placeholder": null,
+          "context": "Audience Type radio group, second option title",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-create-step1.png"
+        },
+        {
+          "elementId": "create-audience-radio-manual-audience-description",
+          "elementName": "Manually Selected Audience radio option description",
+          "elementType": "label",
+          "sourceText": "Select customers one by one.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Audience Type radio group, second option description text",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-create-step1.png"
+        },
+        {
+          "elementId": "create-audience-name-field-label",
+          "elementName": "Audience Name field label",
+          "elementType": "label",
+          "sourceText": "Audience Name",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Create Audience wizard, step 1 content area, label for the Audience Name text input",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-create-step1.png"
+        },
+        {
+          "elementId": "create-audience-name-field-input",
+          "elementName": "Audience Name text input",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Audience Name",
+          "placeholder": "e.g. Furnaces Over 10 Years",
+          "context": "Create Audience wizard, step 1 content area, free-text input for naming the new audience",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-create-step1.png"
+        },
+        {
+          "elementId": "create-audience-cancel-button",
+          "elementName": "Cancel button",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Create Audience wizard, step 1 footer action; exits the wizard without saving",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-create-step1.png"
+        },
+        {
+          "elementId": "create-audience-next-button",
+          "elementName": "Next button (disabled)",
+          "elementType": "button",
+          "sourceText": "Next",
+          "accessibleName": "Next",
+          "placeholder": null,
+          "context": "Create Audience wizard, step 1 footer action; disabled until an Audience Type is selected and a name is entered",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-audiences-create-step1.png"
+        }
+      ]
+    }
+  ]
+}

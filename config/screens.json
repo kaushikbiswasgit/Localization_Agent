@@ -39,7 +39,6 @@
     ],
     "Training & Support": [
         "Click on Training & Support at Sidebar Navigation",
-        "Fetch all visible english text",
         "Click on + expand icon under frequently asked questions"
     ],
     "Services -View Service": [
@@ -49,14 +48,12 @@
     "Business Intelligence - New Construction": [
         "Click on Business Intelligence at Sidebar Navigation",
         "Click on New Construction tab",
-        "Fetch the text",
-        "Click on dropdown to fetch the text"
+        "Click on dropdown"
     ],
      "Business Intelligence - Employee Installs": [
         "Click on Business Intelligence at Sidebar Navigation",
         "Click on Employee Installs tab",
-        "Fetch the text",
-        "Click on dropdown to fetch the text"
+        "Click on dropdown"
     ],
     "Services - Change Service": [
       "Click on Services at Sidebar Navigation",
@@ -81,9 +78,7 @@
       "Click on Tools at Sidebar Navigation"
     ],
     "Customer - Account Lookup":[
-        "Click on Customer Account at Sidebar Navigation",
-        "Fetch the text under Account lookup"
-    ],
+        "Click on Customer Account at Sidebar Navigation"    ],
     "Customer - Add Customer":[
         "Click on Customer Account at Sidebar Navigation",
         "Click on Add Customer button",
@@ -194,7 +189,46 @@
         "Click on Manage Company at Sidebar Navigation",
         "Company details displayed under Company Info",
         "Click on audit log tab and fetch all the text"
+    ],
+    "Marketing - Audiences":[
+        "Click on Marketing at Sidebar Navigation",
+        "Click on Audiences tab and fetch all the text",
+        "Click on Create Audience button and fetch all the text"
+    ],
+    "Marketing - Campaigns":[
+        "Click on Marketing at Sidebar Navigation",
+        "Click on Campaigns tab and fetch all the text from Active and Expired"
+    ],
+    "Manage Company - Integrations": [
+        "Click on Manage Company at Sidebar Navigation",
+        "Click on integrations tab and fetch all the text from use and explore",
+        "Under Explore tab click on Setup",
+        "Enter the tenant id in runtime provided input",
+        "Click on Submit button",
+        "Fetch all the text and click ok button",
+        "Fetch all the text and click continue button",
+        "Fetch all the text and enter client id and secret runtime provided inputs",
+        "Click on Test credentials and click on Save",
+        "Fetch all the text and click on Remove",
+        "Fetch all the text from pop up confirmation",
+        "Click on Remove button"
+    ],
+
+    "Manage Company - Employees Bulk Upload":[
+       "Click on Manage Company at Sidebar Navigation",
+        "Click on Employees section",
+        "Click on Invite Employee button",
+        "Click on Bulk Upload button",
+        "Fetch all the text"
+    ],
+    "Manage Company - Branches Employees":[
+        "Click on Manage Company at Sidebar Navigation",
+        "Company details displayed under Company Info",
+        "Click on View button on any desired branch",
+        "Click on Employees tab and fetch all the text",
+        "Click on filter button and fetch all the text"
     ]
+
 
 
 

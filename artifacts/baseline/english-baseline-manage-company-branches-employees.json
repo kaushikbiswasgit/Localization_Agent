@@ -1,0 +1,519 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": ["Manage Company - Branches Employees"],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-11T15:51:00+05:30",
+    "approvedAt": "2026-12-11T15:51:00+05:30",
+    "validation": {
+      "sourceLanguageVerified": true,
+      "screenCoverage": "complete",
+      "duplicateReview": "completed",
+      "screenshotRequired": true,
+      "screenshotEvidenceCollected": true
+    },
+    "limitations": [
+      "The configured workflow was followed: Manage Company (Sidebar Navigation) -> Company Info -> View on a branch (Branch 2) -> Employees tab -> Filters button.",
+      "The branch's own name, full address and phone number were intentionally excluded as account-specific business data; only the static field labels (Address, Phone, Brand Profile, Alerts) were captured.",
+      "The only employee row visible on this branch's Active Employees table was the currently logged-in account owner; the employee's name and email were intentionally excluded as personal data. Only column headers, static labels and row action text were captured.",
+      "Only one branch ('Branch 2') was opened to perform this walkthrough; the Employees tab and Filters panel are expected to be structurally identical across other branches, but this was not independently re-verified on every branch.",
+      "The 'Edit' row action rendered as plain (non-interactive) text rather than a clickable control for the sole visible row, which belongs to the signed-in user; it may render as an active link/button for other employee rows with different permissions. This was not independently verified.",
+      "Filters panel 'Roles' dropdown options were read from the collapsed combobox's option list in the accessibility snapshot; the dropdown was not expanded visually via click.",
+      "The Apply button in the Filters panel was not clicked, to avoid altering the displayed employee list during read-only exploration.",
+      "The application version or build identifier was not exposed in the inspected UI.",
+      "The 'Manage Employees' button on the Employees tab was not clicked, as the configured workflow only required fetching tab and filter text."
+    ]
+  },
+  "screens": [
+    {
+      "screenId": "manage-company-branches-employees",
+      "screenName": "Manage Company - Branches Employees",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Home",
+          "elementType": "link",
+          "sourceText": "Home",
+          "accessibleName": "Home",
+          "placeholder": null,
+          "context": "Global header navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Notifications",
+          "elementType": "button",
+          "sourceText": null,
+          "accessibleName": "header-notifications-inactive",
+          "placeholder": null,
+          "context": "Global header notification control; no visible text label.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Dashboard",
+          "elementType": "link",
+          "sourceText": "Dashboard",
+          "accessibleName": "Dashboard",
+          "placeholder": null,
+          "context": "Main navigation item (Sidebar Navigation).",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer Accounts",
+          "elementType": "link",
+          "sourceText": "Customer Accounts",
+          "accessibleName": "Customer Accounts",
+          "placeholder": null,
+          "context": "Main navigation item (Sidebar Navigation).",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Manage Company",
+          "elementType": "link",
+          "sourceText": "Manage Company",
+          "accessibleName": "Manage Company",
+          "placeholder": null,
+          "context": "Main navigation section (Sidebar Navigation); clicked to begin this workflow. Expands submenu with Company Info, Employees, Integrations, Partners.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Company Info",
+          "elementType": "link",
+          "sourceText": "Company Info",
+          "accessibleName": "Company Info",
+          "placeholder": null,
+          "context": "Manage Company submenu item; lands on the Company Info page where Branches are displayed.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees (company level)",
+          "elementType": "link",
+          "sourceText": "Employees",
+          "accessibleName": "Employees",
+          "placeholder": null,
+          "context": "Manage Company submenu item; navigates to the company-wide Employees screen (/mybusiness/company/employees), distinct from the branch-level 'Employees' tab captured on this screen.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Integrations",
+          "elementType": "link",
+          "sourceText": "Integrations",
+          "accessibleName": "Integrations",
+          "placeholder": null,
+          "context": "Manage Company submenu item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Partners",
+          "elementType": "link",
+          "sourceText": "Partners",
+          "accessibleName": "Partners",
+          "placeholder": null,
+          "context": "Manage Company submenu item.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Marketing",
+          "elementType": "link",
+          "sourceText": "Marketing",
+          "accessibleName": "Marketing",
+          "placeholder": null,
+          "context": "Main navigation item (Sidebar Navigation).",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Tools",
+          "elementType": "link",
+          "sourceText": "Tools",
+          "accessibleName": "Tools",
+          "placeholder": null,
+          "context": "Main navigation item (Sidebar Navigation).",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Services",
+          "elementType": "link",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Main navigation item (Sidebar Navigation).",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Business Intelligence",
+          "elementType": "link",
+          "sourceText": "Business Intelligence",
+          "accessibleName": "Business Intelligence",
+          "placeholder": null,
+          "context": "Main navigation item (Sidebar Navigation).",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Training & Support",
+          "elementType": "link",
+          "sourceText": "Training & Support",
+          "accessibleName": "Training & Support",
+          "placeholder": null,
+          "context": "Main navigation item (Sidebar Navigation).",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Address label",
+          "elementType": "label",
+          "sourceText": "Address",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Branch detail page, branch summary header (shown above the Services/Employees tabs). The specific address value is account-specific and was excluded.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Phone label",
+          "elementType": "label",
+          "sourceText": "Phone",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Branch detail page, branch summary header. The specific phone number value is account-specific and was excluded.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Brand Profile status label",
+          "elementType": "label",
+          "sourceText": "Brand Profile",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Branch detail page, branch summary header; label for the branch's Brand Profile setup status.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Brand Profile status value",
+          "elementType": "status",
+          "sourceText": "Setup Incomplete",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Branch detail page, branch summary header; observed status value for the viewed branch (Branch 2). Other branches may show a different status (e.g. 'Active').",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Alerts status label",
+          "elementType": "label",
+          "sourceText": "Alerts",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Branch detail page, branch summary header; label for the branch's Customer Alerts setup status.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Alerts status value",
+          "elementType": "status",
+          "sourceText": "Setup Incomplete",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Branch detail page, branch summary header; observed status value for the viewed branch (Branch 2). Other branches may show a different status (e.g. 'Active').",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Services tab",
+          "elementType": "tab",
+          "sourceText": "Services",
+          "accessibleName": "Services",
+          "placeholder": null,
+          "context": "Branch detail page, tab navigation (Services | Employees); default tab shown after clicking View on a branch.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees tab",
+          "elementType": "tab",
+          "sourceText": "Employees",
+          "accessibleName": "Employees",
+          "placeholder": null,
+          "context": "Branch detail page, tab navigation (Services | Employees); selected/active tab for this screen, shows employees assigned to this branch.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active Employees section heading",
+          "elementType": "heading",
+          "sourceText": "Active Employees",
+          "accessibleName": "Active Employees",
+          "placeholder": null,
+          "context": "Branch detail page, Employees tab; section heading (level 2) above the employees table.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Manage Employees button",
+          "elementType": "button",
+          "sourceText": "Manage Employees",
+          "accessibleName": "Manage Employees",
+          "placeholder": null,
+          "context": "Branch detail page, Employees tab; action button beside the 'Active Employees' heading. Not clicked during this exploration.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Search input",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Search",
+          "placeholder": null,
+          "context": "Branch detail page, Employees tab; text search box above the employees table. Exact placeholder text could not be confirmed from the accessibility snapshot (accessible name only).",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Filters button",
+          "elementType": "button",
+          "sourceText": "Filters",
+          "accessibleName": "Filters",
+          "placeholder": null,
+          "context": "Branch detail page, Employees tab; opens the Filters sliding panel. Clicked to capture the filter panel content below.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees table - Name column header",
+          "elementType": "label",
+          "sourceText": "Name",
+          "accessibleName": "Name",
+          "placeholder": null,
+          "context": "Branch detail page, Employees tab, Active Employees table column header.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees table - Name column sort control",
+          "elementType": "button",
+          "sourceText": "Name",
+          "accessibleName": "Name",
+          "placeholder": null,
+          "context": "Branch detail page, Employees tab; sort-toggle button nested inside the Name column header.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees table - Email column header",
+          "elementType": "label",
+          "sourceText": "Email",
+          "accessibleName": "Email",
+          "placeholder": null,
+          "context": "Branch detail page, Employees tab, Active Employees table column header.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees table - Role column header",
+          "elementType": "label",
+          "sourceText": "Role",
+          "accessibleName": "Role",
+          "placeholder": null,
+          "context": "Branch detail page, Employees tab, Active Employees table column header.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees table - Actions column header",
+          "elementType": "label",
+          "sourceText": "Actions",
+          "accessibleName": "Actions",
+          "placeholder": null,
+          "context": "Branch detail page, Employees tab, Active Employees table column header.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees table row - View action",
+          "elementType": "link",
+          "sourceText": "View",
+          "accessibleName": "View",
+          "placeholder": null,
+          "context": "Branch detail page, Employees tab, Actions column of the single observed employee row; navigates to that employee's detail page. Row's own name and email were excluded as personal data.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees table row - Edit action",
+          "elementType": "text",
+          "sourceText": "Edit",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Branch detail page, Employees tab, Actions column of the single observed employee row; rendered as plain non-interactive text for this row (the signed-in account owner). Behavior for other roles/rows was not verified.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Filters dialog heading",
+          "elementType": "heading",
+          "sourceText": "Filters",
+          "accessibleName": "Filters",
+          "placeholder": null,
+          "context": "Filters sliding panel, opened via the Filters button on the Employees tab; dialog title (level 2).",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-filter.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Filters dialog Close button",
+          "elementType": "button",
+          "sourceText": "×",
+          "accessibleName": "Close",
+          "placeholder": null,
+          "context": "Filters sliding panel, top-right icon button; closes the panel without applying changes.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-filter.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Roles filter label",
+          "elementType": "label",
+          "sourceText": "Roles",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Filters sliding panel, label above the Roles dropdown. Unlike the company-wide Employees screen's Filters panel, this branch-level panel shows only a Roles filter (no Branches filter, since the view is already scoped to a single branch).",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-filter.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Roles filter default value",
+          "elementType": "option",
+          "sourceText": "All",
+          "accessibleName": "All",
+          "placeholder": null,
+          "context": "Filters sliding panel, Roles dropdown, default/selected option meaning no role filter is applied.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-filter.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Roles filter option - Owner",
+          "elementType": "option",
+          "sourceText": "Owner",
+          "accessibleName": "Owner",
+          "placeholder": null,
+          "context": "Filters sliding panel, Roles dropdown option list.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-filter.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Roles filter option - Admin",
+          "elementType": "option",
+          "sourceText": "Admin",
+          "accessibleName": "Admin",
+          "placeholder": null,
+          "context": "Filters sliding panel, Roles dropdown option list.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-filter.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Roles filter option - Advanced Technician",
+          "elementType": "option",
+          "sourceText": "Advanced Technician",
+          "accessibleName": "Advanced Technician",
+          "placeholder": null,
+          "context": "Filters sliding panel, Roles dropdown option list.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-filter.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Roles filter option - Technician",
+          "elementType": "option",
+          "sourceText": "Technician",
+          "accessibleName": "Technician",
+          "placeholder": null,
+          "context": "Filters sliding panel, Roles dropdown option list.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-filter.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Filters Apply button",
+          "elementType": "button",
+          "sourceText": "Apply",
+          "accessibleName": "Apply",
+          "placeholder": null,
+          "context": "Filters sliding panel, footer action button; applies the selected Roles filter. Not clicked, to avoid altering the displayed employee list during read-only exploration.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-branches-employees-filter.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Resideo.com",
+          "elementType": "link",
+          "sourceText": "Resideo.com|",
+          "accessibleName": "Resideo.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "HoneywellHome.com",
+          "elementType": "link",
+          "sourceText": "HoneywellHome.com|",
+          "accessibleName": "HoneywellHome.com|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Privacy Policy",
+          "elementType": "link",
+          "sourceText": "Privacy Policy|",
+          "accessibleName": "Privacy Policy|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Terms & Conditions",
+          "elementType": "link",
+          "sourceText": "Terms & Conditions|",
+          "accessibleName": "Terms & Conditions|",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Order FAQ",
+          "elementType": "link",
+          "sourceText": "Order FAQ",
+          "accessibleName": "Order FAQ",
+          "placeholder": null,
+          "context": "Global footer navigation.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Copyright notice",
+          "elementType": "text",
+          "sourceText": "© 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Global footer copyright notice.",
+          "screenshotReference": null
+        }
+      ]
+    }
+  ]
+}

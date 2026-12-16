@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": ["Manage Company - Integrations"],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-11T14:44:31+05:30",
+    "approvedAt": "2026-12-11T15:51:00+05:30"
+  },
+  "screens": [
+    {
+      "screenId": "manage-company-integrations",
+      "screenName": "Manage Company - Integrations",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Manage Company sidebar navigation link",
+          "elementType": "link",
+          "sourceText": "Manage Company",
+          "accessibleName": "Manage Company",
+          "placeholder": null,
+          "context": "Main navigation sidebar, top-level link that expands Company Info/Employees/Integrations/Partners sub-navigation. URL: /mybusiness/company/contact",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Company Info sub-navigation link",
+          "elementType": "link",
+          "sourceText": "Company Info",
+          "accessibleName": "Company Info",
+          "placeholder": null,
+          "context": "Sub-navigation list under Manage Company in sidebar, sibling of the Integrations sub-navigation link",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Employees sub-navigation link",
+          "elementType": "link",
+          "sourceText": "Employees",
+          "accessibleName": "Employees",
+          "placeholder": null,
+          "context": "Sub-navigation list under Manage Company in sidebar, sibling of the Integrations sub-navigation link",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Integrations sub-navigation link",
+          "elementType": "link",
+          "sourceText": "Integrations",
+          "accessibleName": "Integrations",
+          "placeholder": null,
+          "context": "Sub-navigation list under Manage Company in sidebar; marked active when viewing the Integrations screen. URL: /mybusiness/integrations",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Partners sub-navigation link",
+          "elementType": "link",
+          "sourceText": "Partners",
+          "accessibleName": "Partners",
+          "placeholder": null,
+          "context": "Sub-navigation list under Manage Company in sidebar, sibling of the Integrations sub-navigation link",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Integrations page heading",
+          "elementType": "heading",
+          "sourceText": "Integrations",
+          "accessibleName": "Integrations",
+          "placeholder": null,
+          "context": "Main page heading (level 1) at top of Manage Company > Integrations screen",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-explore-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Integrations page description",
+          "elementType": "label",
+          "sourceText": "Bring your customer data together with integrations and into a cohesive experience tailored to your companies workflow.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Descriptive subtitle paragraph under the Integrations heading. Preserved verbatim including the source grammar ('your companies workflow').",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-explore-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Use sub-tab",
+          "elementType": "tab",
+          "sourceText": "Use",
+          "accessibleName": "Use",
+          "placeholder": null,
+          "context": "Sub-tab on the Integrations screen; shows connected/pending integrations for the company. URL: /mybusiness/integrations",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-use-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Explore sub-tab",
+          "elementType": "tab",
+          "sourceText": "Explore",
+          "accessibleName": "Explore",
+          "placeholder": null,
+          "context": "Sub-tab on the Integrations screen; shows available integrations to set up. URL: /mybusiness/integrations/explore",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-explore-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Use tab empty state heading (before setup)",
+          "elementType": "heading",
+          "sourceText": "No Integrations",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty state heading on the Use tab, shown before any integration has been configured",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-use-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Use tab empty state message (before setup)",
+          "elementType": "label",
+          "sourceText": "There are no integrations added to this company.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty state body text on the Use tab, shown before any integration has been configured",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-use-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Explore Integrations button (empty state, before setup)",
+          "elementType": "button",
+          "sourceText": "Explore Integrations",
+          "accessibleName": "Explore Integrations",
+          "placeholder": null,
+          "context": "Button shown in the Use tab empty state before any integration has been configured",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-use-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "ServiceTitan integration name (Explore tab)",
+          "elementType": "label",
+          "sourceText": "ServiceTitan",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Name of the available integration card listed under the Explore tab",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-explore-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "ServiceTitan integration description (Explore tab)",
+          "elementType": "label",
+          "sourceText": "Retrieves customer account details such as name, address, phone, and more from SERVICETITAN software platform by Customer ID Number. No manual entry needed.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Description text under the ServiceTitan integration card on the Explore tab",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-explore-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Set Up button (ServiceTitan card)",
+          "elementType": "button",
+          "sourceText": "Set Up",
+          "accessibleName": "Set Up",
+          "placeholder": null,
+          "context": "Button on the ServiceTitan card in the Explore tab; starts the integration setup wizard",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-explore-tab.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Integration heading (Request Integration step)",
+          "elementType": "heading",
+          "sourceText": "Add Integration",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Top-level heading (level 1) shown across every step of the ServiceTitan setup wizard",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-setup-tenant-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Request Integration heading",
+          "elementType": "heading",
+          "sourceText": "Request Integration",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Sub-heading (level 2) for the first step of the setup wizard, where the Tenant ID is entered",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-setup-tenant-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Request Integration instructions",
+          "elementType": "label",
+          "sourceText": "Input customer tenant information from the SERVICETITAN software platform to send integration request.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Instructional text on the Request Integration step",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-setup-tenant-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Tenant ID field label",
+          "elementType": "label",
+          "sourceText": "Tenant ID",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label for the Tenant ID input field on the Request Integration step",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-setup-tenant-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Tenant ID input field",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Tenant ID",
+          "placeholder": "xxxxxxxx",
+          "context": "Text input for entering the SERVICETITAN Tenant ID on the Request Integration step. The runtime-entered value is intentionally excluded from this baseline per data-handling policy.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-setup-tenant-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Find my Tenant ID link",
+          "elementType": "link",
+          "sourceText": "Find my Tenant ID",
+          "accessibleName": "Find my Tenant ID",
+          "placeholder": null,
+          "context": "Help link next to the Tenant ID field, opens a ServiceTitan support article",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-setup-tenant-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Need help contact support text (Request Integration step)",
+          "elementType": "label",
+          "sourceText": "Need help? If you have trouble finding information or have questions about the setup,",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Leading text segment of the help sentence that precedes the 'Contact Resideo Support' link on the Request Integration step",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-setup-tenant-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Contact Resideo Support link (Request Integration step)",
+          "elementType": "link",
+          "sourceText": "Contact Resideo Support",
+          "accessibleName": "Contact Resideo Support",
+          "placeholder": null,
+          "context": "Mailto link completing the help sentence on the Request Integration step",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-setup-tenant-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancel button (Request Integration step)",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Cancel button on the Request Integration step",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-setup-tenant-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Submit button (Request Integration step)",
+          "elementType": "button",
+          "sourceText": "Submit",
+          "accessibleName": "Submit",
+          "placeholder": null,
+          "context": "Submit button on the Request Integration step; disabled until a Tenant ID value is entered",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-setup-tenant-id.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Integration Request Received heading",
+          "elementType": "heading",
+          "sourceText": "Integration Request Received",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Confirmation heading (level 2) shown immediately after submitting the Tenant ID",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-request-received.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Integration request wait time message",
+          "elementType": "label",
+          "sourceText": "Please allow 1 to 2 business days for a tenant request invitation to be sent.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Message informing the user of the expected wait time; the phrase '1 to 2 business days' is rendered with bold/strong emphasis within this sentence",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-request-received.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "ServiceTitan Integration summary label",
+          "elementType": "label",
+          "sourceText": "ServiceTitan Integration",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Section label summarizing the integration being requested, shown above the Tenant ID value on the Integration Request Received screen",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-request-received.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Tenant ID summary label (Request Received step)",
+          "elementType": "label",
+          "sourceText": "Tenant ID",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label preceding the entered Tenant ID value in the confirmation summary. The displayed value is runtime-entered data and is excluded from this baseline per data-handling policy.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-request-received.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Need help contact support text (Request Received step)",
+          "elementType": "label",
+          "sourceText": "Need help? If you have trouble finding information or have questions about the setup,",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Leading text segment of the help sentence on the Integration Request Received screen",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-request-received.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Contact Resideo Support link (Request Received step)",
+          "elementType": "link",
+          "sourceText": "Contact Resideo Support",
+          "accessibleName": "Contact Resideo Support",
+          "placeholder": null,
+          "context": "Mailto link completing the help sentence on the Integration Request Received screen",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-request-received.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "OK button",
+          "elementType": "button",
+          "sourceText": "OK",
+          "accessibleName": "OK",
+          "placeholder": null,
+          "context": "Acknowledges the Integration Request Received screen and returns the user to the Integrations Use tab",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-request-received.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "ServiceTitan integration name (Pending card)",
+          "elementType": "label",
+          "sourceText": "ServiceTitan",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Name shown on the integration card in the Use tab while the integration request is pending",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-pending-status.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Tenant ID summary (Pending card)",
+          "elementType": "label",
+          "sourceText": "Tenant ID: {{tenantId}}",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Dynamic template rendered as 'Tenant ID: ' followed by the tenant ID value on the pending integration card. The runtime tenant ID value has been redacted and replaced with the {{tenantId}} placeholder per data-handling policy; the literal label text 'Tenant ID: ' is the real UI string to translate.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-pending-status.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Pending status label",
+          "elementType": "status",
+          "sourceText": "Pending",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Status badge on the integration card indicating the request has been submitted but credentials have not yet been completed",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-pending-status.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Remove button (Pending card)",
+          "elementType": "button",
+          "sourceText": "Remove",
+          "accessibleName": "Remove",
+          "placeholder": null,
+          "context": "Button on the pending integration card to remove/cancel the pending request",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-pending-status.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Continue button (Pending card)",
+          "elementType": "button",
+          "sourceText": "Continue",
+          "accessibleName": "Continue",
+          "placeholder": null,
+          "context": "Button on the pending integration card to proceed to entering the Client ID/Secret",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-pending-status.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Add Integration heading (Complete Integration step)",
+          "elementType": "heading",
+          "sourceText": "Add Integration",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Top-level heading (level 1) shown on the Complete Integration step of the setup wizard",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Complete Integration heading",
+          "elementType": "heading",
+          "sourceText": "Complete Integration",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Sub-heading (level 2) for the step where Client ID and Client Secret are entered",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Integration wait time message (Complete Integration step)",
+          "elementType": "label",
+          "sourceText": "Please allow 1 to 2 business days for a tenant request invitation to be sent.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Repeated wait-time message shown on the Complete Integration step; '1 to 2 business days' is rendered with bold/strong emphasis",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Complete integration instructions",
+          "elementType": "label",
+          "sourceText": "After accepting the invitation, add your client information below to complete the integration request.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Instructional paragraph on the Complete Integration step",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Tenant ID summary label (Complete Integration step)",
+          "elementType": "label",
+          "sourceText": "Tenant ID",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Read-only label showing the previously entered Tenant ID on the Complete Integration step. The displayed value is excluded from this baseline per data-handling policy.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Client ID field label",
+          "elementType": "label",
+          "sourceText": "Client ID",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label for the Client ID input field on the Complete Integration step",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Client ID input field",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Client ID",
+          "placeholder": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+          "context": "Text input for entering the SERVICETITAN Client ID on the Complete Integration step. The runtime-entered value is intentionally excluded from this baseline per data-handling policy.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Find my Client ID link",
+          "elementType": "link",
+          "sourceText": "Find my Client ID",
+          "accessibleName": "Find my Client ID",
+          "placeholder": null,
+          "context": "Help link next to the Client ID field, opens a ServiceTitan support article",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Client Secret field label",
+          "elementType": "label",
+          "sourceText": "Client Secret",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Label for the Client Secret input field on the Complete Integration step",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Client Secret input field",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "Client Secret",
+          "placeholder": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "context": "Masked/password-style text input for entering the SERVICETITAN Client Secret on the Complete Integration step. The runtime-entered value is intentionally excluded from this baseline per data-handling policy.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Find my Client Secret link",
+          "elementType": "link",
+          "sourceText": "Find my Client Secret",
+          "accessibleName": "Find my Client Secret",
+          "placeholder": null,
+          "context": "Help link next to the Client Secret field, opens a ServiceTitan support article",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Show button (Client Secret visibility toggle)",
+          "elementType": "button",
+          "sourceText": "Show",
+          "accessibleName": "Show",
+          "placeholder": null,
+          "context": "Toggle button to reveal the entered Client Secret in plain text; disabled until a value is entered",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Test Credentials button",
+          "elementType": "button",
+          "sourceText": "Test Credentials",
+          "accessibleName": "Test Credentials",
+          "placeholder": null,
+          "context": "Button to validate the entered Client ID/Secret against the ServiceTitan platform; disabled until both fields are filled",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Credential test status - Not Tested",
+          "elementType": "status",
+          "sourceText": "Not Tested",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Status indicator next to the Test Credentials button before credentials have been tested",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Credential test status - Successful",
+          "elementType": "status",
+          "sourceText": "Successful",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Status indicator next to the Test Credentials button after the credentials are tested and validated successfully",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-test-credentials-successful.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Need help contact support text (Complete Integration step)",
+          "elementType": "label",
+          "sourceText": "Need help? If you have trouble finding information or have questions about the setup,",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Leading text segment of the help sentence on the Complete Integration step",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Contact Resideo Support link (Complete Integration step)",
+          "elementType": "link",
+          "sourceText": "Contact Resideo Support",
+          "accessibleName": "Contact Resideo Support",
+          "placeholder": null,
+          "context": "Mailto link completing the help sentence on the Complete Integration step",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancel button (Complete Integration step)",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Cancel button on the Complete Integration step; becomes disabled while the Save action is in progress",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-complete-integration.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Save button",
+          "elementType": "button",
+          "sourceText": "Save",
+          "accessibleName": "Save",
+          "placeholder": null,
+          "context": "Button to save the entered Client ID/Secret and complete the integration; disabled until credentials are tested successfully",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-test-credentials-successful.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Saving button state",
+          "elementType": "button",
+          "sourceText": "Saving...",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Transient disabled button label shown briefly in place of the Save button while the save action is processing. Observed only in the accessibility snapshot; no screenshot was captured due to how quickly this transient state resolved.",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "ServiceTitan integration name (Connected card)",
+          "elementType": "label",
+          "sourceText": "ServiceTitan",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Name shown on the integration card in the Use tab once the integration is fully connected",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-connected-status.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Tenant ID summary (Connected card)",
+          "elementType": "label",
+          "sourceText": "Tenant ID: {{tenantId}}",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Dynamic template rendered as 'Tenant ID: ' followed by the tenant ID value on the connected integration card. The runtime tenant ID value has been redacted and replaced with the {{tenantId}} placeholder per data-handling policy; the literal label text 'Tenant ID: ' is the real UI string to translate.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-connected-status.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Connected status label",
+          "elementType": "status",
+          "sourceText": "Connected",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Status badge on the integration card indicating the integration is fully connected and active",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-connected-status.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Remove button (Connected card)",
+          "elementType": "button",
+          "sourceText": "Remove",
+          "accessibleName": "Remove",
+          "placeholder": null,
+          "context": "Button on the connected integration card to remove the integration; opens the Remove Integration confirmation dialog",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-connected-status.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Edit button (Connected card)",
+          "elementType": "button",
+          "sourceText": "Edit",
+          "accessibleName": "Edit",
+          "placeholder": null,
+          "context": "Button on the connected integration card to edit the integration's credentials",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-connected-status.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Remove Integration confirmation dialog heading",
+          "elementType": "heading",
+          "sourceText": "Remove Integration?",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Title of the confirmation dialog/modal shown when Remove is clicked on a connected integration",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-remove-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Dialog close icon button",
+          "elementType": "button",
+          "sourceText": "\u00d7",
+          "accessibleName": "\u00d7",
+          "placeholder": null,
+          "context": "Close ('X') icon button in the top-right corner of the Remove Integration confirmation dialog",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-remove-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Remove integration confirmation message",
+          "elementType": "label",
+          "sourceText": "This will disconnect the integration from your SERVICETITAN software platform for Tenant {{tenantId}}, Client {{clientId}}.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Dynamic confirmation message in the Remove Integration dialog. The runtime Tenant ID and Client ID values have been redacted and replaced with {{tenantId}}/{{clientId}} placeholders per data-handling policy; the surrounding sentence structure is the real UI string to translate.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-remove-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Cancel button (Remove dialog)",
+          "elementType": "button",
+          "sourceText": "Cancel",
+          "accessibleName": "Cancel",
+          "placeholder": null,
+          "context": "Cancels the removal and closes the Remove Integration dialog without disconnecting the integration",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-remove-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Remove ServiceTitan button (Remove dialog)",
+          "elementType": "button",
+          "sourceText": "Remove ServiceTitan",
+          "accessibleName": "Remove ServiceTitan",
+          "placeholder": null,
+          "context": "Confirms removal of the ServiceTitan integration in the Remove Integration dialog. The dynamic button label is a template of 'Remove {{integrationName}}' where {{integrationName}} is 'ServiceTitan' in this flow.",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-remove-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Integration Removed toast notification",
+          "elementType": "notification",
+          "sourceText": "Integration Removed",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Toast/snackbar notification confirming the integration was successfully removed, shown immediately after confirming removal",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-removed-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Use tab empty state heading (after removal)",
+          "elementType": "heading",
+          "sourceText": "No Integrations",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty state heading shown on the Use tab again after the integration was removed, confirming the company has no connected integrations",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-removed-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Use tab empty state message (after removal)",
+          "elementType": "label",
+          "sourceText": "There are no integrations added to this company.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Empty state body text on the Use tab after the integration was removed",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-removed-confirmation.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Explore Integrations button (empty state, after removal)",
+          "elementType": "button",
+          "sourceText": "Explore Integrations",
+          "accessibleName": "Explore Integrations",
+          "placeholder": null,
+          "context": "Button shown in the Use tab empty state after the integration was removed",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-integrations-removed-confirmation.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,601 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": ["Marketing - Campaigns"],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-11T08:58:00Z",
+    "approvedAt": "2026-12-11T08:58:00Z"
+  },
+  "screens": [
+    {
+      "screenId": "marketing-campaigns",
+      "screenName": "Marketing - Campaigns",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Marketing sidebar navigation link",
+          "elementType": "link",
+          "sourceText": "Marketing",
+          "accessibleName": "Marketing",
+          "placeholder": null,
+          "context": "Main sidebar navigation item used to reach the Marketing section",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Brand Profile sub-navigation link",
+          "elementType": "link",
+          "sourceText": "Brand Profile",
+          "accessibleName": "Brand Profile",
+          "placeholder": null,
+          "context": "Marketing sub-navigation, sibling tab to Campaigns",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Audiences sub-navigation link",
+          "elementType": "link",
+          "sourceText": "Audiences",
+          "accessibleName": "Audiences",
+          "placeholder": null,
+          "context": "Marketing sub-navigation, sibling tab to Campaigns",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaigns sub-navigation link",
+          "elementType": "link",
+          "sourceText": "Campaigns",
+          "accessibleName": "Campaigns",
+          "placeholder": null,
+          "context": "Marketing sub-navigation, selected/active item when on the Campaigns screen",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Page heading",
+          "elementType": "heading",
+          "sourceText": "Campaigns",
+          "accessibleName": "Campaigns",
+          "placeholder": null,
+          "context": "Main page heading on the Campaigns screen",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Create Campaign button",
+          "elementType": "button",
+          "sourceText": "Create Campaign",
+          "accessibleName": "Create Campaign",
+          "placeholder": null,
+          "context": "Campaigns page header, action button",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active tab",
+          "elementType": "tab",
+          "sourceText": "Active",
+          "accessibleName": "Active",
+          "placeholder": null,
+          "context": "Campaigns tab list, selected by default",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Expired tab",
+          "elementType": "tab",
+          "sourceText": "Expired",
+          "accessibleName": "Expired",
+          "placeholder": null,
+          "context": "Campaigns tab list",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Active tab description",
+          "elementType": "label",
+          "sourceText": "Customers see one message in the Resideo Connect app. When campaigns overlap, the one ranked highest is shown.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Explanatory text shown above the campaign list on the Active tab",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Reorder handle - campaign 1 (Active)",
+          "elementType": "button",
+          "sourceText": "Reorder Old Systems | Preseason Message - MN",
+          "accessibleName": "Reorder Old Systems | Preseason Message - MN",
+          "placeholder": null,
+          "context": "Active tab, drag handle for first campaign card; accessible name is a dynamic template 'Reorder {campaignName}'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Options menu button - campaign 1 (Active)",
+          "elementType": "button",
+          "sourceText": "Options for Old Systems | Preseason Message - MN",
+          "accessibleName": "Options for Old Systems | Preseason Message - MN",
+          "placeholder": null,
+          "context": "Active tab, opens the campaign actions menu; accessible name is a dynamic template 'Options for {campaignName}'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active-options-menu.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign card heading - campaign 1 (Active)",
+          "elementType": "heading",
+          "sourceText": "Old Systems | Preseason Message - MN",
+          "accessibleName": "Old Systems | Preseason Message - MN",
+          "placeholder": null,
+          "context": "Active tab, campaign card title (tenant-specific campaign name/business data)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer count - campaign 1 (Active)",
+          "elementType": "label",
+          "sourceText": "419 Customers",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, campaign card - audience size; label format '{count} Customers'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Audience tags - campaign 1 (Active)",
+          "elementType": "label",
+          "sourceText": "Old Systems - MN, Maintenance - WI, South Metro Duct Cleaning, Furnaces Over 10 Years, +8",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, campaign card - list of audience chips applied to this campaign; '+8' is a dynamic overflow-count label (tenant-specific business data)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign message - campaign 1 (Active)",
+          "elementType": "label",
+          "sourceText": "Message: \"Make sure your furnace is winter-ready!\"",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, campaign card - message preview; label format 'Message: \"{messageText}\"' (quoted text is tenant-specific business data)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Start date - campaign 1 (Active)",
+          "elementType": "label",
+          "sourceText": "Starts 11/1/2026",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, campaign card - label format 'Starts {date}'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Expiry date - campaign 1 (Active)",
+          "elementType": "label",
+          "sourceText": "Expires 12/31/2026",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, campaign card - label format 'Expires {date}'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Reorder handle - campaign 2 (Active)",
+          "elementType": "button",
+          "sourceText": "Reorder Maintenance Promo - WI",
+          "accessibleName": "Reorder Maintenance Promo - WI",
+          "placeholder": null,
+          "context": "Active tab, drag handle for second campaign card; accessible name is a dynamic template 'Reorder {campaignName}'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Options menu button - campaign 2 (Active)",
+          "elementType": "button",
+          "sourceText": "Options for Maintenance Promo - WI",
+          "accessibleName": "Options for Maintenance Promo - WI",
+          "placeholder": null,
+          "context": "Active tab, opens the campaign actions menu; accessible name is a dynamic template 'Options for {campaignName}'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign card heading - campaign 2 (Active)",
+          "elementType": "heading",
+          "sourceText": "Maintenance Promo - WI",
+          "accessibleName": "Maintenance Promo - WI",
+          "placeholder": null,
+          "context": "Active tab, campaign card title (tenant-specific campaign name/business data)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer count - campaign 2 (Active)",
+          "elementType": "label",
+          "sourceText": "42 Customers",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, campaign card - audience size; label format '{count} Customers'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Audience tag - campaign 2 (Active)",
+          "elementType": "label",
+          "sourceText": "Maintenance - WI",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, campaign card - audience chip applied to this campaign (tenant-specific business data)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign message - campaign 2 (Active)",
+          "elementType": "label",
+          "sourceText": "Message: \"50% OFF Maintenance Inspections\"",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, campaign card - message preview; label format 'Message: \"{messageText}\"' (quoted text is tenant-specific business data)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Start date - campaign 2 (Active)",
+          "elementType": "label",
+          "sourceText": "Starts 11/15/2026",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, campaign card - label format 'Starts {date}'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Expiry date - campaign 2 (Active)",
+          "elementType": "label",
+          "sourceText": "Expires 12/15/2026",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, campaign card - label format 'Expires {date}'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Options menu button - Default Campaign (Active)",
+          "elementType": "button",
+          "sourceText": "Options for Default Campaign",
+          "accessibleName": "Options for Default Campaign",
+          "placeholder": null,
+          "context": "Active tab, non-reorderable fallback campaign shown at the bottom of the list, opens actions menu",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Default Campaign card heading",
+          "elementType": "heading",
+          "sourceText": "Default Campaign",
+          "accessibleName": "Default Campaign",
+          "placeholder": null,
+          "context": "Active tab, system fallback campaign card title (appears to be a fixed/system label rather than a user-created campaign name)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Audience scope - Default Campaign",
+          "elementType": "label",
+          "sourceText": "All Customers",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, Default Campaign card - audience scope label",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign message - Default Campaign",
+          "elementType": "label",
+          "sourceText": "Message: \"Hello\"",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Active tab, Default Campaign card - message preview; label format 'Message: \"{messageText}\"' (quoted text is tenant-specific business data)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign options menu item - Set Message",
+          "elementType": "button",
+          "sourceText": "Set Message",
+          "accessibleName": "Set Message",
+          "placeholder": null,
+          "context": "Active tab, campaign card options/kebab menu item (observed disabled in current environment state)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active-options-menu.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign options menu item - Preview Message (Active)",
+          "elementType": "button",
+          "sourceText": "Preview Message",
+          "accessibleName": "Preview Message",
+          "placeholder": null,
+          "context": "Active tab, campaign card options/kebab menu item (observed disabled in current environment state)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active-options-menu.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign options menu item - Edit (Active)",
+          "elementType": "button",
+          "sourceText": "Edit",
+          "accessibleName": "Edit",
+          "placeholder": null,
+          "context": "Active tab, campaign card options/kebab menu item (observed disabled in current environment state)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active-options-menu.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign options menu item - Delete (Active)",
+          "elementType": "button",
+          "sourceText": "Delete",
+          "accessibleName": "Delete",
+          "placeholder": null,
+          "context": "Active tab, campaign card options/kebab menu item (observed disabled in current environment state)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-active-options-menu.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Expired tab description",
+          "elementType": "label",
+          "sourceText": "Customers no longer see these expired campaigns. Select Reuse Campaign to run a campaign again.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Explanatory text shown above the campaign list on the Expired tab",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Options menu button - campaign 1 (Expired)",
+          "elementType": "button",
+          "sourceText": "Options for Summer Tune-Up - MN",
+          "accessibleName": "Options for Summer Tune-Up - MN",
+          "placeholder": null,
+          "context": "Expired tab, opens the campaign actions menu; accessible name is a dynamic template 'Options for {campaignName}'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired-options-menu.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign card heading - campaign 1 (Expired)",
+          "elementType": "heading",
+          "sourceText": "Summer Tune-Up - MN",
+          "accessibleName": "Summer Tune-Up - MN",
+          "placeholder": null,
+          "context": "Expired tab, campaign card title (tenant-specific campaign name/business data)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer count - campaign 1 (Expired)",
+          "elementType": "label",
+          "sourceText": "128 Customers",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Expired tab, campaign card - audience size; label format '{count} Customers'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Audience tag - campaign 1 (Expired)",
+          "elementType": "label",
+          "sourceText": "Old Systems - MN",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Expired tab, campaign card - audience chip applied to this campaign (tenant-specific business data)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign message - campaign 1 (Expired)",
+          "elementType": "label",
+          "sourceText": "Message: \"Keep your home cool with a summer HVAC tune-up.\"",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Expired tab, campaign card - message preview; label format 'Message: \"{messageText}\"' (quoted text is tenant-specific business data)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Start date - campaign 1 (Expired)",
+          "elementType": "label",
+          "sourceText": "Started 6/1/2026",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Expired tab, campaign card - label format 'Started {date}'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Expiry date - campaign 1 (Expired)",
+          "elementType": "label",
+          "sourceText": "Expired 8/31/2026",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Expired tab, campaign card - label format 'Expired {date}'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Options menu button - campaign 2 (Expired)",
+          "elementType": "button",
+          "sourceText": "Options for Fall Maintenance - WI",
+          "accessibleName": "Options for Fall Maintenance - WI",
+          "placeholder": null,
+          "context": "Expired tab, opens the campaign actions menu; accessible name is a dynamic template 'Options for {campaignName}'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign card heading - campaign 2 (Expired)",
+          "elementType": "heading",
+          "sourceText": "Fall Maintenance - WI",
+          "accessibleName": "Fall Maintenance - WI",
+          "placeholder": null,
+          "context": "Expired tab, campaign card title (tenant-specific campaign name/business data)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Customer count - campaign 2 (Expired)",
+          "elementType": "label",
+          "sourceText": "42 Customers",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Expired tab, campaign card - audience size; label format '{count} Customers'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Audience tag - campaign 2 (Expired)",
+          "elementType": "label",
+          "sourceText": "Maintenance - WI",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Expired tab, campaign card - audience chip applied to this campaign (tenant-specific business data)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign message - campaign 2 (Expired)",
+          "elementType": "label",
+          "sourceText": "Message: \"Schedule your fall maintenance inspection.\"",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Expired tab, campaign card - message preview; label format 'Message: \"{messageText}\"' (quoted text is tenant-specific business data)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Start date - campaign 2 (Expired)",
+          "elementType": "label",
+          "sourceText": "Started 9/1/2026",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Expired tab, campaign card - label format 'Started {date}'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Expiry date - campaign 2 (Expired)",
+          "elementType": "label",
+          "sourceText": "Expired 10/31/2026",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Expired tab, campaign card - label format 'Expired {date}'",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign options menu item - Reuse Campaign",
+          "elementType": "button",
+          "sourceText": "Reuse Campaign",
+          "accessibleName": "Reuse Campaign",
+          "placeholder": null,
+          "context": "Expired tab, campaign card options/kebab menu item (observed disabled in current environment state)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired-options-menu.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign options menu item - Preview Message (Expired)",
+          "elementType": "button",
+          "sourceText": "Preview Message",
+          "accessibleName": "Preview Message",
+          "placeholder": null,
+          "context": "Expired tab, campaign card options/kebab menu item (observed disabled in current environment state)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired-options-menu.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign options menu item - Edit (Expired)",
+          "elementType": "button",
+          "sourceText": "Edit",
+          "accessibleName": "Edit",
+          "placeholder": null,
+          "context": "Expired tab, campaign card options/kebab menu item (observed disabled in current environment state)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired-options-menu.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Campaign options menu item - Delete (Expired)",
+          "elementType": "button",
+          "sourceText": "Delete",
+          "accessibleName": "Delete",
+          "placeholder": null,
+          "context": "Expired tab, campaign card options/kebab menu item (observed disabled in current environment state)",
+          "screenshotReference": "artifacts/baseline/screenshots/marketing-campaigns-expired-options-menu.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Footer link - Resideo.com",
+          "elementType": "link",
+          "sourceText": "Resideo.com|",
+          "accessibleName": "Resideo.com|",
+          "placeholder": null,
+          "context": "Global page footer, visible on the Campaigns screen",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Footer link - HoneywellHome.com",
+          "elementType": "link",
+          "sourceText": "HoneywellHome.com|",
+          "accessibleName": "HoneywellHome.com|",
+          "placeholder": null,
+          "context": "Global page footer, visible on the Campaigns screen",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Footer link - Privacy Policy",
+          "elementType": "link",
+          "sourceText": "Privacy Policy|",
+          "accessibleName": "Privacy Policy|",
+          "placeholder": null,
+          "context": "Global page footer, visible on the Campaigns screen",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Footer link - Terms & Conditions",
+          "elementType": "link",
+          "sourceText": "Terms & Conditions|",
+          "accessibleName": "Terms & Conditions|",
+          "placeholder": null,
+          "context": "Global page footer, visible on the Campaigns screen",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Footer link - Order FAQ",
+          "elementType": "link",
+          "sourceText": "Order FAQ",
+          "accessibleName": "Order FAQ",
+          "placeholder": null,
+          "context": "Global page footer, visible on the Campaigns screen",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Footer copyright notice",
+          "elementType": "label",
+          "sourceText": "© 2026 Resideo Technologies, Inc. The Honeywell Home trademark is used under license from Honeywell International Inc.",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Global page footer, visible on the Campaigns screen",
+          "screenshotReference": null
+        }
+      ]
+    }
+  ]
+}

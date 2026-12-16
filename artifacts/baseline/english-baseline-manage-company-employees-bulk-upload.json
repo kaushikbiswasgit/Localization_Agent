@@ -1,0 +1,111 @@
+{
+  "metadata": {
+    "applicationName": "Resideo Connect",
+    "applicationUrl": "https://pro.stage.resideo.com/",
+    "sourceLanguage": "en",
+    "sourceLanguageName": "English",
+    "testingScope": ["Manage Company - Employees Bulk Upload"],
+    "baselineStatus": "APPROVED",
+    "applicationVersion": null,
+    "generatedAt": "2026-12-11T15:28:06.770+05:30",
+    "approvedAt": "2026-12-11T15:51:00+05:30"
+  },
+  "screens": [
+    {
+      "screenId": "manage-company-employees-bulk-upload",
+      "screenName": "Manage Company - Employees Bulk Upload",
+      "elements": [
+        {
+          "elementId": null,
+          "elementName": "Bulk Upload Employees dialog title",
+          "elementType": "heading",
+          "sourceText": "Bulk Upload Employees",
+          "accessibleName": "Bulk Upload Employees",
+          "placeholder": null,
+          "context": "Title bar of the Bulk Upload Employees modal dialog, opened via Manage Company > Employees > Invite Employee > Bulk Upload button on the Invite Employees form",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-bulk-upload-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Close dialog button",
+          "elementType": "button",
+          "sourceText": "\u00d7",
+          "accessibleName": "\u00d7",
+          "placeholder": null,
+          "context": "Icon-only close control in the top-right corner of the Bulk Upload Employees dialog header, next to the dialog title; no distinct 'Close' aria-label present, accessible name resolves to the literal '\u00d7' glyph",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-bulk-upload-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "File upload drop zone region",
+          "elementType": "region",
+          "sourceText": null,
+          "accessibleName": "Drag and drop file upload area",
+          "placeholder": null,
+          "context": "Dashed-border container inside the Bulk Upload Employees dialog that accepts drag-and-drop files; the region itself carries only an accessible name (no own visible text), the visible instructional text and icon within it are captured as separate elements",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-bulk-upload-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "File upload input control",
+          "elementType": "input",
+          "sourceText": null,
+          "accessibleName": "File upload",
+          "placeholder": null,
+          "context": "Visually hidden native <input type=\"file\"> inside the drop zone region; accepts .csv and .xlsx files (accept=\"text/csv,.csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,.xlsx\"); has no visible label of its own, only the 'File upload' accessible name",
+          "screenshotReference": null
+        },
+        {
+          "elementId": null,
+          "elementName": "Drag and drop instruction text",
+          "elementType": "label",
+          "sourceText": "Drag & Drop or Browse for file to upload",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Primary instructional line shown under the upload icon inside the drop zone; combines static text with the embedded 'Browse for file' action button captured separately below",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-bulk-upload-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Browse for file button",
+          "elementType": "button",
+          "sourceText": "Browse for file",
+          "accessibleName": "Browse for file",
+          "placeholder": null,
+          "context": "Underlined inline button embedded within the drag-and-drop instruction text ('Drag & Drop or Browse for file to upload'); opens the native file picker for selecting a CSV/XLSX file",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-bulk-upload-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Supported file types help text",
+          "elementType": "label",
+          "sourceText": "Supported file types: CSV, XLSX (2MB max)",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Secondary help text directly under the drag-and-drop instruction line, specifying accepted file formats and the maximum file size",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-bulk-upload-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Template download instruction text",
+          "elementType": "label",
+          "sourceText": "Download the provided template to ensure compatibility",
+          "accessibleName": null,
+          "placeholder": null,
+          "context": "Bottom instructional line inside the drop zone encouraging use of the official template; combines static text with the embedded 'provided template' link-style button captured separately below",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-bulk-upload-dialog.png"
+        },
+        {
+          "elementId": null,
+          "elementName": "Provided template link button",
+          "elementType": "button",
+          "sourceText": "provided template",
+          "accessibleName": "provided template",
+          "placeholder": null,
+          "context": "Underlined inline link-style button embedded within the template download instruction text ('Download the provided template to ensure compatibility'); triggers download of the bulk upload template file",
+          "screenshotReference": "artifacts/baseline/screenshots/manage-company-employees-bulk-upload-dialog.png"
+        }
+      ]
+    }
+  ]
+}

@@ -7,10 +7,10 @@
     "testingScope": [
       "Tools"
     ],
-    "baselineStatus": "PENDING_REVIEW",
+    "baselineStatus": "APPROVED",
     "applicationVersion": null,
     "generatedAt": "2026-12-09T17:50:00.000+05:30",
-    "approvedAt": null,
+    "approvedAt": "2026-12-14T15:28:00+05:30",
     "validation": {
       "sourceLanguageVerified": true,
       "screenCoverage": "complete",

@@ -41,7 +41,7 @@ If the source language is not English or required configuration is missing, stop
 
 Save the generated baseline to:
 
-`artifacts/baseline/english-baseline-manage-company-audit-log.json`
+`artifacts/baseline/english-baseline-manage-company-branches-employees.json`
 
 The baseline must follow this JSON structure:
 
@@ -51,7 +51,7 @@ The baseline must follow this JSON structure:
     "applicationUrl": "https://pro.stage.resideo.com/",
     "sourceLanguage": "en",
     "sourceLanguageName": "English",
-    "testingScope": ["Manage Company - Audit Log"],
+    "testingScope": ["Manage Company - Branches Employees"],
     "baselineStatus": "PENDING_REVIEW",
     "applicationVersion": null,
     "generatedAt": null,
@@ -59,15 +59,15 @@ The baseline must follow this JSON structure:
   },
   "screens": [
     {
-      "screenId": "manage-company-audit-log",
-      "screenName": "Manage Company - Audit Log",
+      "screenId": "manage-company-branches-employees",
+      "screenName": "Manage Company - Branches Employees",
       "elements": [
         {
           "elementId": null,
-          "elementName": "Manage Company - Audit Log",
+          "elementName": "Manage Company - Branches Employees",
           "elementType": "heading",
-          "sourceText": "Manage Company - Audit Log",
-          "accessibleName": "Manage Company - Audit Log",
+          "sourceText": "Manage Company - Branches Employees",
+          "accessibleName": "Manage Company - Branches Employees",
           "placeholder": null,
           "context": null,
           "screenshotReference": null
