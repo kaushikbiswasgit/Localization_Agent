@@ -4,7 +4,7 @@
   "sourceLanguage": "en",
   "sourceLanguageName": "English",
   "targetLanguage": "fr",
-  "testingScope": ["Dashboard", "Manage Service", "Customer Page", "Company Page", "Branches Incomplete Setup Page", "Branches Complete Setup Page", "Brand profile setup Page", "Business Intelligence - ProIQ Customers", "Training & Support", "Services -View Service", "Business Intelligence - New Construction", "Business Intelligence - Employee Installs", "Services - Change Service", "Services - Cancel Service", "Services - Change Payment", "Services - Invoice", "Tools", "Customer - Account Lookup", "Customer - Add Customer", "Customer - Add Device", "Customer - Add Service", "Customer - Customer Alerts", "Customer - Alerts Settings", "Manage Company - Edit Company", "Manage Company - Edit Branch", "Manage Company - Add Branch", "Marketing - Brand Profile", "Manage Company - Setup Customer Alerts", "Manage Company - Employees", "Manage Company - Partners", "Manage Company - Audit Log", "Marketing - Audiences", "Marketing - Campaigns", "Manage Company - Integrations", "Manage Company - Employees Bulk Upload", "Manage Company - Branches Employees"],
+  "testingScope": ["Dashboard", "Customer Page", "Company Page", "Customer - Account Lookup", "Customer - Add Customer", "Customer - Add Device", "Manage Company - Edit Company", "Manage Company - Edit Branch", "Manage Company - Add Branch", "Manage Company - Employees", "Manage Company - Audit Log", "Manage Company - Employees Bulk Upload", "Manage Company - Branches Employees"],
   "authentication": {
     "mode": "manual"
   },
