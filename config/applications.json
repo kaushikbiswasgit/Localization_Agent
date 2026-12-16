@@ -3,7 +3,7 @@
   "applicationUrl": "https://pro.stage.resideo.com/",
   "sourceLanguage": "en",
   "sourceLanguageName": "English",
-  "targetLanguage": "fr",
+  "targetLanguage": "bg",
   "testingScope": ["Dashboard", "Customer Page", "Company Page", "Customer - Account Lookup", "Customer - Add Customer", "Customer - Add Device", "Manage Company - Edit Company", "Manage Company - Edit Branch", "Manage Company - Add Branch", "Manage Company - Employees", "Manage Company - Audit Log", "Manage Company - Employees Bulk Upload", "Manage Company - Branches Employees"],
   "authentication": {
     "mode": "manual"
